@@ -1,0 +1,1416 @@
+{
+ "rig": {
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "hips",
+    "parent": "root",
+    "pos": [
+     0.0,
+     0.878,
+     0.0
+    ]
+   },
+   {
+    "name": "spine",
+    "parent": "hips",
+    "pos": [
+     0.0,
+     0.9834,
+     0.0
+    ]
+   },
+   {
+    "name": "chest",
+    "parent": "spine",
+    "pos": [
+     0.0,
+     1.1766,
+     0.0
+    ]
+   },
+   {
+    "name": "neck",
+    "parent": "chest",
+    "pos": [
+     0.0,
+     1.4049,
+     0.0
+    ]
+   },
+   {
+    "name": "head",
+    "parent": "neck",
+    "pos": [
+     0.0,
+     1.4751,
+     0.0
+    ]
+   },
+   {
+    "name": "back",
+    "parent": "chest",
+    "pos": [
+     0.0,
+     1.3171,
+     -0.0702
+    ]
+   },
+   {
+    "name": "upper_arm_l",
+    "parent": "chest",
+    "pos": [
+     0.2283,
+     1.3346,
+     0.0
+    ]
+   },
+   {
+    "name": "forearm_l",
+    "parent": "upper_arm_l",
+    "pos": [
+     0.2502,
+     1.159,
+     -0.0
+    ]
+   },
+   {
+    "name": "hand_l",
+    "parent": "forearm_l",
+    "pos": [
+     0.259,
+     0.8517,
+     0.0263
+    ]
+   },
+   {
+    "name": "upper_arm_r",
+    "parent": "chest",
+    "pos": [
+     -0.2283,
+     1.3346,
+     0.0
+    ]
+   },
+   {
+    "name": "forearm_r",
+    "parent": "upper_arm_r",
+    "pos": [
+     -0.2502,
+     1.159,
+     -0.0
+    ]
+   },
+   {
+    "name": "hand_r",
+    "parent": "forearm_r",
+    "pos": [
+     -0.259,
+     0.8517,
+     0.0263
+    ]
+   },
+   {
+    "name": "thigh_l",
+    "parent": "hips",
+    "pos": [
+     0.0878,
+     0.878,
+     0.0
+    ]
+   },
+   {
+    "name": "shin_l",
+    "parent": "thigh_l",
+    "pos": [
+     0.0878,
+     0.4917,
+     0.0
+    ]
+   },
+   {
+    "name": "foot_l",
+    "parent": "shin_l",
+    "pos": [
+     0.0878,
+     0.1054,
+     0.0
+    ]
+   },
+   {
+    "name": "thigh_r",
+    "parent": "hips",
+    "pos": [
+     -0.0878,
+     0.878,
+     0.0
+    ]
+   },
+   {
+    "name": "shin_r",
+    "parent": "thigh_r",
+    "pos": [
+     -0.0878,
+     0.4917,
+     0.0
+    ]
+   },
+   {
+    "name": "foot_r",
+    "parent": "shin_r",
+    "pos": [
+     -0.0878,
+     0.1054,
+     0.0
+    ]
+   },
+   {
+    "name": "skirt_f",
+    "parent": "hips",
+    "pos": [
+     0.0,
+     0.878,
+     0.079
+    ]
+   },
+   {
+    "name": "skirt_b",
+    "parent": "hips",
+    "pos": [
+     0.0,
+     0.878,
+     -0.079
+    ]
+   }
+  ],
+  "attach": {
+   "hand_r": {
+    "pos": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "x": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "y": [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "z": [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   },
+   "hand_l": {
+    "pos": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "x": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y": [
+     0.0,
+     -0.0,
+     1.0
+    ],
+    "z": [
+     -0.0,
+     -1.0,
+     0.0
+    ]
+   },
+   "back": {
+    "pos": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "x": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "head": {
+    "pos": [
+     0.0,
+     1.4751,
+     0.0
+    ],
+    "x": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "unit": "metres, +Y up, model faces +Z; rest pose = arms hanging at the sides",
+  "notes": [
+   "All ten rigs share bone names, hierarchy and rest pose (founder is the same skeleton scaled by height/1.8-ish; a node \"rig\" above \"root\" carries a small lift for sets whose soles sit below the feet).",
+   "Attach gear with an identity local transform. In the rest pose hand_* local +Y points forward (the weapon's up/tip direction when the fist closes), +Z points down; back and head are axis-aligned with the model (+Y up, +Z forward).",
+   "Materials: \"body\" (vertex colour, rough) and \"glow\" (same vertex colours; emissiveFactor holds the average glow colour - swap in an unlit/emissive material keyed on the name if you want the exact per-vertex glow).",
+   "Meshes are flat shaded by their normals (int8, KHR_mesh_quantization); colours and weights are normalised uint8.",
+   "Clips were sampled at 30 fps. run/walk are in place: move the character at runSpeed / walkSpeed (m/s) times the clip timeScale and the feet do not slide.",
+   "skirt_f / skirt_b drive robes and tabards and the lower half of baked capes; the \"back\" bone itself sways so an attached cape or wings move with idle, run and attacks."
+  ]
+ },
+ "models": {
+  "tempest": {
+   "file": "assets/models/heroes/tempest.glb",
+   "name": "Sky Tempest",
+   "kind": "hero",
+   "height": 1.932,
+   "tris": 5891,
+   "draws": 2,
+   "bytes": 602672,
+   "palette": [
+    "#215cb7",
+    "#ccd9f3",
+    "#95a5cc"
+   ],
+   "title": "Stormblade",
+   "role": "melee",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.685,
+     0
+    ],
+    "top": [
+     0,
+     1.932,
+     0
+    ],
+    "chest": [
+     0,
+     1.327,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.922,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.922,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3873,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "tempest_blade_r",
+    "offhand": "tempest_blade_l",
+    "back": "tempest_cape"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "astral": {
+   "file": "assets/models/heroes/astral.glb",
+   "name": "Astral Weaver",
+   "kind": "hero",
+   "height": 2.132,
+   "tris": 5900,
+   "draws": 2,
+   "bytes": 576380,
+   "palette": [
+    "#b68157",
+    "#f0c98b",
+    "#1f2e52"
+   ],
+   "title": "Chrono Arachnid",
+   "role": "mage",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.615,
+     0
+    ],
+    "top": [
+     0,
+     2.132,
+     0
+    ],
+    "chest": [
+     0,
+     1.257,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "astral_crescent",
+    "offhand": "astral_aegis",
+    "back": "astral_cape"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "neon": {
+   "file": "assets/models/heroes/neon.glb",
+   "name": "Neon Archmage",
+   "kind": "hero",
+   "height": 2.02,
+   "tris": 5900,
+   "draws": 2,
+   "bytes": 593624,
+   "palette": [
+    "#8e45bd",
+    "#ad2cff",
+    "#2e1d4b"
+   ],
+   "title": "Voltaic Scholar",
+   "role": "mage",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.615,
+     0
+    ],
+    "top": [
+     0,
+     2.02,
+     0
+    ],
+    "chest": [
+     0,
+     1.257,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "neon_staff",
+    "offhand": "neon_tome",
+    "back": "neon_cape"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "requiem": {
+   "file": "assets/models/heroes/requiem.glb",
+   "name": "Requiem",
+   "kind": "hero",
+   "height": 1.879,
+   "tris": 5900,
+   "draws": 2,
+   "bytes": 588064,
+   "palette": [
+    "#d69b53",
+    "#dec8ab",
+    "#8b5d35"
+   ],
+   "title": "Crimson Pontiff",
+   "role": "mage",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.615,
+     0
+    ],
+    "top": [
+     0,
+     1.879,
+     0
+    ],
+    "chest": [
+     0,
+     1.257,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "requiem_staff",
+    "offhand": "requiem_tome",
+    "back": "requiem_cape"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "warden": {
+   "file": "assets/models/heroes/warden.glb",
+   "name": "Healing Warden",
+   "kind": "hero",
+   "height": 2.064,
+   "tris": 5900,
+   "draws": 2,
+   "bytes": 568772,
+   "palette": [
+    "#ddad70",
+    "#976a3e",
+    "#fddda3"
+   ],
+   "title": "Celestial Keeper",
+   "role": "support",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.615,
+     0
+    ],
+    "top": [
+     0,
+     2.064,
+     0
+    ],
+    "chest": [
+     0,
+     1.257,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "warden_staff",
+    "offhand": "warden_tome",
+    "back": "warden_cape"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "tideblaze": {
+   "file": "assets/models/heroes/tideblaze.glb",
+   "name": "Tideblaze",
+   "kind": "hero",
+   "height": 1.791,
+   "tris": 5900,
+   "draws": 2,
+   "bytes": 591692,
+   "palette": [
+    "#f73c0a",
+    "#2a303f",
+    "#0d7ee3"
+   ],
+   "title": "Ranger of Two Tides",
+   "role": "ranger",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.615,
+     0
+    ],
+    "top": [
+     0,
+     1.791,
+     0
+    ],
+    "chest": [
+     0,
+     1.257,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "tideblaze_bow",
+    "back": "tideblaze_cape"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "blooddragon": {
+   "file": "assets/models/heroes/blooddragon.glb",
+   "name": "Blood Dragon",
+   "kind": "hero",
+   "height": 1.932,
+   "tris": 5899,
+   "draws": 2,
+   "bytes": 610456,
+   "palette": [
+    "#77101e",
+    "#cab39f",
+    "#9a7a66"
+   ],
+   "title": "Wyrmblood Reaver",
+   "role": "melee",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.685,
+     0
+    ],
+    "top": [
+     0,
+     1.932,
+     0
+    ],
+    "chest": [
+     0,
+     1.327,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.922,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.922,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3873,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "blood_devourer",
+    "back": "blood_wings"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "vesperarch": {
+   "file": "assets/models/heroes/vesperarch.glb",
+   "name": "Vesperarch",
+   "kind": "hero",
+   "height": 1.915,
+   "tris": 5900,
+   "draws": 2,
+   "bytes": 611344,
+   "palette": [
+    "#ecac55",
+    "#3b5773",
+    "#181f30"
+   ],
+   "title": "Horned Bulwark",
+   "role": "tank",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "run": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "cast": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "shoot": {
+     "dur": 0.4,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "dodge": {
+     "dur": 0.4,
+     "loop": false
+    }
+   },
+   "runSpeed": 3.925,
+   "anchors": {
+    "head": [
+     0,
+     1.615,
+     0
+    ],
+    "top": [
+     0,
+     1.915,
+     0
+    ],
+    "chest": [
+     0,
+     1.257,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.8517,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.8517,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3171,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "gear": {
+    "weapon": "vesperarch_sword",
+    "offhand": "vesperarch_shield"
+   },
+   "notes": "Weapon not included: attach gear to bones.hand_r / hand_l / back (see gear.json). Capes are separate gear."
+  },
+  "clown": {
+   "file": "assets/models/enemies/clown.glb",
+   "name": "The Last Laugh",
+   "kind": "enemy",
+   "height": 2.003,
+   "tris": 2390,
+   "draws": 2,
+   "bytes": 291024,
+   "palette": [
+    "#950310",
+    "#e1c7bc",
+    "#b69595"
+   ],
+   "title": "Elite",
+   "role": "elite",
+   "radius": 0.42,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.8,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "walkSpeed": 1.098,
+   "anchors": {
+    "head": [
+     0,
+     1.668,
+     0
+    ],
+    "top": [
+     0,
+     2.003,
+     0
+    ],
+    "chest": [
+     0,
+     1.309,
+     0
+    ],
+    "cast": [
+     0,
+     1.42,
+     0.62
+    ],
+    "muzzle": [
+     0,
+     1.36,
+     0.7
+    ],
+    "hand_r": [
+     -0.259,
+     0.9044,
+     0.0263
+    ],
+    "hand_l": [
+     0.259,
+     0.9044,
+     0.0263
+    ],
+    "back": [
+     0.0,
+     1.3698,
+     -0.0702
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "notes": "Elite enemy. The horn is baked in (weighted to hand_r); the cape is part of the mesh."
+  },
+  "founder": {
+   "file": "assets/models/bosses/founder.glb",
+   "name": "SMB",
+   "kind": "boss",
+   "height": 2.6,
+   "tris": 11606,
+   "draws": 2,
+   "bytes": 1042656,
+   "palette": [
+    "#be0719",
+    "#ff3221",
+    "#1e1827"
+   ],
+   "title": "The Founder",
+   "role": "secret boss",
+   "radius": 0.52,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.8,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.45,
+     "loop": false,
+     "hit": 0.2
+    },
+    "special": {
+     "dur": 0.6,
+     "loop": false,
+     "hit": 0.3
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "walkSpeed": 1.346,
+   "anchors": {
+    "head": [
+     0,
+     2.035,
+     0
+    ],
+    "top": [
+     0,
+     2.6,
+     0
+    ],
+    "chest": [
+     0,
+     1.595,
+     0
+    ],
+    "cast": [
+     0,
+     1.742,
+     0.76
+    ],
+    "muzzle": [
+     0,
+     1.668,
+     0.859
+    ],
+    "hand_r": [
+     -0.3177,
+     1.0986,
+     0.0323
+    ],
+    "hand_l": [
+     0.3177,
+     1.0986,
+     0.0323
+    ],
+    "back": [
+     0.0,
+     1.6694,
+     -0.0862
+    ],
+    "feet": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "back": "back",
+    "head": "head"
+   },
+   "notes": "NPC / secret boss, 2.6 m. Mace and cape are baked in. Same rig as the heroes, scaled up: hero clips can be retargeted by name (rotations only; scale the hips track)."
+  },
+  "founder_throne": {
+   "file": "assets/models/bosses/founder_throne.glb",
+   "name": "Founder's Throne",
+   "kind": "prop",
+   "height": 2.221,
+   "tris": 2400,
+   "draws": 2,
+   "bytes": 127908,
+   "palette": [
+    "#be0719",
+    "#410714",
+    "#b96a3a"
+   ],
+   "radius": 0.646,
+   "notes": "Static prop (the seat from the SMB throne scene), same scale as founder. No rig, no clips."
+  }
+ }
+}

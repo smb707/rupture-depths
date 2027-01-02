@@ -1,0 +1,1104 @@
+{
+ "notes": [
+  "Origin = grip (hand pieces) or the back bone (capes, wings). +Y runs up the weapon, +Z is its front face. Parent to the bone named in \"attach\" with an identity local transform.",
+  "Bows attach to hand_l (the shoot clip draws with the right hand); twin blades are a right/left pair; everything else in slot \"weapon\" goes in hand_r, \"offhand\" in hand_l.",
+  "\"wings\" is greyscale on purpose: multiply by material.color to tint it. The other wings keep their own colours.",
+  "vesperarch_sword / vesperarch_shield were built for this game (the Vesperarch set shipped without a weapon); every other piece is the source model.",
+  "length = largest extent in metres; bbox = [min, max] in the piece's own space."
+ ],
+ "models": {
+  "astral_aegis": {
+   "file": "assets/models/gear/astral_aegis.glb",
+   "slot": "offhand",
+   "kind": "orb",
+   "set": "astral",
+   "attach": "hand_l",
+   "length": 0.799,
+   "bbox": [
+    [
+     -0.29,
+     0.026,
+     -0.107
+    ],
+    [
+     0.29,
+     0.825,
+     0.107
+    ]
+   ],
+   "palette": [
+    "#b68157",
+    "#f0c98b",
+    "#cb87ff"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 92904
+  },
+  "astral_cape": {
+   "file": "assets/models/gear/astral_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "astral",
+   "attach": "back",
+   "length": 1.491,
+   "bbox": [
+    [
+     -0.486,
+     -1.364,
+     -0.451
+    ],
+    [
+     0.486,
+     0.127,
+     -0.026
+    ]
+   ],
+   "palette": [
+    "#9a35fa",
+    "#f0c98b",
+    "#0d0a24"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 98624
+  },
+  "astral_crescent": {
+   "file": "assets/models/gear/astral_crescent.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "astral",
+   "attach": "hand_r",
+   "length": 2.054,
+   "bbox": [
+    [
+     -0.341,
+     -0.822,
+     -0.038
+    ],
+    [
+     0.296,
+     1.233,
+     0.138
+    ]
+   ],
+   "palette": [
+    "#b68157",
+    "#f0c98b",
+    "#546a98"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 90792
+  },
+  "astral_pendulum": {
+   "file": "assets/models/gear/astral_pendulum.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "astral",
+   "attach": "hand_r",
+   "length": 1.971,
+   "bbox": [
+    [
+     -0.334,
+     -0.788,
+     -0.053
+    ],
+    [
+     0.323,
+     1.182,
+     0.138
+    ]
+   ],
+   "palette": [
+    "#f0c98b",
+    "#b68157",
+    "#591fb4"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 84348
+  },
+  "blood_cape": {
+   "file": "assets/models/gear/blood_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "blooddragon",
+   "attach": "back",
+   "length": 1.449,
+   "bbox": [
+    [
+     -0.272,
+     -1.291,
+     -0.301
+    ],
+    [
+     0.272,
+     0.158,
+     0.027
+    ]
+   ],
+   "palette": [
+    "#a21b29",
+    "#500a14",
+    "#9a7a66"
+   ],
+   "tris": 379,
+   "draws": 1,
+   "bytes": 24016
+  },
+  "blood_devourer": {
+   "file": "assets/models/gear/blood_devourer.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "blooddragon",
+   "attach": "hand_r",
+   "length": 2.311,
+   "bbox": [
+    [
+     -0.202,
+     -0.925,
+     -0.125
+    ],
+    [
+     0.258,
+     1.387,
+     0.132
+    ]
+   ],
+   "palette": [
+    "#77101e",
+    "#de1e21",
+    "#cab39f"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 99768
+  },
+  "blood_wings": {
+   "file": "assets/models/gear/blood_wings.glb",
+   "slot": "back",
+   "kind": "wings",
+   "set": "blooddragon",
+   "attach": "back",
+   "length": 2.494,
+   "bbox": [
+    [
+     -1.247,
+     -1.3,
+     -0.482
+    ],
+    [
+     1.247,
+     0.773,
+     0.027
+    ]
+   ],
+   "palette": [
+    "#a21b29",
+    "#500a14",
+    "#cab39f"
+   ],
+   "tris": 908,
+   "draws": 1,
+   "bytes": 60656
+  },
+  "clown_horn": {
+   "file": "assets/models/gear/clown_horn.glb",
+   "slot": "weapon",
+   "kind": "horn",
+   "set": "clown",
+   "attach": "hand_r",
+   "length": 1.741,
+   "bbox": [
+    [
+     -0.2,
+     -0.522,
+     -0.119
+    ],
+    [
+     0.404,
+     1.219,
+     0.182
+    ]
+   ],
+   "palette": [
+    "#c40314",
+    "#e89a37",
+    "#e1c7bc"
+   ],
+   "tris": 1432,
+   "draws": 1,
+   "bytes": 94672
+  },
+  "founder_mace": {
+   "file": "assets/models/gear/founder_mace.glb",
+   "slot": "weapon",
+   "kind": "mace",
+   "set": "founder",
+   "attach": "hand_r",
+   "length": 2.151,
+   "bbox": [
+    [
+     -0.299,
+     -0.774,
+     -0.06
+    ],
+    [
+     0.255,
+     1.377,
+     0.105
+    ]
+   ],
+   "palette": [
+    "#be0719",
+    "#ff3221",
+    "#ff7352"
+   ],
+   "tris": 1479,
+   "draws": 2,
+   "bytes": 96540
+  },
+  "founder_shield": {
+   "file": "assets/models/gear/founder_shield.glb",
+   "slot": "offhand",
+   "kind": "shield",
+   "set": "founder",
+   "attach": "hand_l",
+   "length": 0.702,
+   "bbox": [
+    [
+     -0.295,
+     -0.351,
+     -0.0
+    ],
+    [
+     0.295,
+     0.351,
+     0.298
+    ]
+   ],
+   "palette": [
+    "#760714",
+    "#1e1827",
+    "#ff7352"
+   ],
+   "tris": 702,
+   "draws": 2,
+   "bytes": 45832
+  },
+  "founder_sword": {
+   "file": "assets/models/gear/founder_sword.glb",
+   "slot": "weapon",
+   "kind": "sword",
+   "set": "founder",
+   "attach": "hand_r",
+   "length": 1.266,
+   "bbox": [
+    [
+     -0.226,
+     -0.114,
+     -0.056
+    ],
+    [
+     0.197,
+     1.152,
+     0.079
+    ]
+   ],
+   "palette": [
+    "#ff3221",
+    "#be0719",
+    "#1e1827"
+   ],
+   "tris": 646,
+   "draws": 2,
+   "bytes": 43880
+  },
+  "neon_cape": {
+   "file": "assets/models/gear/neon_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "neon",
+   "attach": "back",
+   "length": 1.331,
+   "bbox": [
+    [
+     -0.369,
+     -1.256,
+     -0.389
+    ],
+    [
+     0.369,
+     0.076,
+     0.108
+    ]
+   ],
+   "palette": [
+    "#3ff3ff",
+    "#ad2cff",
+    "#8e45bd"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 89156
+  },
+  "neon_orb": {
+   "file": "assets/models/gear/neon_orb.glb",
+   "slot": "offhand",
+   "kind": "orb",
+   "set": "neon",
+   "attach": "hand_l",
+   "length": 0.544,
+   "bbox": [
+    [
+     -0.272,
+     0.026,
+     -0.238
+    ],
+    [
+     0.272,
+     0.571,
+     0.238
+    ]
+   ],
+   "palette": [
+    "#fc35e6",
+    "#3ff3ff",
+    "#8622d0"
+   ],
+   "tris": 1004,
+   "draws": 2,
+   "bytes": 51372
+  },
+  "neon_scepter": {
+   "file": "assets/models/gear/neon_scepter.glb",
+   "slot": "weapon",
+   "kind": "scepter",
+   "set": "neon",
+   "attach": "hand_r",
+   "length": 1.593,
+   "bbox": [
+    [
+     -0.205,
+     -0.542,
+     -0.195
+    ],
+    [
+     0.205,
+     1.052,
+     0.195
+    ]
+   ],
+   "palette": [
+    "#3ff3ff",
+    "#fc35e6",
+    "#8622d0"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 80600
+  },
+  "neon_staff": {
+   "file": "assets/models/gear/neon_staff.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "neon",
+   "attach": "hand_r",
+   "length": 1.792,
+   "bbox": [
+    [
+     -0.228,
+     -0.717,
+     -0.195
+    ],
+    [
+     0.228,
+     1.075,
+     0.195
+    ]
+   ],
+   "palette": [
+    "#3ff3ff",
+    "#fc35e6",
+    "#8e45bd"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 78516
+  },
+  "neon_tome": {
+   "file": "assets/models/gear/neon_tome.glb",
+   "slot": "offhand",
+   "kind": "tome",
+   "set": "neon",
+   "attach": "hand_l",
+   "length": 0.408,
+   "bbox": [
+    [
+     -0.175,
+     0.02,
+     -0.09
+    ],
+    [
+     0.175,
+     0.428,
+     0.09
+    ]
+   ],
+   "palette": [
+    "#a8b3c5",
+    "#ad2cff",
+    "#8e45bd"
+   ],
+   "tris": 712,
+   "draws": 2,
+   "bytes": 41300
+  },
+  "requiem_cape": {
+   "file": "assets/models/gear/requiem_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "requiem",
+   "attach": "back",
+   "length": 1.361,
+   "bbox": [
+    [
+     -0.306,
+     -1.247,
+     -0.352
+    ],
+    [
+     0.306,
+     0.114,
+     -0.009
+    ]
+   ],
+   "palette": [
+    "#dec8ab",
+    "#af0a27",
+    "#8b5d35"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 96432
+  },
+  "requiem_orb": {
+   "file": "assets/models/gear/requiem_orb.glb",
+   "slot": "offhand",
+   "kind": "orb",
+   "set": "requiem",
+   "attach": "hand_l",
+   "length": 0.597,
+   "bbox": [
+    [
+     -0.299,
+     0.026,
+     -0.165
+    ],
+    [
+     0.299,
+     0.623,
+     0.165
+    ]
+   ],
+   "palette": [
+    "#d69b53",
+    "#ef0d2c",
+    "#5b071d"
+   ],
+   "tris": 1160,
+   "draws": 2,
+   "bytes": 61252
+  },
+  "requiem_staff": {
+   "file": "assets/models/gear/requiem_staff.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "requiem",
+   "attach": "hand_r",
+   "length": 2.099,
+   "bbox": [
+    [
+     -0.333,
+     -0.839,
+     -0.046
+    ],
+    [
+     0.317,
+     1.259,
+     0.12
+    ]
+   ],
+   "palette": [
+    "#d69b53",
+    "#dec8ab",
+    "#ef0d2c"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 83464
+  },
+  "requiem_tome": {
+   "file": "assets/models/gear/requiem_tome.glb",
+   "slot": "offhand",
+   "kind": "tome",
+   "set": "requiem",
+   "attach": "hand_l",
+   "length": 0.441,
+   "bbox": [
+    [
+     -0.145,
+     0.02,
+     -0.098
+    ],
+    [
+     0.145,
+     0.461,
+     0.098
+    ]
+   ],
+   "palette": [
+    "#d69b53",
+    "#fad493",
+    "#5b071d"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 86552
+  },
+  "tempest_blade_l": {
+   "file": "assets/models/gear/tempest_blade_l.glb",
+   "slot": "offhand",
+   "kind": "sword",
+   "set": "tempest",
+   "attach": "hand_l",
+   "length": 0.492,
+   "bbox": [
+    [
+     -0.22,
+     0.035,
+     -0.229
+    ],
+    [
+     0.255,
+     0.265,
+     0.263
+    ]
+   ],
+   "palette": [
+    "#10e7ff",
+    "#215cb7",
+    "#103367"
+   ],
+   "tris": 678,
+   "draws": 2,
+   "bytes": 45252
+  },
+  "tempest_blade_r": {
+   "file": "assets/models/gear/tempest_blade_r.glb",
+   "slot": "weapon",
+   "kind": "sword",
+   "set": "tempest",
+   "attach": "hand_r",
+   "length": 0.488,
+   "bbox": [
+    [
+     -0.234,
+     0.022,
+     -0.237
+    ],
+    [
+     0.254,
+     0.277,
+     0.228
+    ]
+   ],
+   "palette": [
+    "#10e7ff",
+    "#215cb7",
+    "#103367"
+   ],
+   "tris": 678,
+   "draws": 2,
+   "bytes": 46172
+  },
+  "tempest_cape": {
+   "file": "assets/models/gear/tempest_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "tempest",
+   "attach": "back",
+   "length": 1.37,
+   "bbox": [
+    [
+     -0.3,
+     -1.203,
+     -0.301
+    ],
+    [
+     0.3,
+     0.167,
+     0.031
+    ]
+   ],
+   "palette": [
+    "#0a9bff",
+    "#437fe2",
+    "#7cacff"
+   ],
+   "tris": 540,
+   "draws": 2,
+   "bytes": 34504
+  },
+  "tempest_staff": {
+   "file": "assets/models/gear/tempest_staff.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "tempest",
+   "attach": "hand_r",
+   "length": 2.296,
+   "bbox": [
+    [
+     -0.328,
+     -0.918,
+     -0.139
+    ],
+    [
+     0.303,
+     1.377,
+     0.112
+    ]
+   ],
+   "palette": [
+    "#0a9bff",
+    "#215cb7",
+    "#a8ffff"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 99832
+  },
+  "tideblaze_bow": {
+   "file": "assets/models/gear/tideblaze_bow.glb",
+   "slot": "weapon",
+   "kind": "bow",
+   "set": "tideblaze",
+   "attach": "hand_l",
+   "length": 1.44,
+   "bbox": [
+    [
+     -0.044,
+     -0.72,
+     -0.224
+    ],
+    [
+     0.088,
+     0.72,
+     0.246
+    ]
+   ],
+   "palette": [
+    "#f73c0a",
+    "#0d7ee3",
+    "#86220d"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 92580
+  },
+  "tideblaze_cape": {
+   "file": "assets/models/gear/tideblaze_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "tideblaze",
+   "attach": "back",
+   "length": 1.231,
+   "bbox": [
+    [
+     -0.385,
+     -1.124,
+     -0.327
+    ],
+    [
+     0.385,
+     0.107,
+     0.009
+    ]
+   ],
+   "palette": [
+    "#f73c0a",
+    "#2a303f",
+    "#0d7ee3"
+   ],
+   "tris": 1480,
+   "draws": 1,
+   "bytes": 97336
+  },
+  "tideblaze_halberd": {
+   "file": "assets/models/gear/tideblaze_halberd.glb",
+   "slot": "weapon",
+   "kind": "halberd",
+   "set": "tideblaze",
+   "attach": "hand_r",
+   "length": 2.151,
+   "bbox": [
+    [
+     -0.36,
+     -0.861,
+     -0.088
+    ],
+    [
+     0.281,
+     1.291,
+     0.123
+    ]
+   ],
+   "palette": [
+    "#f73c0a",
+    "#0d7ee3",
+    "#2a303f"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 90804
+  },
+  "tideblaze_staff": {
+   "file": "assets/models/gear/tideblaze_staff.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "tideblaze",
+   "attach": "hand_r",
+   "length": 2.002,
+   "bbox": [
+    [
+     -0.281,
+     -0.801,
+     -0.053
+    ],
+    [
+     0.281,
+     1.201,
+     0.088
+    ]
+   ],
+   "palette": [
+    "#f73c0a",
+    "#0d7ee3",
+    "#2a303f"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 93312
+  },
+  "vesperarch_shield": {
+   "file": "assets/models/gear/vesperarch_shield.glb",
+   "slot": "offhand",
+   "kind": "shield",
+   "set": "vesperarch",
+   "attach": "hand_l",
+   "length": 1.071,
+   "bbox": [
+    [
+     -0.351,
+     -0.544,
+     -0.035
+    ],
+    [
+     0.351,
+     0.527,
+     0.105
+    ]
+   ],
+   "palette": [
+    "#cbad65",
+    "#19f8e3",
+    "#305265"
+   ],
+   "tris": 240,
+   "draws": 2,
+   "bytes": 13100
+  },
+  "vesperarch_sword": {
+   "file": "assets/models/gear/vesperarch_sword.glb",
+   "slot": "weapon",
+   "kind": "sword",
+   "set": "vesperarch",
+   "attach": "hand_r",
+   "length": 1.071,
+   "bbox": [
+    [
+     -0.237,
+     -0.158,
+     -0.037
+    ],
+    [
+     0.237,
+     0.913,
+     0.037
+    ]
+   ],
+   "palette": [
+    "#cbad65",
+    "#305265",
+    "#19f8e3"
+   ],
+   "tris": 188,
+   "draws": 2,
+   "bytes": 11872
+  },
+  "warden_cape": {
+   "file": "assets/models/gear/warden_cape.glb",
+   "slot": "back",
+   "kind": "cape",
+   "set": "warden",
+   "attach": "back",
+   "length": 1.396,
+   "bbox": [
+    [
+     -0.448,
+     -1.282,
+     -0.422
+    ],
+    [
+     0.448,
+     0.114,
+     0.009
+    ]
+   ],
+   "palette": [
+    "#ddad70",
+    "#fdf9fa",
+    "#66557d"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 89864
+  },
+  "warden_orb": {
+   "file": "assets/models/gear/warden_orb.glb",
+   "slot": "offhand",
+   "kind": "orb",
+   "set": "warden",
+   "attach": "hand_l",
+   "length": 0.58,
+   "bbox": [
+    [
+     -0.29,
+     0.026,
+     -0.189
+    ],
+    [
+     0.29,
+     0.606,
+     0.189
+    ]
+   ],
+   "palette": [
+    "#ddad70",
+    "#fddda3",
+    "#541d84"
+   ],
+   "tris": 1070,
+   "draws": 2,
+   "bytes": 54196
+  },
+  "warden_staff": {
+   "file": "assets/models/gear/warden_staff.glb",
+   "slot": "weapon",
+   "kind": "staff",
+   "set": "warden",
+   "attach": "hand_r",
+   "length": 2.126,
+   "bbox": [
+    [
+     -0.214,
+     -0.85,
+     -0.238
+    ],
+    [
+     0.23,
+     1.275,
+     0.217
+    ]
+   ],
+   "palette": [
+    "#ddad70",
+    "#fddda3",
+    "#541d84"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 78864
+  },
+  "warden_tome": {
+   "file": "assets/models/gear/warden_tome.glb",
+   "slot": "offhand",
+   "kind": "tome",
+   "set": "warden",
+   "attach": "hand_l",
+   "length": 0.573,
+   "bbox": [
+    [
+     -0.21,
+     0.02,
+     -0.105
+    ],
+    [
+     0.21,
+     0.593,
+     0.105
+    ]
+   ],
+   "palette": [
+    "#ddad70",
+    "#dfe0f0",
+    "#bf69ff"
+   ],
+   "tris": 1480,
+   "draws": 2,
+   "bytes": 87336
+  },
+  "wings": {
+   "file": "assets/models/gear/wings.glb",
+   "slot": "back",
+   "kind": "wings",
+   "set": "any",
+   "attach": "back",
+   "length": 2.7,
+   "bbox": [
+    [
+     -1.35,
+     -0.745,
+     -0.522
+    ],
+    [
+     1.35,
+     1.144,
+     -0.04
+    ]
+   ],
+   "palette": [
+    "#828282",
+    "#ffffff",
+    "#b8b8b8"
+   ],
+   "tris": 1468,
+   "draws": 1,
+   "bytes": 98124,
+   "tintable": true
+  },
+  "wings_aureate": {
+   "file": "assets/models/gear/wings_aureate.glb",
+   "slot": "back",
+   "kind": "wings",
+   "set": "any",
+   "attach": "back",
+   "length": 2.961,
+   "bbox": [
+    [
+     -1.481,
+     -0.729,
+     -0.547
+    ],
+    [
+     1.481,
+     1.028,
+     -0.037
+    ]
+   ],
+   "palette": [
+    "#ffd030",
+    "#ff6f03",
+    "#ac2f07"
+   ],
+   "tris": 972,
+   "draws": 1,
+   "bytes": 65400
+  },
+  "wings_crystal": {
+   "file": "assets/models/gear/wings_crystal.glb",
+   "slot": "back",
+   "kind": "wings",
+   "set": "any",
+   "attach": "back",
+   "length": 2.96,
+   "bbox": [
+    [
+     -1.48,
+     -0.825,
+     -0.659
+    ],
+    [
+     1.48,
+     0.941,
+     -0.001
+    ]
+   ],
+   "palette": [
+    "#1035a4",
+    "#7affef",
+    "#9f3fff"
+   ],
+   "tris": 1441,
+   "draws": 1,
+   "bytes": 94400
+  },
+  "wings_dragon": {
+   "file": "assets/models/gear/wings_dragon.glb",
+   "slot": "back",
+   "kind": "wings",
+   "set": "any",
+   "attach": "back",
+   "length": 2.814,
+   "bbox": [
+    [
+     -1.407,
+     -0.883,
+     -0.52
+    ],
+    [
+     1.407,
+     0.999,
+     -0.001
+    ]
+   ],
+   "palette": [
+    "#f2760a",
+    "#120307",
+    "#b10a03"
+   ],
+   "tris": 1082,
+   "draws": 1,
+   "bytes": 72184
+  },
+  "wings_shadow": {
+   "file": "assets/models/gear/wings_shadow.glb",
+   "slot": "back",
+   "kind": "wings",
+   "set": "any",
+   "attach": "back",
+   "length": 2.516,
+   "bbox": [
+    [
+     -1.258,
+     -0.699,
+     -0.568
+    ],
+    [
+     1.258,
+     0.815,
+     -0.001
+    ]
+   ],
+   "palette": [
+    "#6b21fd",
+    "#0a0a1d",
+    "#e58bff"
+   ],
+   "tris": 1480,
+   "draws": 1,
+   "bytes": 97172
+  }
+ }
+}

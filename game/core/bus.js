@@ -1,0 +1,1 @@
+function i(){const c=new Map;return{on(r,o){let e=c.get(r);return e||c.set(r,e=[]),e.push(o),()=>{const n=e.indexOf(o);n>=0&&e.splice(n,1)}},emit(r,o){const e=c.get(r);if(e)for(let t=0;t<e.length;t++)try{e[t](o)}catch(s){console.error("bus",r,s)}const n=c.get("*");if(n)for(let t=0;t<n.length;t++)try{n[t](r,o)}catch(s){console.error("bus *",s)}}}}export{i as createBus};

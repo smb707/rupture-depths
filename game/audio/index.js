@@ -1,0 +1,1 @@
+import{ART2 as o}from"../view/art2/flag.js";import{createAudio as t}from"./engine.js";let r=null;if(o)try{r=(await import("./sample/engine.js")).createAudio}catch(e){console.error("recorded audio",e)}const d=e=>(r||t)(e);export{d as createAudio};

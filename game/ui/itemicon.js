@@ -1,0 +1,1 @@
+import{itemKey as c}from"../data/items.js";function s(t,n){return t?u(t.slot?c(t):null,t.icon,n):null}const _=(t,n)=>t?u(t.key,t.icon,n):null,r={key_vault:"key_boss",shard:"star",quest_item:"scroll"},e=(t,n)=>t&&n&&!n[t]&&r[t]&&n[r[t]]?r[t]:t||null,u=(t,n,o)=>t&&o&&o["it_"+t]?"it_"+t:e(n,o);export{r as OLD_LOOK,s as itemIconId,_ as tipIconId};

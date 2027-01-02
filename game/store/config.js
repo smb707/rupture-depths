@@ -1,0 +1,1 @@
+const r={service:"https://rupture-depths-store.rupturedepths.workers.dev",key:{x:"2qzt9IsR4NPzfiafrFHqQ-HBJIuWE7vlLDRL-VhXxA4",y:"izeEG6ZpH9WPL8_48j5IpgWyQGhxXjPaQYk7CIZ6It8"},live:!0},s=(e=r,t=!1)=>!!((e.live===!0||t)&&e.service&&/^https:\/\//.test(e.service)&&e.key&&e.key.x&&e.key.y);export{r as STORE,s as storeOpen};

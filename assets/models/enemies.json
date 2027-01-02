@@ -1,0 +1,1011 @@
+{
+ "notes": [
+  "Common monsters, built by tools/models/bestiary_build.py. Y up, facing +Z, origin on the ground, metres.",
+  "One skinned mesh, primitives 'body' (vertex colour) and 'glow' (vertex colour, white-hot; its emissiveFactor is white: set material.emissive to the biome tint, glTF emissive ignores vertex colour).",
+  "Colours are neutral greys with warm trims: multiply by the biome tint.",
+  "Vertex normals are stored as normalised bytes (KHR_mesh_quantization, core in three.js GLTFLoader). Faces are flat shaded: vertices are already split per facet.",
+  "flying: the hover height of the body centre is BAKED INTO THE MODEL (origin stays on the ground, so the death clip can drop it to the floor). Do not add it to y again; use it for shadows and aiming.",
+  "clips.hit = seconds from the clip start to the blow. Non-looping clips hold their last frame (death, guard, split, reveal). Channels that equal the rest pose are omitted from a clip.",
+  "walkSpeed (m/s) is the ground speed the walk loop was animated for: scale the loop's timeScale by actualSpeed / walkSpeed and feet will not slide.",
+  "anchors: head = top of the head (health bar / stun stars), cast = where projectiles leave, center = middle of the body (hit sparks).",
+  "Timing follows game/data/enemies.js as it stood on 2026-12-23: every walk loop is animated for that monster's speed, every attack lands (clips.attack.hit) on its atk.windup, and the extra clips match what game/sim/ai.js plays: split (slime death), leap (spider: airborne 0.16-0.65 s), blink (wisp, wraith: played at the arrival point), charge (golem: 0.85 s telegraph then a held ram pose), guard (crab: holds), beam (construct: loop), reveal (mimic), spawn (imp). If a speed or windup changes a lot, re-time the clip in tools/models/bestiary_*.py (warp() does it in one line) and rebuild.",
+  "Loops marked by a turning halo or shard ring (wisp, construct) end a symmetric step further round, not on the identical pose: they are seamless because the ring is built from identical copies."
+ ],
+ "models": {
+  "slime": {
+   "file": "assets/models/enemies/slime.glb",
+   "name": "Brine Jelly",
+   "title": "gel that grew a crystal heart",
+   "height": 0.78,
+   "radius": 0.38,
+   "hitRadius": 0.45,
+   "tris": 432,
+   "draws": 2,
+   "bytes": 58224,
+   "bones": 6,
+   "walkSpeed": 2.2,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 2.0,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.6,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.8,
+     "loop": false,
+     "hit": 0.45
+    },
+    "hit": {
+     "dur": 0.4,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    },
+    "split": {
+     "dur": 0.8,
+     "loop": false,
+     "spawn": 0.0
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     0.78,
+     -0.05
+    ],
+    "cast": [
+     0,
+     0.3,
+     0.4
+    ],
+    "center": [
+     0,
+     0.25,
+     0
+    ]
+   },
+   "palette": [
+    "#808aa8",
+    "#454a61",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.43,
+     -0.013,
+     -0.47
+    ],
+    [
+     0.45,
+     0.78,
+     0.402
+    ]
+   ],
+   "notes": "walk is a hop (1.3 m per hop at 2.2 m/s): the blob holds still on the ground and travels in the air. attack lunges 0.55 m forward. split replaces death for a slime that divides: it tears in two, the core bursts, and two small spent puddles are left where the children came from."
+  },
+  "bat": {
+   "file": "assets/models/enemies/bat.glb",
+   "name": "Gloom Flitter",
+   "title": "cave bat with crystal growing down its spine",
+   "height": 1.68,
+   "radius": 0.3,
+   "hitRadius": 0.4,
+   "tris": 416,
+   "draws": 2,
+   "bytes": 51868,
+   "bones": 8,
+   "walkSpeed": 5.5,
+   "flying": 1.4,
+   "clips": {
+    "idle": {
+     "dur": 0.5,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.4,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.5,
+     "loop": false,
+     "hit": 0.2
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 0.9,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     1.68,
+     0.1
+    ],
+    "cast": [
+     0,
+     1.4,
+     0.26
+    ],
+    "center": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "palette": [
+    "#30333d",
+    "#6b6e7a",
+    "#e6e6eb"
+   ],
+   "bbox": [
+    [
+     -0.456,
+     1.23,
+     -0.27
+    ],
+    [
+     0.456,
+     1.68,
+     0.269
+    ]
+   ],
+   "notes": "Hovers with its body at 1.4 m (baked). idle and walk are both flap cycles (walk = faster, pitched forward). attack swoops 0.5 m forward and 0.4 m down to bite at chest height. death spirals to the floor and ends flat."
+  },
+  "spider": {
+   "file": "assets/models/enemies/spider.glb",
+   "name": "Silk Lurker",
+   "title": "crystal-backed ambush spider",
+   "height": 0.9,
+   "radius": 0.45,
+   "hitRadius": 0.55,
+   "tris": 617,
+   "draws": 2,
+   "bytes": 95672,
+   "bones": 11,
+   "walkSpeed": 3.6,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.2333,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.65,
+     "loop": false,
+     "hit": 0.35
+    },
+    "leap": {
+     "dur": 1.0,
+     "loop": false,
+     "launch": 0.16,
+     "land": 0.65
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     0.5,
+     0.15
+    ],
+    "cast": [
+     0,
+     0.2,
+     0.36
+    ],
+    "center": [
+     0,
+     0.3,
+     -0.05
+    ]
+   },
+   "palette": [
+    "#30333d",
+    "#e6e6eb",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.6,
+     0.0,
+     -0.8
+    ],
+    [
+     0.6,
+     0.9,
+     0.56
+    ]
+   ],
+   "notes": "Eight single-bone legs, aimed and length-scaled so the tips plant. walk = alternating tetrapod. leap: crouch, airborne from clips.leap.launch (0.16 s) to .land (0.65 s) with the legs tucked (the game moves and lifts it), lands with a dip. death collapses flat, legs sprawled."
+  },
+  "wisp": {
+   "file": "assets/models/enemies/wisp.glb",
+   "name": "Drift Lantern",
+   "title": "a lantern-light that got loose",
+   "height": 1.65,
+   "radius": 0.3,
+   "hitRadius": 0.4,
+   "tris": 343,
+   "draws": 2,
+   "bytes": 51672,
+   "bones": 8,
+   "walkSpeed": 3.2,
+   "flying": 1.3,
+   "clips": {
+    "idle": {
+     "dur": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "dur": 1.0,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.8,
+     "loop": false,
+     "hit": 0.45
+    },
+    "blink": {
+     "dur": 0.45,
+     "loop": false,
+     "teleport": 0.0
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     1.6300000000000001,
+     0
+    ],
+    "cast": [
+     0,
+     1.3,
+     0.3
+    ],
+    "center": [
+     0,
+     1.3,
+     0
+    ]
+   },
+   "palette": [
+    "#ffffff",
+    "#30333d",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.329,
+     0.8,
+     -0.3
+    ],
+    [
+     0.365,
+     1.63,
+     0.351
+    ]
+   ],
+   "notes": "Mostly glow. Floats with its centre at 1.3 m (baked). Two counter-rotating shard rings. attack: shards draw in while it swells, bolt leaves at clips.attack.hit from anchors.cast. blink plays at the place it arrives: a spark that flares back to size. death: drops and the shards lie flat round a dim ember."
+  },
+  "golem": {
+   "file": "assets/models/enemies/golem.glb",
+   "name": "Stone Hulk",
+   "title": "a hill that stood up",
+   "height": 2.44,
+   "radius": 0.75,
+   "hitRadius": 0.9,
+   "tris": 931,
+   "draws": 2,
+   "bytes": 112508,
+   "bones": 11,
+   "walkSpeed": 2.0,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.8,
+     "loop": true
+    },
+    "attack": {
+     "dur": 1.0,
+     "loop": false,
+     "hit": 0.55
+    },
+    "charge": {
+     "dur": 1.3,
+     "loop": false,
+     "windup": 0.85,
+     "hold": true
+    },
+    "hit": {
+     "dur": 0.45,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.6,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     2.4,
+     0.1
+    ],
+    "cast": [
+     0,
+     0.3,
+     1.0
+    ],
+    "center": [
+     0,
+     1.5,
+     0.1
+    ]
+   },
+   "palette": [
+    "#a8abb2",
+    "#30333d",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -1.2,
+     0.0,
+     -0.66
+    ],
+    [
+     1.2,
+     2.44,
+     0.52
+    ]
+   ],
+   "notes": "attack: both fists overhead, slam on the ground 1 m in front at clips.attack.hit (0.55 s) - good for a shockwave ring at anchors.cast. charge: 0.85 s telegraph (rears back, scrapes a foot) then a shoulder-down ram pose that holds while it dashes. death: crumbles into a heap, head rolls off."
+  },
+  "imp": {
+   "file": "assets/models/enemies/imp.glb",
+   "name": "Cinder Imp",
+   "title": "little horned firebug with a hot hand",
+   "height": 1.06,
+   "radius": 0.3,
+   "hitRadius": 0.42,
+   "tris": 688,
+   "draws": 2,
+   "bytes": 88276,
+   "bones": 12,
+   "walkSpeed": 3.6,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 1.6,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.3667,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.72,
+     "loop": false,
+     "hit": 0.4
+    },
+    "spawn": {
+     "dur": 0.6,
+     "loop": false
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 0.9,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     1.0,
+     0.03
+    ],
+    "cast": [
+     -0.1,
+     0.9,
+     0.35
+    ],
+    "center": [
+     0,
+     0.5,
+     0.02
+    ]
+   },
+   "palette": [
+    "#808291",
+    "#d1ccc2",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.345,
+     0.0,
+     -0.488
+    ],
+    [
+     0.34,
+     1.06,
+     0.27
+    ]
+   ],
+   "notes": "Caster: its right hand and tail tip glow. attack is an overhand throw with the right hand, release at clips.attack.hit from anchors.cast. walk is a flat-out scamper (3.6 m/s). spawn = summoned: spins up out of the floor (starts tiny)."
+  },
+  "crab": {
+   "file": "assets/models/enemies/crab.glb",
+   "name": "Shellguard",
+   "title": "armoured reef crab with one crusher claw",
+   "height": 0.74,
+   "radius": 0.55,
+   "hitRadius": 0.65,
+   "tris": 801,
+   "draws": 2,
+   "bytes": 108788,
+   "bones": 11,
+   "walkSpeed": 2.4,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 2.0,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.2333,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.8,
+     "loop": false,
+     "hit": 0.45
+    },
+    "guard": {
+     "dur": 0.5,
+     "loop": false,
+     "hold": true
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     0.6,
+     0.1
+    ],
+    "cast": [
+     0.35,
+     0.3,
+     0.95
+    ],
+    "center": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "palette": [
+    "#757887",
+    "#e6e6eb",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.66,
+     0.0,
+     -0.37
+    ],
+    [
+     0.682,
+     0.74,
+     1.058
+    ]
+   ],
+   "notes": "walk is a SIDEWAYS scuttle: the clip itself turns the body a quarter turn (big left claw leading toward +Z) so keep steering the node along +Z as usual; idle/attack face +Z. attack = snap of the big left claw. guard: tucks in and holds its last frame (non-looping): treat it as shielded while held, crossfade to idle to release."
+  },
+  "wraith": {
+   "file": "assets/models/enemies/wraith.glb",
+   "name": "Hollow Shade",
+   "title": "an empty hood with hot claws",
+   "height": 1.92,
+   "radius": 0.4,
+   "hitRadius": 0.5,
+   "tris": 691,
+   "draws": 2,
+   "bytes": 77220,
+   "bones": 9,
+   "walkSpeed": 3.4,
+   "flying": 0.15,
+   "clips": {
+    "idle": {
+     "dur": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "dur": 1.2,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.7,
+     "loop": false,
+     "hit": 0.35
+    },
+    "blink": {
+     "dur": 0.45,
+     "loop": false,
+     "teleport": 0.0
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.2,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     1.92,
+     -0.05
+    ],
+    "cast": [
+     0.0,
+     1.1,
+     0.45
+    ],
+    "center": [
+     0,
+     1.2,
+     0
+    ]
+   },
+   "palette": [
+    "#9ea3b2",
+    "#57596b",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.689,
+     0.05,
+     -0.792
+    ],
+    [
+     0.689,
+     1.975,
+     0.43
+    ]
+   ],
+   "notes": "No legs: glides with the hem about 0.15 m off the floor (that hover is baked, hence flying). attack = right-hand rake across the front. blink plays at the place it arrives: collapses to a point at chest height in 0.1 s and unfurls spinning. death: the cloth settles flat."
+  },
+  "wolf": {
+   "file": "assets/models/enemies/wolf.glb",
+   "name": "Thornback Wolf",
+   "title": "dire wolf with a mane of crystal",
+   "height": 1.56,
+   "radius": 0.5,
+   "hitRadius": 0.7,
+   "tris": 778,
+   "draws": 2,
+   "bytes": 85652,
+   "bones": 12,
+   "walkSpeed": 5.0,
+   "flying": 0,
+   "shoulder": 1.12,
+   "length": 2.3,
+   "clips": {
+    "idle": {
+     "dur": 2.4,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.4333,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.65,
+     "loop": false,
+     "hit": 0.3
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     1.45,
+     0.8
+    ],
+    "cast": [
+     0,
+     1.05,
+     1.25
+    ],
+    "center": [
+     0,
+     0.85,
+     0.1
+    ]
+   },
+   "palette": [
+    "#666978",
+    "#383b47",
+    "#bdbdc2"
+   ],
+   "bbox": [
+    [
+     -0.38,
+     0.0,
+     -1.14
+    ],
+    [
+     0.38,
+     1.56,
+     1.222
+    ]
+   ],
+   "notes": "walk is a full gallop tuned for 5 m/s (it is a fast melee chaser): scale timeScale down to about 0.5 and it still reads as a lope. attack = pounce 0.55 m forward with a bite. death: falls onto its flank."
+  },
+  "thornbud": {
+   "file": "assets/models/enemies/thornbud.glb",
+   "name": "Thornbud",
+   "title": "rooted flytrap that spits",
+   "height": 1.27,
+   "radius": 0.35,
+   "hitRadius": 0.5,
+   "tris": 482,
+   "draws": 2,
+   "bytes": 59308,
+   "bones": 9,
+   "walkSpeed": 0.0,
+   "flying": 0,
+   "rooted": true,
+   "clips": {
+    "idle": {
+     "dur": 2.6,
+     "loop": true
+    },
+    "walk": {
+     "dur": 2.0,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.9,
+     "loop": false,
+     "hit": 0.5
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.3,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     1.27,
+     0.08
+    ],
+    "cast": [
+     0,
+     1.0,
+     0.5
+    ],
+    "center": [
+     0,
+     0.7,
+     0
+    ]
+   },
+   "palette": [
+    "#bdbfc4",
+    "#616670",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.713,
+     0.0,
+     -0.607
+    ],
+    [
+     0.713,
+     1.27,
+     0.75
+    ]
+   ],
+   "notes": "A turret: it never moves. walk = a wider hunting sway (use it while it has a target). attack: coils back, whips forward and spits from anchors.cast at clips.attack.hit, with recoil. death: wilts until the head rests nose-down on the floor."
+  },
+  "beetle": {
+   "file": "assets/models/enemies/beetle.glb",
+   "name": "Blister Beetle",
+   "title": "armoured charger with a ram horn",
+   "height": 0.8,
+   "radius": 0.45,
+   "hitRadius": 0.6,
+   "tris": 740,
+   "draws": 2,
+   "bytes": 96868,
+   "bones": 10,
+   "walkSpeed": 4.4,
+   "flying": 0,
+   "chargeSpeed": 4.4,
+   "length": 1.3,
+   "clips": {
+    "idle": {
+     "dur": 2.2,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.2,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.75,
+     "loop": false,
+     "hit": 0.4
+    },
+    "charge": {
+     "dur": 0.2,
+     "loop": true,
+     "speed": 4.4
+    },
+    "hit": {
+     "dur": 0.3,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     0.8,
+     0.7
+    ],
+    "cast": [
+     0,
+     0.5,
+     0.8
+    ],
+    "center": [
+     0,
+     0.33,
+     -0.05
+    ]
+   },
+   "palette": [
+    "#7a7d8f",
+    "#30333d",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.524,
+     0.0,
+     -0.55
+    ],
+    [
+     0.524,
+     0.8,
+     0.76
+    ]
+   ],
+   "notes": "walk = alternating-tripod scurry at 4.4 m/s. charge is the same run as a loop with the head down and the wing cases flared over the glowing wings. attack = horn toss with the cases thrown wide and the body swelling: at half speed it is the fuse of the explosion, peak at clips.attack.hit. death: flips onto its back."
+  },
+  "construct": {
+   "file": "assets/models/enemies/construct.glb",
+   "name": "Hour Engine",
+   "title": "brass-and-crystal clockwork guard under a turning halo",
+   "height": 2.06,
+   "radius": 0.45,
+   "hitRadius": 0.6,
+   "tris": 679,
+   "draws": 2,
+   "bytes": 83444,
+   "bones": 12,
+   "walkSpeed": 1.8,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "dur": 0.6667,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.82,
+     "loop": false,
+     "hit": 0.45
+    },
+    "beam": {
+     "dur": 1.0,
+     "loop": true
+    },
+    "hit": {
+     "dur": 0.4,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.4,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     2.06,
+     0
+    ],
+    "cast": [
+     0,
+     1.4,
+     0.3
+    ],
+    "beam": [
+     0,
+     1.45,
+     0.6
+    ],
+    "center": [
+     0,
+     1.25,
+     0
+    ]
+   },
+   "palette": [
+    "#b8bdc7",
+    "#c79e57",
+    "#e6b85c"
+   ],
+   "bbox": [
+    [
+     -0.56,
+     0.0,
+     -0.43
+    ],
+    [
+     0.56,
+     2.12,
+     0.43
+    ]
+   ],
+   "notes": "Right forearm is a crystal blade (glow). attack = level slash, right to left, about 1.2 m reach. beam = looping channel pose: the halo swings down in front of the chest as a lens; fire the beam from anchors.beam along +Z. The halo has 4-fold symmetry and turns 90 degrees per idle/walk loop. death: halo drops, body topples backwards."
+  },
+  "mimic": {
+   "file": "assets/models/enemies/mimic.glb",
+   "name": "Gilded Maw",
+   "title": "a chest that is not a chest",
+   "height": 0.68,
+   "radius": 0.5,
+   "hitRadius": 0.6,
+   "tris": 507,
+   "draws": 2,
+   "bytes": 53840,
+   "bones": 4,
+   "walkSpeed": 4.6,
+   "flying": 0,
+   "clips": {
+    "idle": {
+     "dur": 1.0,
+     "loop": true
+    },
+    "reveal": {
+     "dur": 0.9,
+     "loop": false
+    },
+    "walk": {
+     "dur": 0.3667,
+     "loop": true
+    },
+    "attack": {
+     "dur": 0.7,
+     "loop": false,
+     "hit": 0.35
+    },
+    "hit": {
+     "dur": 0.35,
+     "loop": false
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false
+    }
+   },
+   "anchors": {
+    "head": [
+     0,
+     0.75,
+     0
+    ],
+    "cast": [
+     0,
+     0.45,
+     0.4
+    ],
+    "center": [
+     0,
+     0.35,
+     0
+    ]
+   },
+   "palette": [
+    "#66594f",
+    "#e6b85c",
+    "#ede6d1"
+   ],
+   "bbox": [
+    [
+     -0.497,
+     -0.006,
+     -0.317
+    ],
+    [
+     0.497,
+     0.692,
+     0.351
+    ]
+   ],
+   "notes": "idle is a dead-still closed chest (bind pose): use it while disguised. reveal plays once when it wakes and ends in the awake stance (lid ajar, tongue out) that walk/attack/hit/death start from. walk = long bounds (1.7 m each at 4.6 m/s), lid chomps on each landing. death ends as an open chest with the tongue out. Wood is warm grey-brown: tint lightly."
+  }
+ }
+}

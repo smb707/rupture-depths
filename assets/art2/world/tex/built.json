@@ -1,0 +1,802 @@
+{
+"coral_mud": {
+"src": "polyhaven/coral_mud_01",
+"size": 3.4,
+"contrast": 0.5,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"sea_tiles": {
+"src": "polyhaven/seaworn_stone_tiles",
+"size": 3.2,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"mosaic": {
+"src": "ambientcg/Tiles020",
+"size": 2.4,
+"contrast": 0.6,
+"sat": 0.6,
+"metal": 0,
+"rough": 0.7
+},
+"river_pebbles": {
+"src": "polyhaven/ganges_river_pebbles",
+"size": 2.6,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"rock_soft": {
+"src": "ambientcg/Rock015",
+"size": 4,
+"contrast": 1,
+"sat": 0.8,
+"metal": 0,
+"rough": 1
+},
+"rock_layer": {
+"src": "ambientcg/Rock026",
+"size": 4.5,
+"contrast": 0.55,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"rock_shelf": {
+"src": "ambientcg/Rock023",
+"size": 3.6,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"coral_wall": {
+"src": "polyhaven/coral_fort_wall_03",
+"size": 2.8,
+"contrast": 0.75,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"coral_ground": {
+"src": "polyhaven/coral_ground_02",
+"size": 2.4,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"path_moss": {
+"src": "polyhaven/stone_pathway_02",
+"size": 3.2,
+"contrast": 0.75,
+"sat": 1,
+"metal": 0,
+"rough": 1
+},
+"boardwalk": {
+"src": "polyhaven/weathered_planks",
+"size": 2.6,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"pebble_mosaic": {
+"src": "ambientcg/Rocks023",
+"size": 2.8,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"moss": {
+"src": "ambientcg/Moss003",
+"size": 2.4,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"mossy_rock": {
+"src": "polyhaven/mossy_rock",
+"size": 3,
+"contrast": 0.8,
+"sat": 1,
+"metal": 0,
+"rough": 1
+},
+"large_pebbles": {
+"src": "polyhaven/large_pebbles",
+"size": 2.4,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"court_tiles": {
+"src": "ambientcg/PavingStones133",
+"size": 3.2,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"path_flag": {
+"src": "polyhaven/stone_pathway",
+"size": 3,
+"contrast": 0.65,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"parquet": {
+"src": "ambientcg/WoodFloor034",
+"size": 2.6,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"grass": {
+"src": "ambientcg/Grass004",
+"size": 2.4,
+"contrast": 0.8,
+"sat": 1,
+"metal": 0,
+"rough": 1
+},
+"plaster": {
+"src": "polyhaven/white_plaster_02",
+"size": 3,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"roof_grey": {
+"src": "polyhaven/grey_roof_tiles_02",
+"size": 2.4,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"japan_wall": {
+"src": "polyhaven/japanese_stone_wall",
+"size": 3,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"lacquer": {
+"src": "polyhaven/lacquered_cherry_wood",
+"size": 1.6,
+"contrast": 0.7,
+"sat": 0.5,
+"metal": 0,
+"rough": 0.8
+},
+"dark_planks": {
+"src": "polyhaven/dark_wooden_planks",
+"size": 2.6,
+"contrast": 0.85,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"wood_strip": {
+"src": "ambientcg/WoodFloor008",
+"size": 2.2,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"black_slabs": {
+"src": "ambientcg/Tiles045",
+"size": 3,
+"contrast": 0.8,
+"sat": 0.5,
+"metal": 0,
+"rough": 1.2
+},
+"block_wall": {
+"src": "polyhaven/medieval_blocks_03",
+"size": 3.4,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"cobble_dark": {
+"src": "polyhaven/rock_wall_16",
+"size": 2.6,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"slab_worn": {
+"src": "ambientcg/PavingStones081",
+"size": 3.4,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"slab_rough": {
+"src": "ambientcg/PavingStones083",
+"size": 3.2,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"hex_stone": {
+"src": "ambientcg/PavingStones075",
+"size": 3,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"snow": {
+"src": "ambientcg/Snow002",
+"size": 3.6,
+"contrast": 1.3,
+"sat": 1,
+"metal": 0,
+"rough": 1
+},
+"snow_rough": {
+"src": "ambientcg/Snow013",
+"size": 3.2,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"rock_dark": {
+"src": "ambientcg/Rock031",
+"size": 4,
+"contrast": 0.6,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"marble": {
+"src": "ambientcg/Marble012",
+"size": 3.4,
+"contrast": 0.8,
+"sat": 0.8,
+"metal": 0,
+"rough": 1.1
+},
+"marble_tiles": {
+"src": "polyhaven/large_floor_tiles_02",
+"size": 4,
+"contrast": 0.45,
+"sat": 0.6,
+"metal": 0,
+"rough": 0.8
+},
+"deco_tiles": {
+"src": "ambientcg/Tiles079",
+"size": 2.8,
+"contrast": 0.45,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"white_blocks": {
+"src": "polyhaven/white_sandstone_blocks_02",
+"size": 3.2,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"travertine": {
+"src": "ambientcg/Travertine009",
+"size": 3,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"gold_old": {
+"src": "ambientcg/Metal007",
+"size": 2,
+"contrast": 0.9,
+"sat": 0.7,
+"metal": 1,
+"rough": 1
+},
+"plate_grid": {
+"src": "polyhaven/rusty_metal_grid",
+"size": 3,
+"contrast": 0.7,
+"sat": 0.5,
+"metal": 0.4,
+"rough": 1
+},
+"plate_rust": {
+"src": "ambientcg/MetalPlates013",
+"size": 3,
+"contrast": 0.7,
+"sat": 0.9,
+"metal": 0.5,
+"rough": 1
+},
+"checker": {
+"src": "ambientcg/Tiles012",
+"size": 4,
+"contrast": 0.4,
+"sat": 0.8,
+"metal": 0,
+"rough": 1.4
+},
+"crypt_wall": {
+"src": "polyhaven/stone_wall_04",
+"size": 3.2,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"bone_marble": {
+"src": "ambientcg/Marble020",
+"size": 2.6,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"rock_blocks": {
+"src": "polyhaven/rock_wall_08",
+"size": 3,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"felt": {
+"src": "ambientcg/Carpet012",
+"size": 2,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"ice": {
+"src": "ambientcg/Ice001",
+"size": 4,
+"contrast": 0.45,
+"sat": 0.7,
+"metal": 0,
+"rough": 0.7
+},
+"ice_deep": {
+"src": "ambientcg/Ice003",
+"size": 4,
+"contrast": 0.5,
+"sat": 0.6,
+"metal": 0,
+"rough": 0.8
+},
+"carpet": {
+"src": "ambientcg/Carpet013",
+"size": 2.4,
+"contrast": 0.8,
+"sat": 0.7,
+"metal": 0,
+"rough": 1
+},
+"velvet": {
+"src": "polyhaven/velour_velvet",
+"size": 2,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"knit": {
+"src": "ambientcg/Fabric018",
+"size": 1.6,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"candy": {
+"src": "ambientcg/Candy001",
+"size": 2,
+"contrast": 0.7,
+"sat": 0.8,
+"metal": 0,
+"rough": 1
+},
+"jacquard": {
+"src": "polyhaven/quatrefoil_jacquard_fabric",
+"size": 2,
+"contrast": 0.7,
+"sat": 0.8,
+"metal": 0,
+"rough": 1
+},
+"moon": {
+"src": "polyhaven/moon_01",
+"size": 4.5,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"moon_flat": {
+"src": "polyhaven/moon_flat_macro_01",
+"size": 4,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"marble_dark": {
+"src": "ambientcg/Marble016",
+"size": 3.4,
+"contrast": 0.6,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"onyx": {
+"src": "ambientcg/Onyx015",
+"size": 3,
+"contrast": 1,
+"sat": 0.8,
+"metal": 0,
+"rough": 0.9
+},
+"tile_grid": {
+"src": "ambientcg/Tiles108",
+"size": 2.6,
+"contrast": 0.8,
+"sat": 0.5,
+"metal": 0,
+"rough": 1
+},
+"marble_black": {
+"src": "ambientcg/Marble009",
+"size": 3.2,
+"contrast": 0.45,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"rock_vein": {
+"src": "ambientcg/Rock060",
+"size": 4,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"forest_grass": {
+"src": "polyhaven/forrest_ground_01",
+"size": 2.8,
+"contrast": 0.75,
+"sat": 1,
+"metal": 0,
+"rough": 1
+},
+"cobble": {
+"src": "polyhaven/cobblestone_floor_08",
+"size": 2.6,
+"contrast": 0.75,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"cobble_sq": {
+"src": "polyhaven/cobblestone_square",
+"size": 2.4,
+"contrast": 0.75,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"dirt_path": {
+"src": "polyhaven/grass_path_2",
+"size": 2.6,
+"contrast": 0.75,
+"sat": 1,
+"metal": 0,
+"rough": 1
+},
+"town_wall": {
+"src": "polyhaven/castle_wall_varriation",
+"size": 2.6,
+"contrast": 0.75,
+"sat": 0.9,
+"metal": 0,
+"rough": 1
+},
+"river_rocks": {
+"src": "polyhaven/river_small_rocks",
+"size": 2.4,
+"contrast": 0.75,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"warm_blocks": {
+"src": "polyhaven/medieval_blocks_05",
+"size": 2,
+"contrast": 0.75,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"wood_dark": {
+"src": "polyhaven/dark_wood",
+"size": 1.6,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"planks": {
+"src": "polyhaven/wood_planks",
+"size": 2,
+"contrast": 0.85,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"iron": {
+"src": "ambientcg/Metal046B",
+"size": 1.6,
+"contrast": 0.8,
+"sat": 0.5,
+"metal": 1,
+"rough": 1
+},
+"steel": {
+"src": "ambientcg/Metal009",
+"size": 1.2,
+"contrast": 0.9,
+"sat": 0.5,
+"metal": 1,
+"rough": 1
+},
+"stone": {
+"src": "ambientcg/Rock025",
+"size": 2.4,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"stone_rough": {
+"src": "ambientcg/Rock048",
+"size": 2.4,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"thatch": {
+"src": "ambientcg/ThatchedRoof001A",
+"size": 2,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"cloth": {
+"src": "ambientcg/Fabric045",
+"size": 1.2,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"leather": {
+"src": "ambientcg/Leather037",
+"size": 1,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"bark": {
+"src": "polyhaven/bark_brown_02",
+"size": 1.6,
+"contrast": 0.85,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"leaf": {
+"src": "polyhaven/leafy_grass",
+"size": 1.6,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"paper": {
+"src": "ambientcg/Paper003",
+"size": 1.4,
+"contrast": 1,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"rope": {
+"src": "ambientcg/Rope001",
+"size": 0.4,
+"contrast": 0.8,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"glaze": {
+"src": "ambientcg/GlazedTerracotta001",
+"size": 1.4,
+"contrast": 0.8,
+"sat": 0.5,
+"metal": 0,
+"rough": 0.8
+},
+"coral": {
+"src": "ambientcg/Rock045",
+"size": 1.4,
+"contrast": 0.9,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"iron_plate": {
+"src": "polyhaven/metal_plate_02",
+"size": 4.4,
+"contrast": 0.6,
+"sat": 0.5,
+"metal": 0.35,
+"rough": 1
+},
+"rivet_plate": {
+"src": "ambientcg/MetalPlates002",
+"size": 4.2,
+"contrast": 0.55,
+"sat": 0.4,
+"metal": 0.35,
+"rough": 1
+},
+"crack_slab": {
+"src": "polyhaven/cracked_concrete",
+"size": 4.6,
+"contrast": 1.05,
+"sat": 0.5,
+"metal": 0,
+"rough": 1
+},
+"bog_mud": {
+"src": "polyhaven/brown_mud_03",
+"size": 3.6,
+"contrast": 0.6,
+"sat": 0.6,
+"metal": 0,
+"rough": 0.55
+},
+"mossy_flags": {
+"src": "ambientcg/Tiles130",
+"size": 4.6,
+"contrast": 0.6,
+"sat": 0.8,
+"metal": 0,
+"rough": 0.9
+},
+"moss_soft": {
+"src": "ambientcg/Moss002",
+"size": 3.2,
+"contrast": 0.8,
+"sat": 0.7,
+"metal": 0,
+"rough": 1
+},
+"sand_slab": {
+"src": "polyhaven/sandstone_blocks_08",
+"size": 5.0,
+"contrast": 1.5,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"sand_drift": {
+"src": "ambientcg/Ground080",
+"size": 3.4,
+"contrast": 1.1,
+"sat": 0.8,
+"metal": 0,
+"rough": 1
+},
+"sand_wall": {
+"src": "polyhaven/sandstone_blocks_05",
+"size": 4.0,
+"contrast": 0.7,
+"sat": 0.6,
+"metal": 0,
+"rough": 1
+},
+"comb": {
+"src": "polyhaven/hexagonal_concrete_paving",
+"size": 6.0,
+"contrast": 0.8,
+"sat": 0.5,
+"metal": 0,
+"rough": 0.7
+},
+"amber_wave": {
+"src": "ambientcg/Onyx007",
+"size": 4.2,
+"contrast": 0.7,
+"sat": 0.8,
+"metal": 0,
+"rough": 13
+},
+"steel_grate": {
+"src": "polyhaven/metal_grate_rusty",
+"size": 4.6,
+"contrast": 0.7,
+"sat": 0.3,
+"metal": 0.5,
+"rough": 0.9
+},
+"fort_wall": {
+"src": "polyhaven/rough_block_wall",
+"size": 5.4,
+"contrast": 0.75,
+"sat": 0.5,
+"metal": 0,
+"rough": 1
+},
+"fort_slab": {
+"src": "ambientcg/PavingStones115A",
+"size": 5.0,
+"contrast": 0.6,
+"sat": 0.4,
+"metal": 0,
+"rough": 1
+},
+"big_pave": {
+"src": "polyhaven/precast_stone_paving",
+"size": 5.0,
+"contrast": 0.7,
+"sat": 0.4,
+"metal": 0,
+"rough": 1
+},
+"crack_rock": {
+"src": "polyhaven/rock_boulder_cracked",
+"size": 5.0,
+"contrast": 0.8,
+"sat": 0.3,
+"metal": 0,
+"rough": 1
+},
+"forge_brick": {
+"src": "polyhaven/volcanic_herringbone_01",
+"size": 4.6,
+"contrast": 0.6,
+"sat": 0.35,
+"metal": 0,
+"rough": 0.9
+}
+}

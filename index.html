@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0d0b14">
+<title>Rupture Depths</title>
+<link rel="stylesheet" href="./game/ui/theme.css">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rupture Depths">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui"></div>
+<script type="importmap">
+{"imports":{"three":"./assets/lib/three.module.js","three/addons/":"./assets/lib/jsm/"}}
+</script>
+<script>
+// Rupture Depths on the web: what the page needs that the Android shell gave it (owner: Astra). tools/build/build-web.py
+// puts this file, inline, into the staged index.html IN PLACE OF the game's own script tag, and fills in the build id.
+//
+//   * starts the game (game/main.js) under the service worker of its own build; when an older build's worker is still in charge it asks the new one
+//     to take over first, and where that cannot be had, lets the old build play one whole session by itself (see "start the game" below):
+//     never two builds in one session;
+//   * "Play offline": fetches every file of the game into the cache, with progress, when the player asks; after an update, by itself for a player
+//     who had the build before it saved (the same line, in the background);
+//   * iPhone / iPad in Safari: a hint to add the game to the Home Screen (full screen, and saves that Safari does not
+//     clear after a week away); a "turn your phone" screen in portrait, since a web page cannot lock the rotation;
+//   * keeps the screen awake while the game is in front, and asks the browser to keep the saves.
+(function () {
+  var BUILD = '1.6.2-9de873437a', CACHE = 'rd-' + BUILD, MB = +'189';
+  var ua = navigator.userAgent, ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var standalone = navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches);
+  var testing = /[?&]test\b/.test(location.search);
+  var store = null; try { store = window.localStorage; store.getItem('x'); } catch (e) { store = null; }
+  var get = function (k) { try { return store ? store.getItem(k) : null; } catch (e) { return null; } };
+  var set = function (k, v) { try { if (store) store.setItem(k, v); } catch (e) { /* private mode */ } };
+
+  // ---------- start the game under the right service worker ----------
+  // One session, one build. The page of a new build can arrive while an OLDER build's worker is still in charge (that worker fetched it). Then:
+  //   * the new worker is asked to take over ('rd-activate', web/sw.js) as soon as it is installed, and the page reloads under it: the usual update;
+  //   * if it is not ready in WAIT ms and the old build is whole on this device ("Play offline" had finished for it), the OLD game starts and keeps
+  //     its own files for this whole session: nothing asks the new worker to take over once a game runs. It takes over at the next launch;
+  //   * if the old build is NOT whole here, its worker would fetch what it lacks from the host, which holds the new build: two builds in one session.
+  //     So the page waits for the new worker for as long as the browser says there is a connection (a line says so; after WAIT ms a tap on it starts the
+  //     old copy anyway), and starts the old copy by itself only once the browser says there is none (then nothing can be fetched at all);
+  //   * an update that did not finish at an earlier launch ('rdweb_pending') does not cost that wait again: with the old build whole, the game starts
+  //     at once and the update goes on in the background.
+  //   * asking the new worker to take over cannot be taken back. So once asked, this page never starts the old game: it waits for the hand-over and
+  //     reloads (after 20 s it reloads anyway; a page that finds itself asked-and-reloaded with the old worker still there asks no more and plays the old).
+  var started = false, own = true, WAIT = 8000;      // own: no worker of ANOTHER build is in charge of this page (then nothing here may fill this build's cache)
+  var autoOffline = function () {}, onOwn = false;
+  function start() {
+    if (started) return; started = true;
+    var note = document.getElementById('rdw-wait'); if (note) note.remove();
+    var s = document.createElement('script'); s.type = 'module'; s.src = './game/main.js'; document.body.appendChild(s);
+  }
+  var sw = 'serviceWorker' in navigator && window.isSecureContext && !testing ? navigator.serviceWorker : null;
+  if (!sw) start();
+  else {
+    var reloaded = false;
+    sw.addEventListener('controllerchange', function () { if (!started && !reloaded) { reloaded = true; location.reload(); } });
+    var reg = sw.register('./sw.js', { scope: './' }).catch(function (e) { console.warn('offline cache unavailable', e); return null; });
+    if (!sw.controller) start();                                 // first visit: everything comes from the network, the worker takes over next time
+    else {
+      fetch('./__build', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }).then(function (b) {
+        if (b === BUILD) { if (get('rdweb_pending')) set('rdweb_pending', ''); if (get('rdweb_asked')) set('rdweb_asked', ''); start(); onOwn = true; autoOffline(); return; }
+        // an older build's worker is in charge
+        own = false;
+        var whole = !!b && get('rdweb_offline') === b, again = get('rdweb_pending') === BUILD; set('rdweb_pending', BUILD);
+        var was = (get('rdweb_asked') || '').split('|'), stuck = was[0] === BUILD && Date.now() - (+was[1] || 0) < 120000;      // asked moments ago, reloaded, and still the old worker
+        var asked = false, note = null;
+        var say = function (text, tap) { if (!note) note = el('rdw-wait', ''); note.textContent = text; note.onclick = tap || null; };
+        var old = function () { if (!asked) start(); };          // the old build, for this whole session. Never once the new worker was asked to take over:
+        var take = function (w) {                                // that cannot be taken back, so from then on the page only waits for it and reloads
+          if (!w || stuck) return;
+          var go = function () {
+            if (started || asked || w.state !== 'installed') return;
+            asked = true; set('rdweb_asked', BUILD + '|' + Date.now()); say('Updating the game\u2026');
+            try { w.postMessage('rd-activate'); } catch (e) { /* gone: the reload below sorts it out */ }
+            setTimeout(function () { if (!started && !reloaded) { reloaded = true; location.reload(); } }, 20000);
+          };
+          go(); w.addEventListener('statechange', go);
+        };
+        reg.then(function (r) {
+          var offline = navigator.onLine === false;
+          if (r && !offline) {
+            take(r.waiting); take(r.installing); r.addEventListener('updatefound', function () { take(r.installing); });
+            if (r.update) r.update().catch(function () {});
+          }
+          // On a retry, check an already installed worker before booting the
+          // old game. Otherwise the old page wins every time registration is async.
+          if (whole && again && !stuck) old();
+        });
+        // register() can wait for the worker download. Start the grace period
+        // as soon as the controlling worker identifies the cached build.
+        // old() still refuses to boot once we have requested activation.
+        if (navigator.onLine === false) return old();                             // no connection: the copy on this device, at once
+        if (whole) return setTimeout(old, stuck ? 0 : again ? 750 : WAIT);
+        // the old copy is not whole: wait for the new build rather than mix two
+        var t0 = Date.now();
+        var tick = setInterval(function () {
+          if (started) return clearInterval(tick);
+          if (asked) return;
+          if (navigator.onLine === false) { clearInterval(tick); return old(); }
+          if (!note && Date.now() - t0 >= 1500) say('Updating the game\u2026');
+          if (note && !note.onclick && Date.now() - t0 >= (again || stuck ? 0 : WAIT)) say('Still updating. Tap here to play the copy on this device', function () { if (!asked) { clearInterval(tick); start(); } });
+        }, 250);
+      });
+    }
+  }
+
+  // ---------- small pieces of interface ----------
+  var css = document.createElement('style');
+  css.textContent =
+    '.rdw { font: 600 13px/1.25 system-ui, -apple-system, "Segoe UI", sans-serif; color: #f3e9d2; -webkit-user-select: none; user-select: none; }' +
+    '#rdw-turn { position: fixed; inset: 0; z-index: 2147483647; background: #0d0b14; display: none; align-items: center; justify-content: center; flex-direction: column; gap: 18px; text-align: center; padding: 24px; font-size: 17px; }' +
+    '#rdw-turn i { width: 54px; height: 92px; border: 3px solid #d9b25c; border-radius: 12px; display: block; animation: rdw-turn 2.4s ease-in-out infinite; }' +
+    '@keyframes rdw-turn { 0%, 25% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }' +
+    '@media (orientation: portrait) and (pointer: coarse) { #rdw-turn { display: flex; } }' +
+    '#rdw-hint { position: fixed; z-index: 2147483646; left: 50%; top: calc(10px + env(safe-area-inset-top, 0px)); transform: translateX(-50%); max-width: min(92vw, 520px); background: rgba(24, 16, 40, .96); border: 1px solid #d9b25c; border-radius: 12px; padding: 10px 40px 10px 14px; box-shadow: 0 6px 22px rgba(0, 0, 0, .6); }' +
+    '#rdw-hint b { color: #ffd98a; } #rdw-hint u { position: absolute; right: 4px; top: 2px; width: 34px; height: 34px; text-decoration: none; font-size: 20px; line-height: 34px; text-align: center; cursor: pointer; }' +
+    '#rdw-off { position: fixed; z-index: 2147483645; left: calc(12px + env(safe-area-inset-left, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); background: rgba(24, 16, 40, .92); border: 1px solid #6b5a8e; border-radius: 10px; padding: 9px 13px; cursor: pointer; touch-action: manipulation; }' +
+    '#rdw-wait { position: fixed; z-index: 2147483645; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(24, 16, 40, .92); border: 1px solid #6b5a8e; border-radius: 10px; padding: 11px 16px; text-align: center; touch-action: manipulation; }' +
+    '#rdw-off.busy { cursor: default; } #rdw-off.done { border-color: #5fae6b; color: #bfe8c4; } #rdw-off[hidden] { display: none; }';
+  document.head.appendChild(css);
+  var el = function (id, html) { var d = document.createElement('div'); d.id = id; d.className = 'rdw'; d.innerHTML = html; document.body.appendChild(d); return d; };
+
+  el('rdw-turn', '<i></i><div>Turn your phone sideways to play</div>');
+
+  if (ios && !standalone && !testing && get('rdweb_hint') !== BUILD) {
+    var hint = el('rdw-hint', 'For full screen and saves that stay: tap <b>Share</b>, then <b>Add to Home Screen</b>, and open the game from there.<u>&times;</u>');
+    hint.querySelector('u').addEventListener('click', function () { hint.remove(); set('rdweb_hint', BUILD); });
+  }
+
+  // ---------- play offline ----------
+  if (sw && window.caches) {
+    var off = el('rdw-off', ''), state = get('rdweb_offline') === BUILD ? 'done' : 'ask', running = false;
+    var paint = function (text) { off.textContent = text; off.classList.toggle('busy', state === 'busy'); off.classList.toggle('done', state === 'done'); };
+    var label = function () { paint(state === 'done' ? 'Saved for offline play' : state === 'fail' ? 'Could not save everything. Tap to try again' : 'Play offline: save the game on this device (' + MB + ' MB)'); };
+    label();
+    var download = function () {
+      if (running || !own) return;                               // (under another build's worker every file asked for here would be THAT build's: never fill our cache then)
+      running = true; state = 'busy'; paint('Saving for offline play 0%');
+      var done = 0, total = 1, failed = 0;
+      Promise.all([caches.open(CACHE), fetch('./files.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })]).then(function (a) {
+        var cache = a[0], list = a[1].files.slice(), base = new URL('./', location.href).href; total = list.length;
+        var one = function () {
+          var path = list.pop(); if (path === undefined) return Promise.resolve();
+          var key = base + path;
+          return cache.match(key).then(function (hit) {
+            if (hit) return;
+            return fetch(new Request(key, { cache: 'no-cache' })).then(function (r) { if (!r.ok) throw new Error(path + ' ' + r.status); return cache.put(key, r); });
+          }).catch(function (e) { failed++; console.warn('offline', e); }).then(function () {
+            done++; if (done % 5 === 0 || done === total) paint('Saving for offline play ' + Math.floor(done * 100 / total) + '%');
+            return one();
+          });
+        };
+        return Promise.all([one(), one(), one(), one()]);
+      }).catch(function (e) { failed++; console.warn('offline', e); }).then(function () {
+        running = false; state = failed ? 'fail' : 'done'; if (!failed) set('rdweb_offline', BUILD); label();
+      });
+    };
+    off.addEventListener('click', function () { if (state !== 'done') download(); });
+    // a player who had an earlier build saved for offline play gets this one saved too, without asking: a few seconds after the game has started
+    // under this build's own worker, in the background, with the same line. Cut off, it goes on at the next launch (what is saved is skipped).
+    autoOffline = function () { var had = get('rdweb_offline'); if (had && had !== BUILD && state !== 'done') setTimeout(download, 4000); };
+    if (onOwn) autoOffline();
+    // shown on the title screen only (and while it works): it must never sit on the fight
+    setInterval(function () {
+      var menu = document.querySelector('.title-menu'), onTitle = !!(menu && menu.offsetParent);
+      off.hidden = !own || !(onTitle || state === 'busy');
+    }, 400);
+    off.hidden = true;
+    window.__rdWeb = { build: BUILD, download: download, get state() { return state; } };
+  }
+
+  // ---------- keep the screen on, keep the saves ----------
+  var lock = null;
+  var awake = function () {
+    if (!navigator.wakeLock || document.hidden || lock) return;
+    navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }).catch(function () {});
+  };
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) awake(); });
+  var first = function () {
+    removeEventListener('pointerdown', first, true); awake();
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) { /* optional */ }
+  };
+  addEventListener('pointerdown', first, true);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,2890 @@
+{
+ "notes": "Y up, front = +Z, origin on the ground at the centre (wall props: origin on the wall plane, the prop protrudes towards +Z). No NORMAL attribute: shade flat (GLTFLoader does it). 'glow' is unlit vertex colour. children = named child nodes the game may move, each placed at its pivot (lid: rotation.x = -1.2 opens it; spikes: position.y - 0.5 hides them; bars: position.y + 2.2 raises them; plate: position.y - 0.06 presses it; lever arm: rotation.z; pendulum bob: rotation.z; shrine crystal: bob / spin it). light_at = where the point light belongs, in the prop's own space.",
+ "packs": {
+  "common": "assets/models/props/common.glb",
+  "town": "assets/models/props/town.glb",
+  "reef": "assets/models/props/reef.glb",
+  "pond": "assets/models/props/pond.glb",
+  "garden": "assets/models/props/garden.glb",
+  "shrine": "assets/models/props/shrine.glb",
+  "peaks": "assets/models/props/peaks.glb",
+  "aerie": "assets/models/props/aerie.glb",
+  "clockwork": "assets/models/props/clockwork.glb",
+  "crypt": "assets/models/props/crypt.glb",
+  "frost": "assets/models/props/frost.glb",
+  "cradle": "assets/models/props/cradle.glb",
+  "dream": "assets/models/props/dream.glb",
+  "theorem": "assets/models/props/theorem.glb"
+ },
+ "props": {
+  "common_stairs_down": {
+   "pack": "common",
+   "size": [
+    2.06,
+    2.08,
+    2.0
+   ],
+   "radius": 0.85,
+   "blocks": false,
+   "wall": false,
+   "light": "#49e8ff",
+   "breakable": false,
+   "tris": 255,
+   "tags": [
+    "stairs",
+    "exit",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.4,
+    -0.3
+   ]
+  },
+  "common_stairs_up": {
+   "pack": "common",
+   "size": [
+    2.08,
+    2.98,
+    2.04
+   ],
+   "radius": 0.85,
+   "blocks": false,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 195,
+   "tags": [
+    "stairs",
+    "entry",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.0,
+    -0.3
+   ]
+  },
+  "common_waygate": {
+   "pack": "common",
+   "size": [
+    3.41,
+    3.57,
+    3.23
+   ],
+   "radius": 1.7,
+   "blocks": true,
+   "wall": false,
+   "light": "#56e9ff",
+   "breakable": false,
+   "tris": 572,
+   "tags": [
+    "waygate",
+    "hero",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.75,
+    0
+   ]
+  },
+  "common_return_portal": {
+   "pack": "common",
+   "size": [
+    1.83,
+    2.93,
+    0.48
+   ],
+   "radius": 0.75,
+   "blocks": false,
+   "wall": false,
+   "light": "#9a7bff",
+   "breakable": false,
+   "tris": 157,
+   "tags": [
+    "portal",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.4,
+    0
+   ]
+  },
+  "common_shrine": {
+   "pack": "common",
+   "size": [
+    1.39,
+    2.35,
+    1.6
+   ],
+   "radius": 0.8,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffffff",
+   "breakable": false,
+   "tris": 240,
+   "tags": [
+    "shrine",
+    "tintable",
+    "tall",
+    "glow"
+   ],
+   "children": [
+    {
+     "node": "common_shrine_crystal",
+     "pivot": [
+      0.0,
+      1.9,
+      -0.0
+     ]
+    }
+   ],
+   "light_at": [
+    0,
+    1.9,
+    0
+   ]
+  },
+  "common_chest_wood": {
+   "pack": "common",
+   "size": [
+    1.17,
+    0.84,
+    0.84
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 145,
+   "tags": [
+    "chest",
+    "interact"
+   ],
+   "children": [
+    {
+     "node": "common_chest_wood_lid",
+     "pivot": [
+      0.0,
+      0.5,
+      -0.35
+     ]
+    }
+   ]
+  },
+  "common_chest_iron": {
+   "pack": "common",
+   "size": [
+    1.17,
+    0.77,
+    0.86
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 181,
+   "tags": [
+    "chest",
+    "interact",
+    "glow"
+   ],
+   "children": [
+    {
+     "node": "common_chest_iron_lid",
+     "pivot": [
+      0.0,
+      0.5,
+      -0.35
+     ]
+    }
+   ]
+  },
+  "common_chest_gold": {
+   "pack": "common",
+   "size": [
+    1.32,
+    1.16,
+    0.95
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 233,
+   "tags": [
+    "chest",
+    "interact",
+    "glow"
+   ],
+   "children": [
+    {
+     "node": "common_chest_gold_lid",
+     "pivot": [
+      0.0,
+      0.56,
+      -0.4
+     ]
+    }
+   ]
+  },
+  "common_barrel": {
+   "pack": "common",
+   "size": [
+    0.83,
+    1.02,
+    0.83
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": true,
+   "tris": 112,
+   "tags": [
+    "wood"
+   ]
+  },
+  "common_crate": {
+   "pack": "common",
+   "size": [
+    0.93,
+    0.9,
+    0.93
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": true,
+   "tris": 102,
+   "tags": [
+    "wood"
+   ]
+  },
+  "common_urn": {
+   "pack": "common",
+   "size": [
+    0.72,
+    0.93,
+    0.72
+   ],
+   "radius": 0.3,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": true,
+   "tris": 150,
+   "tags": [
+    "ceramic"
+   ]
+  },
+  "common_bone_pile": {
+   "pack": "common",
+   "size": [
+    1.13,
+    0.59,
+    0.99
+   ],
+   "radius": 0.5,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": true,
+   "tris": 206,
+   "tags": [
+    "bones"
+   ]
+  },
+  "common_rubble_a": {
+   "pack": "common",
+   "size": [
+    1.73,
+    0.6,
+    1.55
+   ],
+   "radius": 0.75,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 152,
+   "tags": [
+    "rock"
+   ]
+  },
+  "common_rubble_b": {
+   "pack": "common",
+   "size": [
+    1.87,
+    0.9,
+    1.09
+   ],
+   "radius": 0.8,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 148,
+   "tags": [
+    "rock"
+   ]
+  },
+  "common_torch_wall": {
+   "pack": "common",
+   "size": [
+    0.42,
+    2.53,
+    0.59
+   ],
+   "radius": 0.25,
+   "blocks": false,
+   "wall": true,
+   "light": "#ff9a3c",
+   "breakable": false,
+   "tris": 112,
+   "tags": [
+    "fire",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.2,
+    0.42
+   ]
+  },
+  "common_brazier": {
+   "pack": "common",
+   "size": [
+    0.89,
+    1.81,
+    0.93
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff9a3c",
+   "breakable": false,
+   "tris": 199,
+   "tags": [
+    "fire",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.5,
+    0
+   ]
+  },
+  "common_lever": {
+   "pack": "common",
+   "size": [
+    0.71,
+    0.88,
+    0.42
+   ],
+   "radius": 0.3,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 84,
+   "tags": [
+    "interact"
+   ],
+   "children": [
+    {
+     "node": "common_lever_arm",
+     "pivot": [
+      0.0,
+      0.2,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "common_spike_trap": {
+   "pack": "common",
+   "size": [
+    1.8,
+    0.6,
+    1.8
+   ],
+   "radius": 0.75,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 184,
+   "tags": [
+    "trap",
+    "flat"
+   ],
+   "children": [
+    {
+     "node": "common_spike_trap_spikes",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "common_pressure_plate": {
+   "pack": "common",
+   "size": [
+    1.4,
+    0.11,
+    1.4
+   ],
+   "radius": 0.6,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 66,
+   "tags": [
+    "trap",
+    "flat",
+    "glow"
+   ],
+   "children": [
+    {
+     "node": "common_pressure_plate_plate",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "common_door_frame": {
+   "pack": "common",
+   "size": [
+    2.12,
+    3.02,
+    0.71
+   ],
+   "radius": 1.0,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 131,
+   "tags": [
+    "doorway",
+    "tall",
+    "glow"
+   ]
+  },
+  "common_gate_bars": {
+   "pack": "common",
+   "size": [
+    1.4,
+    2.47,
+    0.24
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 114,
+   "tags": [
+    "gate",
+    "tall"
+   ],
+   "children": [
+    {
+     "node": "common_gate_bars_bars",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "common_bookshelf": {
+   "pack": "common",
+   "size": [
+    1.7,
+    2.56,
+    0.5
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 171,
+   "tags": [
+    "furniture",
+    "tall",
+    "glow"
+   ]
+  },
+  "common_weapon_rack": {
+   "pack": "common",
+   "size": [
+    1.66,
+    2.12,
+    0.5
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 188,
+   "tags": [
+    "furniture",
+    "tall"
+   ]
+  },
+  "common_banner": {
+   "pack": "common",
+   "size": [
+    1.5,
+    2.6,
+    0.2
+   ],
+   "radius": 0.65,
+   "blocks": false,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 117,
+   "tags": [
+    "tintable",
+    "cloth",
+    "tall"
+   ]
+  },
+  "common_stalagmite": {
+   "pack": "common",
+   "size": [
+    1.1,
+    1.79,
+    0.97
+   ],
+   "radius": 0.45,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 141,
+   "tags": [
+    "rock"
+   ]
+  },
+  "common_crystal_cluster": {
+   "pack": "common",
+   "size": [
+    1.33,
+    1.45,
+    1.24
+   ],
+   "radius": 0.55,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffffff",
+   "breakable": false,
+   "tris": 124,
+   "tags": [
+    "crystal",
+    "tintable",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.9,
+    0
+   ]
+  },
+  "common_loot_bag": {
+   "pack": "common",
+   "size": [
+    0.98,
+    0.8,
+    0.89
+   ],
+   "radius": 0.4,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 173,
+   "tags": [
+    "loot",
+    "glow"
+   ]
+  },
+  "common_gravestone": {
+   "pack": "common",
+   "size": [
+    0.98,
+    1.16,
+    0.44
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 100,
+   "tags": [
+    "grave"
+   ]
+  },
+  "common_altar": {
+   "pack": "common",
+   "size": [
+    1.9,
+    1.54,
+    1.05
+   ],
+   "radius": 0.8,
+   "blocks": true,
+   "wall": false,
+   "light": "#9fe8ff",
+   "breakable": false,
+   "tris": 207,
+   "tags": [
+    "altar",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.4,
+    0
+   ]
+  },
+  "common_cage": {
+   "pack": "common",
+   "size": [
+    1.2,
+    2.0,
+    1.21
+   ],
+   "radius": 0.5,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 228,
+   "tags": [
+    "iron"
+   ]
+  },
+  "common_table": {
+   "pack": "common",
+   "size": [
+    1.7,
+    1.13,
+    0.85
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 141,
+   "tags": [
+    "furniture",
+    "wood",
+    "glow"
+   ]
+  },
+  "common_stool": {
+   "pack": "common",
+   "size": [
+    0.5,
+    0.47,
+    0.52
+   ],
+   "radius": 0.2,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 82,
+   "tags": [
+    "furniture",
+    "wood",
+    "small"
+   ]
+  },
+  "common_bedroll": {
+   "pack": "common",
+   "size": [
+    0.86,
+    0.31,
+    2.09
+   ],
+   "radius": 0.9,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 96,
+   "tags": [
+    "camp"
+   ]
+  },
+  "common_campfire": {
+   "pack": "common",
+   "size": [
+    1.41,
+    1.1,
+    1.3
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff9a3c",
+   "breakable": false,
+   "tris": 189,
+   "tags": [
+    "fire",
+    "camp",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.8,
+    0
+   ]
+  },
+  "town_smithy": {
+   "pack": "town",
+   "size": [
+    6.22,
+    5.31,
+    5.35
+   ],
+   "radius": 3.2,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff8a3c",
+   "breakable": false,
+   "tris": 449,
+   "tags": [
+    "building",
+    "hero",
+    "npc_smith",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    1.75,
+    1.8,
+    -1.35
+   ]
+  },
+  "town_alchemist": {
+   "pack": "town",
+   "size": [
+    4.23,
+    2.97,
+    2.21
+   ],
+   "radius": 1.9,
+   "blocks": true,
+   "wall": false,
+   "light": "#7dff6a",
+   "breakable": false,
+   "tris": 383,
+   "tags": [
+    "stall",
+    "npc_alchemist",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    1.63,
+    1.4,
+    0.39
+   ]
+  },
+  "town_enchanter": {
+   "pack": "town",
+   "size": [
+    3.81,
+    4.35,
+    5.8
+   ],
+   "radius": 2.0,
+   "blocks": true,
+   "wall": false,
+   "light": "#c77dff",
+   "breakable": false,
+   "tris": 255,
+   "tags": [
+    "stall",
+    "npc_enchanter",
+    "hero",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0.0,
+    1.2,
+    1.65
+   ]
+  },
+  "town_jeweller": {
+   "pack": "town",
+   "size": [
+    3.21,
+    3.0,
+    1.68
+   ],
+   "radius": 1.4,
+   "blocks": true,
+   "wall": false,
+   "light": "#9fe8ff",
+   "breakable": false,
+   "tris": 378,
+   "tags": [
+    "stall",
+    "npc_jeweller",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    -0.4,
+    1.6,
+    -0.0
+   ]
+  },
+  "town_dealer_table": {
+   "pack": "town",
+   "size": [
+    2.22,
+    2.12,
+    2.22
+   ],
+   "radius": 1.2,
+   "blocks": true,
+   "wall": false,
+   "light": "#a6ff5a",
+   "breakable": false,
+   "tris": 280,
+   "tags": [
+    "npc_dealer",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0.25,
+    1.9,
+    -0.5
+   ]
+  },
+  "town_stash": {
+   "pack": "town",
+   "size": [
+    2.12,
+    1.71,
+    1.46
+   ],
+   "radius": 1.0,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 255,
+   "tags": [
+    "chest",
+    "interact",
+    "npc_stash",
+    "glow"
+   ],
+   "children": [
+    {
+     "node": "town_stash_lid",
+     "pivot": [
+      0.0,
+      0.85,
+      -0.6
+     ]
+    }
+   ]
+  },
+  "town_bounty_board": {
+   "pack": "town",
+   "size": [
+    2.6,
+    2.7,
+    0.9
+   ],
+   "radius": 1.1,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 141,
+   "tags": [
+    "npc_bounty",
+    "interact",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.1,
+    0.3
+   ]
+  },
+  "town_founder_dais": {
+   "pack": "town",
+   "size": [
+    3.24,
+    1.28,
+    2.81
+   ],
+   "radius": 1.6,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff2a3c",
+   "breakable": false,
+   "tris": 248,
+   "tags": [
+    "npc_founder",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0
+   ]
+  },
+  "town_house_a": {
+   "pack": "town",
+   "size": [
+    6.51,
+    6.25,
+    5.52
+   ],
+   "radius": 3.0,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 292,
+   "tags": [
+    "building",
+    "hero",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    -1.35,
+    1.6,
+    2.8
+   ]
+  },
+  "town_house_b": {
+   "pack": "town",
+   "size": [
+    7.41,
+    5.85,
+    6.31
+   ],
+   "radius": 3.2,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 345,
+   "tags": [
+    "building",
+    "hero",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    -1.25,
+    1.6,
+    2.35
+   ]
+  },
+  "town_house_c": {
+   "pack": "town",
+   "size": [
+    6.8,
+    7.7,
+    6.28
+   ],
+   "radius": 3.0,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 328,
+   "tags": [
+    "building",
+    "hero",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    -1.45,
+    1.7,
+    2.86
+   ]
+  },
+  "town_well": {
+   "pack": "town",
+   "size": [
+    2.6,
+    3.34,
+    1.85
+   ],
+   "radius": 1.1,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 162,
+   "tags": [
+    "water",
+    "tall"
+   ]
+  },
+  "town_fountain": {
+   "pack": "town",
+   "size": [
+    4.4,
+    3.9,
+    4.4
+   ],
+   "radius": 2.2,
+   "blocks": true,
+   "wall": false,
+   "light": "#56e9ff",
+   "breakable": false,
+   "tris": 400,
+   "tags": [
+    "water",
+    "hero",
+    "landmark",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    3.0,
+    0
+   ]
+  },
+  "town_lamp_post": {
+   "pack": "town",
+   "size": [
+    1.44,
+    3.34,
+    0.6
+   ],
+   "radius": 0.3,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 144,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.5,
+    0
+   ]
+  },
+  "town_fence": {
+   "pack": "town",
+   "size": [
+    2.0,
+    1.16,
+    0.16
+   ],
+   "radius": 1.0,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 72,
+   "tags": [
+    "fence"
+   ]
+  },
+  "town_gate_arch": {
+   "pack": "town",
+   "size": [
+    6.2,
+    4.78,
+    1.5
+   ],
+   "radius": 3.0,
+   "blocks": false,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 263,
+   "tags": [
+    "gate",
+    "hero",
+    "doorway",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    4.2,
+    0
+   ]
+  },
+  "town_tree_oak": {
+   "pack": "town",
+   "size": [
+    3.88,
+    4.64,
+    2.76
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 200,
+   "tags": [
+    "tree",
+    "tall"
+   ]
+  },
+  "town_tree_pine": {
+   "pack": "town",
+   "size": [
+    2.61,
+    5.06,
+    2.57
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 82,
+   "tags": [
+    "tree",
+    "tall"
+   ]
+  },
+  "town_bush": {
+   "pack": "town",
+   "size": [
+    1.73,
+    1.01,
+    1.06
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 78,
+   "tags": [
+    "plant"
+   ]
+  },
+  "town_flowerbed": {
+   "pack": "town",
+   "size": [
+    2.0,
+    0.81,
+    1.0
+   ],
+   "radius": 0.9,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 120,
+   "tags": [
+    "plant"
+   ]
+  },
+  "town_hay_cart": {
+   "pack": "town",
+   "size": [
+    3.23,
+    2.31,
+    2.02
+   ],
+   "radius": 1.3,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 230,
+   "tags": [
+    "cart",
+    "tall"
+   ]
+  },
+  "town_market_awning": {
+   "pack": "town",
+   "size": [
+    3.2,
+    2.97,
+    2.01
+   ],
+   "radius": 1.7,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 265,
+   "tags": [
+    "stall",
+    "tall"
+   ]
+  },
+  "town_signpost": {
+   "pack": "town",
+   "size": [
+    1.95,
+    2.89,
+    1.22
+   ],
+   "radius": 0.3,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 113,
+   "tags": [
+    "sign",
+    "tall",
+    "glow"
+   ]
+  },
+  "town_bench": {
+   "pack": "town",
+   "size": [
+    1.8,
+    0.97,
+    0.58
+   ],
+   "radius": 0.8,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 94,
+   "tags": [
+    "furniture"
+   ]
+  },
+  "town_hearth": {
+   "pack": "town",
+   "size": [
+    4.0,
+    3.2,
+    4.0
+   ],
+   "radius": 2.0,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff9a3c",
+   "breakable": false,
+   "tris": 316,
+   "tags": [
+    "fire",
+    "hero",
+    "landmark",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.8,
+    0
+   ]
+  },
+  "reef_coral_fan": {
+   "pack": "reef",
+   "size": [
+    2.54,
+    2.02,
+    0.9
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 315,
+   "tags": [
+    "coral",
+    "tall",
+    "glow"
+   ]
+  },
+  "reef_brain_coral": {
+   "pack": "reef",
+   "size": [
+    2.24,
+    1.42,
+    1.62
+   ],
+   "radius": 0.8,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 244,
+   "tags": [
+    "coral",
+    "glow"
+   ]
+  },
+  "reef_giant_shell": {
+   "pack": "reef",
+   "size": [
+    2.71,
+    1.79,
+    1.8
+   ],
+   "radius": 1.0,
+   "blocks": true,
+   "wall": false,
+   "light": "#dff6ff",
+   "breakable": false,
+   "tris": 276,
+   "tags": [
+    "shell",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.7,
+    0.05
+   ]
+  },
+  "reef_kelp": {
+   "pack": "reef",
+   "size": [
+    1.58,
+    2.6,
+    0.89
+   ],
+   "radius": 0.5,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 217,
+   "tags": [
+    "plant",
+    "tall",
+    "glow"
+   ]
+  },
+  "reef_anchor": {
+   "pack": "reef",
+   "size": [
+    1.74,
+    2.37,
+    0.69
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 301,
+   "tags": [
+    "wreck",
+    "tall",
+    "glow"
+   ]
+  },
+  "reef_pearl_lamp": {
+   "pack": "reef",
+   "size": [
+    1.29,
+    1.63,
+    0.72
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#bff7ff",
+   "breakable": false,
+   "tris": 299,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0
+   ]
+  },
+  "pond_lotus_cluster": {
+   "pack": "pond",
+   "size": [
+    1.95,
+    0.72,
+    1.66
+   ],
+   "radius": 0.8,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 212,
+   "tags": [
+    "plant",
+    "glow"
+   ]
+  },
+  "pond_reeds": {
+   "pack": "pond",
+   "size": [
+    1.55,
+    2.14,
+    1.62
+   ],
+   "radius": 0.5,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 252,
+   "tags": [
+    "plant",
+    "tall",
+    "glow"
+   ]
+  },
+  "pond_bridge_post": {
+   "pack": "pond",
+   "size": [
+    1.81,
+    1.85,
+    0.56
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 142,
+   "tags": [
+    "bridge"
+   ]
+  },
+  "pond_koi_statue": {
+   "pack": "pond",
+   "size": [
+    1.23,
+    2.21,
+    1.69
+   ],
+   "radius": 0.65,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd870",
+   "breakable": false,
+   "tris": 242,
+   "tags": [
+    "statue",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.86,
+    0.85
+   ]
+  },
+  "pond_paper_lantern": {
+   "pack": "pond",
+   "size": [
+    0.57,
+    2.78,
+    0.89
+   ],
+   "radius": 0.3,
+   "blocks": false,
+   "wall": true,
+   "light": "#ff9a4a",
+   "breakable": false,
+   "tris": 143,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.05,
+    0.6
+   ]
+  },
+  "pond_stone_lamp": {
+   "pack": "pond",
+   "size": [
+    0.88,
+    1.6,
+    1.0
+   ],
+   "radius": 0.5,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd27a",
+   "breakable": false,
+   "tris": 158,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.7,
+    0
+   ]
+  },
+  "garden_blossom_tree": {
+   "pack": "garden",
+   "size": [
+    4.51,
+    4.59,
+    2.51
+   ],
+   "radius": 0.45,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 292,
+   "tags": [
+    "tree",
+    "tall",
+    "glow"
+   ]
+  },
+  "garden_torii_gate": {
+   "pack": "garden",
+   "size": [
+    4.62,
+    3.56,
+    0.6
+   ],
+   "radius": 1.6,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 329,
+   "tags": [
+    "gate",
+    "doorway",
+    "tall"
+   ]
+  },
+  "garden_petal_pile": {
+   "pack": "garden",
+   "size": [
+    2.19,
+    1.05,
+    1.88
+   ],
+   "radius": 0.8,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 96,
+   "tags": [
+    "petals"
+   ]
+  },
+  "garden_bonsai": {
+   "pack": "garden",
+   "size": [
+    1.59,
+    1.64,
+    0.72
+   ],
+   "radius": 0.55,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 173,
+   "tags": [
+    "plant"
+   ]
+  },
+  "garden_bamboo_screen": {
+   "pack": "garden",
+   "size": [
+    2.34,
+    2.08,
+    0.45
+   ],
+   "radius": 1.1,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 378,
+   "tags": [
+    "screen",
+    "tall"
+   ]
+  },
+  "garden_stone_lantern": {
+   "pack": "garden",
+   "size": [
+    0.93,
+    2.3,
+    1.08
+   ],
+   "radius": 0.45,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffc4e0",
+   "breakable": false,
+   "tris": 237,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.3,
+    0
+   ]
+  },
+  "shrine_dark_torii": {
+   "pack": "shrine",
+   "size": [
+    4.54,
+    4.02,
+    0.52
+   ],
+   "radius": 1.6,
+   "blocks": false,
+   "wall": false,
+   "light": "#ff2ea8",
+   "breakable": false,
+   "tris": 344,
+   "tags": [
+    "gate",
+    "doorway",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.4,
+    0.2
+   ]
+  },
+  "shrine_incense_burner": {
+   "pack": "shrine",
+   "size": [
+    1.25,
+    2.77,
+    1.03
+   ],
+   "radius": 0.55,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff2ea8",
+   "breakable": false,
+   "tris": 282,
+   "tags": [
+    "fire",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.2,
+    0
+   ]
+  },
+  "shrine_shadow_idol": {
+   "pack": "shrine",
+   "size": [
+    1.16,
+    2.5,
+    1.24
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff2ea8",
+   "breakable": false,
+   "tris": 224,
+   "tags": [
+    "statue",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.2,
+    0.5
+   ]
+  },
+  "shrine_rope_post": {
+   "pack": "shrine",
+   "size": [
+    2.01,
+    1.72,
+    0.57
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 254,
+   "tags": [
+    "barrier",
+    "glow"
+   ]
+  },
+  "shrine_blade_rack": {
+   "pack": "shrine",
+   "size": [
+    1.7,
+    2.1,
+    0.41
+   ],
+   "radius": 0.85,
+   "blocks": true,
+   "wall": true,
+   "light": "#ff2ea8",
+   "breakable": false,
+   "tris": 356,
+   "tags": [
+    "weapons",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0.3
+   ]
+  },
+  "shrine_magenta_lamp": {
+   "pack": "shrine",
+   "size": [
+    0.54,
+    2.22,
+    0.6
+   ],
+   "radius": 0.3,
+   "blocks": true,
+   "wall": false,
+   "light": "#ff2ea8",
+   "breakable": false,
+   "tris": 176,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.35,
+    0
+   ]
+  },
+  "peaks_broken_arch": {
+   "pack": "peaks",
+   "size": [
+    3.16,
+    3.78,
+    1.0
+   ],
+   "radius": 1.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 213,
+   "tags": [
+    "ruin",
+    "tall",
+    "glow"
+   ]
+  },
+  "peaks_lightning_rod": {
+   "pack": "peaks",
+   "size": [
+    1.3,
+    3.7,
+    1.1
+   ],
+   "radius": 0.5,
+   "blocks": true,
+   "wall": false,
+   "light": "#3fe8ff",
+   "breakable": false,
+   "tris": 269,
+   "tags": [
+    "machine",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    3.0,
+    0
+   ]
+  },
+  "peaks_boulder": {
+   "pack": "peaks",
+   "size": [
+    2.21,
+    1.27,
+    1.86
+   ],
+   "radius": 0.95,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 128,
+   "tags": [
+    "rock",
+    "glow"
+   ]
+  },
+  "peaks_cairn": {
+   "pack": "peaks",
+   "size": [
+    1.44,
+    1.39,
+    0.86
+   ],
+   "radius": 0.5,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 167,
+   "tags": [
+    "rock",
+    "glow"
+   ]
+  },
+  "peaks_storm_banner": {
+   "pack": "peaks",
+   "size": [
+    2.18,
+    2.82,
+    0.23
+   ],
+   "radius": 0.6,
+   "blocks": false,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 127,
+   "tags": [
+    "cloth",
+    "tall",
+    "glow"
+   ]
+  },
+  "peaks_rod_lamp": {
+   "pack": "peaks",
+   "size": [
+    0.59,
+    1.86,
+    0.68
+   ],
+   "radius": 0.3,
+   "blocks": true,
+   "wall": false,
+   "light": "#3fe8ff",
+   "breakable": false,
+   "tris": 168,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0
+   ]
+  },
+  "aerie_sundial": {
+   "pack": "aerie",
+   "size": [
+    2.4,
+    1.72,
+    2.4
+   ],
+   "radius": 0.9,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 250,
+   "tags": [
+    "relic",
+    "glow"
+   ]
+  },
+  "aerie_nest": {
+   "pack": "aerie",
+   "size": [
+    2.58,
+    0.72,
+    2.02
+   ],
+   "radius": 0.95,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffe08a",
+   "breakable": false,
+   "tris": 310,
+   "tags": [
+    "nest",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.6,
+    0.2
+   ]
+  },
+  "aerie_floating_stones": {
+   "pack": "aerie",
+   "size": [
+    2.04,
+    2.1,
+    1.66
+   ],
+   "radius": 0.9,
+   "blocks": true,
+   "wall": false,
+   "light": "#b79cf2",
+   "breakable": false,
+   "tris": 308,
+   "tags": [
+    "floating",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.2,
+    0
+   ]
+  },
+  "aerie_feather_totem": {
+   "pack": "aerie",
+   "size": [
+    1.9,
+    3.22,
+    0.78
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 384,
+   "tags": [
+    "totem",
+    "tall",
+    "glow"
+   ]
+  },
+  "aerie_gold_column": {
+   "pack": "aerie",
+   "size": [
+    1.77,
+    3.4,
+    0.84
+   ],
+   "radius": 0.5,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 386,
+   "tags": [
+    "column",
+    "tall",
+    "glow"
+   ]
+  },
+  "aerie_sun_orb": {
+   "pack": "aerie",
+   "size": [
+    1.4,
+    1.9,
+    0.73
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffe08a",
+   "breakable": false,
+   "tris": 296,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.2,
+    0
+   ]
+  },
+  "clockwork_great_gear": {
+   "pack": "clockwork",
+   "size": [
+    3.11,
+    2.61,
+    1.87
+   ],
+   "radius": 1.2,
+   "blocks": true,
+   "wall": false,
+   "light": "#b48cff",
+   "breakable": false,
+   "tris": 390,
+   "tags": [
+    "machine",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0.25,
+    1.3,
+    0
+   ]
+  },
+  "clockwork_pendulum": {
+   "pack": "clockwork",
+   "size": [
+    2.0,
+    3.68,
+    0.8
+   ],
+   "radius": 1.0,
+   "blocks": true,
+   "wall": false,
+   "light": "#b48cff",
+   "breakable": false,
+   "tris": 309,
+   "tags": [
+    "machine",
+    "tall",
+    "glow"
+   ],
+   "children": [
+    {
+     "node": "clockwork_pendulum_bob",
+     "pivot": [
+      0.0,
+      2.95,
+      -0.0
+     ]
+    }
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0.2
+   ]
+  },
+  "clockwork_web_cocoon": {
+   "pack": "clockwork",
+   "size": [
+    2.16,
+    1.84,
+    2.16
+   ],
+   "radius": 0.65,
+   "blocks": true,
+   "wall": false,
+   "light": "#b48cff",
+   "breakable": false,
+   "tris": 302,
+   "tags": [
+    "web",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.2,
+    0.3
+   ]
+  },
+  "clockwork_brass_pipe": {
+   "pack": "clockwork",
+   "size": [
+    1.75,
+    2.12,
+    0.64
+   ],
+   "radius": 0.8,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 318,
+   "tags": [
+    "machine",
+    "tall",
+    "glow"
+   ]
+  },
+  "clockwork_clock_face": {
+   "pack": "clockwork",
+   "size": [
+    2.22,
+    3.06,
+    0.32
+   ],
+   "radius": 0.9,
+   "blocks": false,
+   "wall": true,
+   "light": "#b48cff",
+   "breakable": false,
+   "tris": 386,
+   "tags": [
+    "clock",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.95,
+    0.3
+   ]
+  },
+  "clockwork_filament_lamp": {
+   "pack": "clockwork",
+   "size": [
+    0.91,
+    1.76,
+    0.78
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffd98a",
+   "breakable": false,
+   "tris": 371,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.1,
+    0
+   ]
+  },
+  "crypt_card_table": {
+   "pack": "crypt",
+   "size": [
+    1.9,
+    1.42,
+    1.1
+   ],
+   "radius": 0.95,
+   "blocks": true,
+   "wall": false,
+   "light": "#9cf04a",
+   "breakable": false,
+   "tris": 355,
+   "tags": [
+    "furniture",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.3,
+    -0.2
+   ]
+  },
+  "crypt_candelabra": {
+   "pack": "crypt",
+   "size": [
+    1.32,
+    2.32,
+    0.8
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": "#9cf04a",
+   "breakable": false,
+   "tris": 381,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    2.1,
+    0
+   ]
+  },
+  "crypt_chip_stack": {
+   "pack": "crypt",
+   "size": [
+    1.82,
+    1.0,
+    1.51
+   ],
+   "radius": 0.75,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 389,
+   "tags": [
+    "chips",
+    "glow"
+   ]
+  },
+  "crypt_tombstone": {
+   "pack": "crypt",
+   "size": [
+    1.28,
+    2.04,
+    0.6
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": "#9cf04a",
+   "breakable": false,
+   "tris": 236,
+   "tags": [
+    "grave",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0.3
+   ]
+  },
+  "crypt_coffin": {
+   "pack": "crypt",
+   "size": [
+    1.2,
+    2.2,
+    1.13
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": true,
+   "light": "#9cf04a",
+   "breakable": false,
+   "tris": 207,
+   "tags": [
+    "coffin",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0.1,
+    1.2,
+    0.6
+   ]
+  },
+  "crypt_skull_lamp": {
+   "pack": "crypt",
+   "size": [
+    1.08,
+    2.24,
+    0.63
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#9cf04a",
+   "breakable": false,
+   "tris": 206,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.6,
+    0.2
+   ]
+  },
+  "frost_ice_spike": {
+   "pack": "frost",
+   "size": [
+    1.99,
+    2.67,
+    1.81
+   ],
+   "radius": 0.75,
+   "blocks": true,
+   "wall": false,
+   "light": "#aef2ff",
+   "breakable": false,
+   "tris": 194,
+   "tags": [
+    "ice",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.0,
+    0.2
+   ]
+  },
+  "frost_frozen_statue": {
+   "pack": "frost",
+   "size": [
+    1.5,
+    3.71,
+    1.4
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 335,
+   "tags": [
+    "statue",
+    "tall",
+    "glow"
+   ]
+  },
+  "frost_brood_egg": {
+   "pack": "frost",
+   "size": [
+    2.03,
+    1.42,
+    1.8
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": false,
+   "light": "#7df0ff",
+   "breakable": true,
+   "tris": 283,
+   "tags": [
+    "egg",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.8,
+    0.5
+   ]
+  },
+  "frost_snow_drift": {
+   "pack": "frost",
+   "size": [
+    2.48,
+    0.63,
+    1.34
+   ],
+   "radius": 0.9,
+   "blocks": false,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 122,
+   "tags": [
+    "snow",
+    "glow"
+   ]
+  },
+  "frost_icicle_arch": {
+   "pack": "frost",
+   "size": [
+    2.65,
+    2.82,
+    0.52
+   ],
+   "radius": 1.1,
+   "blocks": true,
+   "wall": true,
+   "light": "#7df0ff",
+   "breakable": false,
+   "tris": 250,
+   "tags": [
+    "ice",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.4,
+    0.4
+   ]
+  },
+  "frost_frost_lamp": {
+   "pack": "frost",
+   "size": [
+    1.18,
+    1.95,
+    0.61
+   ],
+   "radius": 0.4,
+   "blocks": true,
+   "wall": false,
+   "light": "#9fe8ff",
+   "breakable": false,
+   "tris": 206,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0.3,
+    1.2,
+    0
+   ]
+  },
+  "cradle_yarn_ball": {
+   "pack": "cradle",
+   "size": [
+    2.21,
+    1.7,
+    1.44
+   ],
+   "radius": 0.75,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 373,
+   "tags": [
+    "toy"
+   ]
+  },
+  "cradle_scratching_post": {
+   "pack": "cradle",
+   "size": [
+    1.2,
+    2.23,
+    1.14
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 337,
+   "tags": [
+    "toy",
+    "tall",
+    "glow"
+   ]
+  },
+  "cradle_giant_cushion": {
+   "pack": "cradle",
+   "size": [
+    2.03,
+    1.3,
+    2.45
+   ],
+   "radius": 1.0,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 244,
+   "tags": [
+    "soft",
+    "glow"
+   ]
+  },
+  "cradle_fish_bone": {
+   "pack": "cradle",
+   "size": [
+    2.42,
+    0.37,
+    1.64
+   ],
+   "radius": 0.9,
+   "blocks": true,
+   "wall": false,
+   "light": null,
+   "breakable": false,
+   "tris": 232,
+   "tags": [
+    "food",
+    "glow"
+   ]
+  },
+  "cradle_cat_tower": {
+   "pack": "cradle",
+   "size": [
+    1.64,
+    2.9,
+    0.8
+   ],
+   "radius": 0.85,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 372,
+   "tags": [
+    "toy",
+    "tall"
+   ]
+  },
+  "cradle_paw_lamp": {
+   "pack": "cradle",
+   "size": [
+    0.84,
+    1.85,
+    0.68
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#ffb878",
+   "breakable": false,
+   "tris": 307,
+   "tags": [
+    "light",
+    "glow"
+   ],
+   "light_at": [
+    0.15,
+    1.16,
+    0
+   ]
+  },
+  "dream_crescent_moon": {
+   "pack": "dream",
+   "size": [
+    1.97,
+    2.68,
+    0.89
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": false,
+   "light": "#e8e4ff",
+   "breakable": false,
+   "tris": 260,
+   "tags": [
+    "dream",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.6,
+    0.2
+   ]
+  },
+  "dream_floating_bed": {
+   "pack": "dream",
+   "size": [
+    2.03,
+    2.09,
+    2.5
+   ],
+   "radius": 1.1,
+   "blocks": true,
+   "wall": false,
+   "light": "#b9a8ff",
+   "breakable": false,
+   "tris": 324,
+   "tags": [
+    "dream",
+    "floating",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.6,
+    0
+   ]
+  },
+  "dream_star_cluster": {
+   "pack": "dream",
+   "size": [
+    1.81,
+    2.89,
+    0.77
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": "#f6f4ff",
+   "breakable": false,
+   "tris": 200,
+   "tags": [
+    "dream",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.6,
+    0.2
+   ]
+  },
+  "dream_eye_pillar": {
+   "pack": "dream",
+   "size": [
+    1.51,
+    3.05,
+    1.12
+   ],
+   "radius": 0.55,
+   "blocks": true,
+   "wall": false,
+   "light": "#e8e4ff",
+   "breakable": false,
+   "tris": 364,
+   "tags": [
+    "dream",
+    "statue",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.72,
+    0.4
+   ]
+  },
+  "dream_mirror_shard": {
+   "pack": "dream",
+   "size": [
+    1.6,
+    2.76,
+    0.79
+   ],
+   "radius": 0.8,
+   "blocks": false,
+   "wall": true,
+   "light": "#cfd6ff",
+   "breakable": false,
+   "tris": 210,
+   "tags": [
+    "mirror",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.4,
+    0.4
+   ]
+  },
+  "dream_moon_lamp": {
+   "pack": "dream",
+   "size": [
+    0.92,
+    2.01,
+    0.68
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#f0ecff",
+   "breakable": false,
+   "tris": 215,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.44,
+    0
+   ]
+  },
+  "theorem_floating_tome": {
+   "pack": "theorem",
+   "size": [
+    1.21,
+    2.63,
+    1.2
+   ],
+   "radius": 0.65,
+   "blocks": true,
+   "wall": false,
+   "light": "#b89cff",
+   "breakable": false,
+   "tris": 266,
+   "tags": [
+    "book",
+    "floating",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.6,
+    0.2
+   ]
+  },
+  "theorem_crystal_obelisk": {
+   "pack": "theorem",
+   "size": [
+    1.31,
+    3.1,
+    1.29
+   ],
+   "radius": 0.6,
+   "blocks": true,
+   "wall": false,
+   "light": "#b89cff",
+   "breakable": false,
+   "tris": 310,
+   "tags": [
+    "crystal",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.8,
+    0
+   ]
+  },
+  "theorem_rune_circle": {
+   "pack": "theorem",
+   "size": [
+    3.2,
+    0.23,
+    3.2
+   ],
+   "radius": 1.6,
+   "blocks": false,
+   "wall": false,
+   "light": "#b89cff",
+   "breakable": false,
+   "tris": 154,
+   "tags": [
+    "rune",
+    "flat",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    0.5,
+    0
+   ]
+  },
+  "theorem_orrery": {
+   "pack": "theorem",
+   "size": [
+    1.81,
+    2.02,
+    1.84
+   ],
+   "radius": 0.7,
+   "blocks": true,
+   "wall": false,
+   "light": "#b89cff",
+   "breakable": false,
+   "tris": 383,
+   "tags": [
+    "machine",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.5,
+    0
+   ]
+  },
+  "theorem_bookshelf_tower": {
+   "pack": "theorem",
+   "size": [
+    2.15,
+    3.73,
+    0.95
+   ],
+   "radius": 0.9,
+   "blocks": true,
+   "wall": true,
+   "light": null,
+   "breakable": false,
+   "tris": 364,
+   "tags": [
+    "books",
+    "tall",
+    "glow"
+   ]
+  },
+  "theorem_prism_lamp": {
+   "pack": "theorem",
+   "size": [
+    1.04,
+    2.24,
+    0.96
+   ],
+   "radius": 0.35,
+   "blocks": true,
+   "wall": false,
+   "light": "#f0e8ff",
+   "breakable": false,
+   "tris": 102,
+   "tags": [
+    "light",
+    "tall",
+    "glow"
+   ],
+   "light_at": [
+    0,
+    1.12,
+    0
+   ]
+  }
+ }
+}

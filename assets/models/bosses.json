@@ -1,0 +1,1326 @@
+{
+ "models": {
+  "aerion": {
+   "file": "assets/models/bosses/aerion.glb",
+   "name": "Aerion",
+   "title": "The Hourbloom",
+   "kind": "boss",
+   "height": 4.7,
+   "radius": 1.97,
+   "tris": 7718,
+   "draws": 2,
+   "bytes": 510416,
+   "verts": 12835,
+   "joints": 38,
+   "clips": {
+    "idle": {
+     "dur": 3.2,
+     "loop": true,
+     "title": "Watch"
+    },
+    "walk": {
+     "dur": 1.6,
+     "loop": true,
+     "title": "Prowl"
+    },
+    "attack": {
+     "dur": 1.6,
+     "loop": false,
+     "title": "Astral Talon",
+     "hit": 0.72
+    },
+    "special": {
+     "dur": 2.4,
+     "loop": false,
+     "title": "Midnight Bloom",
+     "hit": 0.96
+    },
+    "death": {
+     "dur": 2.6,
+     "loop": false,
+     "title": "Eclipse",
+     "below": 0.63
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     3.325,
+     1.201
+    ],
+    "cast": [
+     0.002,
+     3.242,
+     1.938
+    ],
+    "feet": [
+     0.004,
+     0.0,
+     0.189
+    ],
+    "center": [
+     0.0,
+     2.437,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b29_augur",
+    "cast": "b29_augur"
+   },
+   "bounds": {
+    "min": [
+     -3.32,
+     -0.63,
+     -2.56
+    ],
+    "max": [
+     3.32,
+     5.43,
+     2.88
+    ]
+   },
+   "palette": [
+    "#e2d5db",
+    "#f8bc61",
+    "#d17bff"
+   ],
+   "notes": ""
+  },
+  "aethryx": {
+   "file": "assets/models/bosses/aethryx.glb",
+   "name": "Aethryx",
+   "title": "The Last Theorem",
+   "kind": "boss",
+   "height": 5.96,
+   "radius": 1.73,
+   "tris": 7160,
+   "draws": 2,
+   "bytes": 524072,
+   "verts": 10983,
+   "joints": 62,
+   "clips": {
+    "idle": {
+     "dur": 3.2,
+     "loop": true,
+     "title": "Reflections",
+     "below": 0.17
+    },
+    "walk": {
+     "dur": 1.8,
+     "loop": true,
+     "title": "Suspension",
+     "below": 0.17
+    },
+    "attack": {
+     "dur": 1.68,
+     "loop": false,
+     "title": "Violet Script",
+     "hit": 0.72,
+     "below": 0.17
+    },
+    "special": {
+     "dur": 2.6,
+     "loop": false,
+     "title": "Last Theorem",
+     "hit": 1.44
+    },
+    "death": {
+     "dur": 2.8,
+     "loop": false,
+     "title": "Unbinding",
+     "below": 0.61
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     4.631,
+     0.024
+    ],
+    "cast": [
+     0.001,
+     2.62,
+     0.965
+    ],
+    "feet": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "center": [
+     0.0,
+     2.97,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b27_vestige",
+    "cast": "b45_book_of_proof"
+   },
+   "bounds": {
+    "min": [
+     -3.07,
+     -0.61,
+     -3.2
+    ],
+    "max": [
+     3.07,
+     7.46,
+     2.84
+    ]
+   },
+   "palette": [
+    "#241249",
+    "#e3d0fd",
+    "#ec4cff"
+   ],
+   "notes": ""
+  },
+  "hoshin": {
+   "file": "assets/models/bosses/hoshin.glb",
+   "name": "Hoshin",
+   "title": "The Lantern Koi",
+   "kind": "boss",
+   "height": 3.39,
+   "radius": 2.18,
+   "tris": 8830,
+   "draws": 2,
+   "bytes": 531340,
+   "verts": 12817,
+   "joints": 24,
+   "clips": {
+    "idle": {
+     "dur": 3.6,
+     "loop": true,
+     "title": "Hover"
+    },
+    "walk": {
+     "dur": 1.92,
+     "loop": true,
+     "title": "Swim"
+    },
+    "attack": {
+     "dur": 1.44,
+     "loop": false,
+     "title": "Starfall",
+     "hit": 0.6,
+     "below": 0.43
+    },
+    "special": {
+     "dur": 2.16,
+     "loop": false,
+     "title": "Lotus tide",
+     "hit": 1.0
+    },
+    "death": {
+     "dur": 3.32,
+     "loop": false,
+     "title": "Return to water",
+     "extended": true,
+     "below": 5.74
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     -0.001,
+     2.002,
+     1.399
+    ],
+    "cast": [
+     0.0,
+     2.168,
+     2.13
+    ],
+    "feet": [
+     0.01,
+     0.0,
+     -0.406
+    ],
+    "center": [
+     0.0,
+     1.619,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b01_emperor_of_the_moo",
+    "cast": "b01_emperor_of_the_moo"
+   },
+   "bounds": {
+    "min": [
+     -3.3,
+     -5.74,
+     -3.02
+    ],
+    "max": [
+     3.61,
+     4.45,
+     2.76
+    ]
+   },
+   "palette": [
+    "#ddb5ff",
+    "#ffcb69",
+    "#ff95c5"
+   ],
+   "notes": "death: Hoshin dives back into the lake, i.e. through the floor; the source stopped with the fins still out, 0.72 s were added so it goes under completely and only the ripple ring is left"
+  },
+  "kageoni": {
+   "file": "assets/models/bosses/kageoni.glb",
+   "name": "Kageoni",
+   "title": "The Silent Fang",
+   "kind": "boss",
+   "height": 4.76,
+   "radius": 2.55,
+   "tris": 7818,
+   "draws": 2,
+   "bytes": 521808,
+   "verts": 12616,
+   "joints": 46,
+   "clips": {
+    "idle": {
+     "dur": 3.04,
+     "loop": true,
+     "title": "Watch"
+    },
+    "walk": {
+     "dur": 1.52,
+     "loop": true,
+     "title": "Stalk"
+    },
+    "attack": {
+     "dur": 1.44,
+     "loop": false,
+     "title": "Fangstrike",
+     "hit": 0.72
+    },
+    "special": {
+     "dur": 2.08,
+     "loop": false,
+     "title": "Crimson Vortex",
+     "hit": 1.08
+    },
+    "death": {
+     "dur": 2.2,
+     "loop": false,
+     "title": "Shadowfall",
+     "below": 0.65
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     -0.0,
+     2.214,
+     1.943
+    ],
+    "cast": [
+     -0.0,
+     1.835,
+     2.485
+    ],
+    "feet": [
+     -0.068,
+     0.0,
+     0.346
+    ],
+    "center": [
+     0.0,
+     1.673,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b31_night_mask",
+    "cast": "b31_night_mask"
+   },
+   "bounds": {
+    "min": [
+     -3.08,
+     -0.65,
+     -2.77
+    ],
+    "max": [
+     3.3,
+     5.2,
+     3.5
+    ]
+   },
+   "palette": [
+    "#120b1b",
+    "#f3206b",
+    "#fff8fa"
+   ],
+   "notes": ""
+  },
+  "morvane": {
+   "file": "assets/models/bosses/morvane.glb",
+   "name": "Morvane",
+   "title": "The Last Dealer",
+   "kind": "boss",
+   "height": 5.82,
+   "radius": 2.04,
+   "tris": 7876,
+   "draws": 2,
+   "bytes": 527160,
+   "verts": 11203,
+   "joints": 62,
+   "clips": {
+    "idle": {
+     "dur": 3.12,
+     "loop": true,
+     "title": "The wager"
+    },
+    "walk": {
+     "dur": 1.68,
+     "loop": true,
+     "title": "Drift"
+    },
+    "attack": {
+     "dur": 1.48,
+     "loop": false,
+     "title": "Deal",
+     "hit": 0.72
+    },
+    "special": {
+     "dur": 2.32,
+     "loop": false,
+     "title": "Last hand",
+     "hit": 1.08
+    },
+    "death": {
+     "dur": 2.2,
+     "loop": false,
+     "title": "Forfeit",
+     "below": 1.87
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     4.903,
+     0.067
+    ],
+    "cast": [
+     -0.0,
+     3.024,
+     0.202
+    ],
+    "feet": [
+     -0.018,
+     0.0,
+     -0.24
+    ],
+    "center": [
+     0.0,
+     3.389,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b30_pale_sovereign",
+    "cast": "b13_puppet_hand_4"
+   },
+   "bounds": {
+    "min": [
+     -3.22,
+     -1.87,
+     -2.18
+    ],
+    "max": [
+     3.24,
+     6.47,
+     3.26
+    ]
+   },
+   "palette": [
+    "#e4ad6b",
+    "#120d25",
+    "#b6fc4d"
+   ],
+   "notes": ""
+  },
+  "sakura": {
+   "file": "assets/models/bosses/sakura.glb",
+   "name": "Sakura",
+   "title": "The Glass Matriarch",
+   "kind": "boss",
+   "height": 5.51,
+   "radius": 2.15,
+   "tris": 6616,
+   "draws": 2,
+   "bytes": 483232,
+   "verts": 11592,
+   "joints": 44,
+   "clips": {
+    "idle": {
+     "dur": 3.36,
+     "loop": true,
+     "title": "Scent the wind"
+    },
+    "walk": {
+     "dur": 1.44,
+     "loop": true,
+     "title": "Prowl"
+    },
+    "attack": {
+     "dur": 1.48,
+     "loop": false,
+     "title": "Glassbite",
+     "hit": 0.72
+    },
+    "special": {
+     "dur": 2.24,
+     "loop": false,
+     "title": "Petal squall",
+     "hit": 1.08
+    },
+    "death": {
+     "dur": 2.44,
+     "loop": false,
+     "title": "Last bloom",
+     "below": 0.29
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     3.056,
+     1.738
+    ],
+    "cast": [
+     -0.0,
+     2.706,
+     2.283
+    ],
+    "feet": [
+     0.008,
+     0.0,
+     0.177
+    ],
+    "center": [
+     0.0,
+     2.162,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b30_kitsune_mask",
+    "cast": "b29_kitsune_mask"
+   },
+   "bounds": {
+    "min": [
+     -3.57,
+     -0.29,
+     -2.43
+    ],
+    "max": [
+     3.7,
+     6.03,
+     3.16
+    ]
+   },
+   "palette": [
+    "#e7d8e3",
+    "#b89fb5",
+    "#db548c"
+   ],
+   "notes": ""
+  },
+  "skeldris": {
+   "file": "assets/models/bosses/skeldris.glb",
+   "name": "Skeldris",
+   "title": "The Frostbound Brood",
+   "kind": "boss",
+   "height": 5.45,
+   "radius": 2.38,
+   "tris": 8494,
+   "draws": 2,
+   "bytes": 626604,
+   "verts": 14331,
+   "joints": 51,
+   "clips": {
+    "idle": {
+     "dur": 3.36,
+     "loop": true,
+     "title": "Vigil"
+    },
+    "walk": {
+     "dur": 1.44,
+     "loop": true,
+     "title": "Stride"
+    },
+    "attack": {
+     "dur": 1.44,
+     "loop": false,
+     "title": "Rime fang",
+     "hit": 0.72
+    },
+    "special": {
+     "dur": 1.64,
+     "loop": false,
+     "title": "Heart of winter",
+     "hit": 0.84
+    },
+    "attack2": {
+     "dur": 1.44,
+     "loop": false,
+     "title": "Shard volley",
+     "hit": 0.84
+    },
+    "special2": {
+     "dur": 2.2,
+     "loop": false,
+     "title": "Broodfall",
+     "hit": 1.08
+    },
+    "death": {
+     "dur": 2.68,
+     "loop": false,
+     "title": "Shatter",
+     "below": 1.1
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.074,
+     4.814,
+     0.342
+    ],
+    "cast": [
+     0.032,
+     3.407,
+     1.321
+    ],
+    "feet": [
+     0.028,
+     0.0,
+     0.038
+    ],
+    "center": [
+     0.0,
+     2.72,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b47_sovereign",
+    "cast": "b47_sovereign"
+   },
+   "bounds": {
+    "min": [
+     -2.68,
+     -1.1,
+     -2.71
+    ],
+    "max": [
+     3.18,
+     5.98,
+     2.72
+    ]
+   },
+   "palette": [
+    "#181e38",
+    "#526383",
+    "#8efcff"
+   ],
+   "notes": ""
+  },
+  "thalora": {
+   "file": "assets/models/bosses/thalora.glb",
+   "name": "Thalora",
+   "title": "The Living Reef",
+   "kind": "boss",
+   "height": 4.6,
+   "radius": 2.28,
+   "tris": 8036,
+   "draws": 2,
+   "bytes": 566892,
+   "verts": 13958,
+   "joints": 47,
+   "clips": {
+    "idle": {
+     "dur": 3.2,
+     "loop": true,
+     "title": "Drift"
+    },
+    "walk": {
+     "dur": 1.76,
+     "loop": true,
+     "title": "Tidal glide"
+    },
+    "attack": {
+     "dur": 1.52,
+     "loop": false,
+     "title": "Reefbreaker",
+     "hit": 0.6
+    },
+    "special": {
+     "dur": 2.24,
+     "loop": false,
+     "title": "Pearl sunrise",
+     "hit": 0.84
+    },
+    "death": {
+     "dur": 2.48,
+     "loop": false,
+     "title": "Ebb",
+     "below": 1.39
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     1.665,
+     1.548
+    ],
+    "cast": [
+     0.0,
+     3.689,
+     -0.343
+    ],
+    "feet": [
+     0.0,
+     0.0,
+     0.049
+    ],
+    "center": [
+     0.0,
+     2.186,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b15_leviathan_mask",
+    "cast": "b18_pearl_sun"
+   },
+   "bounds": {
+    "min": [
+     -3.24,
+     -1.39,
+     -2.99
+    ],
+    "max": [
+     3.24,
+     5.56,
+     3.47
+    ]
+   },
+   "palette": [
+    "#f7bd60",
+    "#235152",
+    "#fff4cf"
+   ],
+   "notes": ""
+  },
+  "vespera": {
+   "file": "assets/models/bosses/vespera.glb",
+   "name": "Vespera",
+   "title": "Weaver of Hours",
+   "kind": "boss",
+   "height": 5.1,
+   "radius": 2.35,
+   "tris": 8385,
+   "draws": 2,
+   "bytes": 524984,
+   "verts": 13263,
+   "joints": 39,
+   "clips": {
+    "idle": {
+     "dur": 3.2,
+     "loop": true,
+     "title": "Weave"
+    },
+    "walk": {
+     "dur": 1.28,
+     "loop": true,
+     "title": "Scuttle"
+    },
+    "attack": {
+     "dur": 1.4,
+     "loop": false,
+     "title": "Fangs",
+     "hit": 0.72
+    },
+    "special": {
+     "dur": 2.24,
+     "loop": false,
+     "title": "Midnight",
+     "hit": 0.72
+    },
+    "death": {
+     "dur": 2.28,
+     "loop": false,
+     "title": "Time stops",
+     "below": 0.78
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     -0.002,
+     1.173,
+     1.913
+    ],
+    "cast": [
+     0.0,
+     3.394,
+     -1.211
+    ],
+    "feet": [
+     0.007,
+     0.0,
+     0.197
+    ],
+    "center": [
+     0.0,
+     2.092,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b27_astral_weaver",
+    "cast": "b32_the_twelfth_hour"
+   },
+   "bounds": {
+    "min": [
+     -3.1,
+     -0.78,
+     -2.89
+    ],
+    "max": [
+     3.11,
+     5.48,
+     3.03
+    ]
+   },
+   "palette": [
+    "#120d25",
+    "#524272",
+    "#f88bff"
+   ],
+   "notes": ""
+  },
+  "vyrion": {
+   "file": "assets/models/bosses/vyrion.glb",
+   "name": "Vyrion",
+   "title": "The Skyhunter",
+   "kind": "boss",
+   "height": 5.09,
+   "radius": 2.19,
+   "tris": 7096,
+   "draws": 2,
+   "bytes": 481204,
+   "verts": 11228,
+   "joints": 46,
+   "clips": {
+    "idle": {
+     "dur": 2.8,
+     "loop": true,
+     "title": "Watch"
+    },
+    "walk": {
+     "dur": 1.6,
+     "loop": true,
+     "title": "Gallop"
+    },
+    "attack": {
+     "dur": 1.6,
+     "loop": false,
+     "title": "Stormshot",
+     "hit": 0.72,
+     "below": 0.16
+    },
+    "special": {
+     "dur": 2.2,
+     "loop": false,
+     "title": "Tempest",
+     "hit": 1.2
+    },
+    "death": {
+     "dur": 2.64,
+     "loop": false,
+     "title": "Nightfall",
+     "below": 1.11
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     -0.007,
+     3.829,
+     0.844
+    ],
+    "cast": [
+     0.427,
+     3.423,
+     1.833
+    ],
+    "feet": [
+     0.091,
+     0.0,
+     -1.371
+    ],
+    "center": [
+     0.0,
+     2.897,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b13_hood_of_night",
+    "cast": "b30_lightning_arc"
+   },
+   "bounds": {
+    "min": [
+     -3.14,
+     -1.11,
+     -2.95
+    ],
+    "max": [
+     3.14,
+     6.34,
+     4.56
+    ]
+   },
+   "palette": [
+    "#071022",
+    "#354a69",
+    "#ff03bf"
+   ],
+   "notes": ""
+  },
+  "reverie": {
+   "file": "assets/models/bosses/reverie.glb",
+   "name": "Reverie",
+   "title": "The Waking Dream",
+   "kind": "boss",
+   "height": 4.58,
+   "radius": 1.71,
+   "tris": 11800,
+   "draws": 2,
+   "bytes": 602244,
+   "verts": 13456,
+   "joints": 53,
+   "clips": {
+    "idle": {
+     "dur": 3.84,
+     "loop": true,
+     "title": "Breathe"
+    },
+    "walk": {
+     "dur": 1.68,
+     "loop": true,
+     "title": "Stride",
+     "below": 0.2
+    },
+    "attack": {
+     "dur": 1.32,
+     "loop": false,
+     "title": "Strike",
+     "hit": 0.64
+    },
+    "special": {
+     "dur": 2.2,
+     "loop": false,
+     "title": "Crescendo",
+     "hit": 1.12
+    },
+    "death": {
+     "dur": 3.0,
+     "loop": false,
+     "title": "Dissolve",
+     "extended": true
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     3.25,
+     1.07
+    ],
+    "cast": [
+     0.026,
+     2.765,
+     1.394
+    ],
+    "feet": [
+     0.147,
+     0.0,
+     -1.41
+    ],
+    "center": [
+     0.0,
+     2.329,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b28_dream",
+    "cast": "b28_dream"
+   },
+   "bounds": {
+    "min": [
+     -2.05,
+     -0.2,
+     -3.04
+    ],
+    "max": [
+     2.08,
+     5.51,
+     2.57
+    ]
+   },
+   "palette": [
+    "#c3c9e3",
+    "#73e0ff",
+    "#fff2d7"
+   ],
+   "notes": "death: the source only lifts and scatters the motes, the shrink into a point of light was added; nothing is visible on the last frame"
+  },
+  "dread": {
+   "file": "assets/models/bosses/dread.glb",
+   "name": "Dread",
+   "title": "The Sleepless",
+   "kind": "boss",
+   "height": 4.26,
+   "radius": 1.81,
+   "tris": 11800,
+   "draws": 2,
+   "bytes": 596016,
+   "verts": 13134,
+   "joints": 54,
+   "clips": {
+    "idle": {
+     "dur": 3.84,
+     "loop": true,
+     "title": "Breathe",
+     "below": 0.13
+    },
+    "walk": {
+     "dur": 1.68,
+     "loop": true,
+     "title": "Stride",
+     "below": 0.29
+    },
+    "attack": {
+     "dur": 1.32,
+     "loop": false,
+     "title": "Strike",
+     "hit": 0.64,
+     "below": 0.1
+    },
+    "special": {
+     "dur": 2.2,
+     "loop": false,
+     "title": "Crescendo",
+     "hit": 1.12
+    },
+    "death": {
+     "dur": 3.0,
+     "loop": false,
+     "title": "Dissolve",
+     "extended": true
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     3.14,
+     1.33
+    ],
+    "cast": [
+     0.005,
+     2.708,
+     1.445
+    ],
+    "feet": [
+     0.012,
+     0.0,
+     -1.378
+    ],
+    "center": [
+     0.0,
+     2.409,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b45_dread",
+    "cast": "b45_dread"
+   },
+   "bounds": {
+    "min": [
+     -2.07,
+     -0.29,
+     -3.03
+    ],
+    "max": [
+     2.08,
+     5.52,
+     2.64
+    ]
+   },
+   "palette": [
+    "#2c1c3f",
+    "#7229a2",
+    "#fccfff"
+   ],
+   "notes": "death: the source only lifts and scatters the motes, the shrink into a point of light was added; nothing is visible on the last frame"
+  },
+  "fuhqall": {
+   "file": "assets/models/bosses/fuhqall.glb",
+   "name": "Fuhqall",
+   "title": "The Cat Sovereign",
+   "kind": "boss",
+   "height": 5.13,
+   "radius": 1.9,
+   "tris": 9452,
+   "draws": 2,
+   "bytes": 609976,
+   "verts": 12965,
+   "joints": 29,
+   "clips": {
+    "idle": {
+     "dur": 2.96,
+     "loop": true,
+     "title": "Royal procession"
+    },
+    "walk": {
+     "dur": 1.28,
+     "loop": true,
+     "title": "Velvet stride"
+    },
+    "attack": {
+     "dur": 1.52,
+     "loop": false,
+     "title": "Paw swipe",
+     "hit": 0.64
+    },
+    "attack2": {
+     "dur": 1.92,
+     "loop": false,
+     "title": "Yarn toss",
+     "hit": 0.8
+    },
+    "death": {
+     "dur": 2.88,
+     "loop": false,
+     "title": "Dethroned",
+     "below": 0.22
+    },
+    "special": {
+     "dur": 2.4,
+     "loop": false,
+     "title": "Call the litter",
+     "hit": 1.44
+    },
+    "special2": {
+     "dur": 3.0,
+     "loop": false,
+     "title": "Pounce",
+     "hit": 1.92
+    },
+    "hit": {
+     "dur": 0.52,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     -0.004,
+     4.108,
+     -0.329
+    ],
+    "cast": [
+     -1.803,
+     4.247,
+     0.58
+    ],
+    "mount_head": [
+     0.0,
+     1.883,
+     1.414
+    ],
+    "feet": [
+     0.0,
+     0.0,
+     0.212
+    ],
+    "center": [
+     0.0,
+     2.296,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b20_the_grin_rose_spec",
+    "cast": "b22_velvet_staff",
+    "mount_head": "b02_ruffled_winter_coa"
+   },
+   "bounds": {
+    "min": [
+     -3.08,
+     -0.22,
+     -2.9
+    ],
+    "max": [
+     1.78,
+     6.25,
+     2.96
+    ]
+   },
+   "palette": [
+    "#f3d5ae",
+    "#ff9b3d",
+    "#c3e368"
+   ],
+   "notes": "head/cast are the rider and his staff, mount_head is the cat"
+  },
+  "broodling": {
+   "file": "assets/models/enemies/broodling.glb",
+   "name": "Broodling",
+   "title": "Frostbound Whelp",
+   "kind": "enemy",
+   "height": 1.39,
+   "radius": 0.24,
+   "tris": 140,
+   "draws": 2,
+   "bytes": 23432,
+   "verts": 240,
+   "joints": 4,
+   "clips": {
+    "idle": {
+     "dur": 1.2,
+     "loop": true,
+     "invented": true
+    },
+    "walk": {
+     "dur": 0.6,
+     "loop": true,
+     "invented": true
+    },
+    "attack": {
+     "dur": 0.8,
+     "loop": false,
+     "invented": true,
+     "hit": 0.43
+    },
+    "hit": {
+     "dur": 0.36,
+     "loop": false,
+     "invented": true
+    },
+    "death": {
+     "dur": 1.0,
+     "loop": false,
+     "invented": true
+    }
+   },
+   "anchors": {
+    "head": [
+     0.0,
+     1.194,
+     0.0
+    ],
+    "cast": [
+     0.001,
+     1.034,
+     0.098
+    ],
+    "feet": [
+     -0.253,
+     0.0,
+     -0.048
+    ],
+    "center": [
+     0.0,
+     1.105,
+     0.0
+    ]
+   },
+   "anchor_bones": {
+    "head": "b02_broodling_1",
+    "cast": "b02_broodling_1"
+   },
+   "bounds": {
+    "min": [
+     -0.5,
+     0.01,
+     -0.77
+    ],
+    "max": [
+     0.5,
+     1.58,
+     0.64
+    ]
+   },
+   "palette": [
+    "#8525cd",
+    "#390e5e",
+    "#df5cff"
+   ],
+   "notes": ""
+  }
+ },
+ "about": "Y up, facing +Z, metres, origin on the ground. One skinned mesh per model, primitives `body` (vertex colour, lit) and `glow` (vertex colour, KHR_materials_unlit). There is NO NORMAL attribute on purpose: the art is faceted and the joints only translate, so the normals must come from the deformed triangles. GLTFLoader turns on flatShading for such meshes by itself; if you swap the material, set flatShading: true. Materials are doubleSided (wing membranes and petals are single sheets). Set frustumCulled = false or use `bounds` (the box over every clip). Clips are linear keys at 8-25 fps; `hit` on attack/special is the second the blow lands; `invented: true` marks clips that were not in the source, `extended: true` a source clip that was finished by hand. `below` = metres a clip pushes parts under y = 0: the source deaths sink limbs into the floor (and three idles dip a tail tip), so draw the ground opaque with depth. anchors are rest-pose points, anchor_bones names the joint to follow if the anchor has to move with the animation."
+}

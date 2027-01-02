@@ -1,0 +1,2605 @@
+{
+ "areas": [
+  {
+   "area": "audio",
+   "title": "Music and sound",
+   "note": "Changes were made: shortened, looped, mixed, levelled and re-encoded.",
+   "entries": [
+    {
+     "title": "Age of Wonder",
+     "author": "Scott Buckley",
+     "licence": "CC BY 4.0",
+     "url": "https://www.scottbuckley.com.au/library/age-of-wonder/",
+     "kind": "music",
+     "attribution": "'Age of Wonder' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Aggressor",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Aggressor\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Aquarium",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Aquarium\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Battlefield",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/battlefield/",
+     "kind": "music",
+     "attribution": "Battlefield by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Blue Hour",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/blue-hour/",
+     "kind": "music",
+     "attribution": "Blue Hour by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Chee Zee Lab",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Chee Zee Lab\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Clash Defiant",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Clash Defiant\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Cold Journey",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/cold-journey/",
+     "kind": "music",
+     "attribution": "Cold Journey by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Combat One",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/combat-one/",
+     "kind": "music",
+     "attribution": "Combat One by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Crossing the Chasm",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Crossing the Chasm\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Crusade - Heavy Industry",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Crusade - Heavy Industry\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Curse of the Scarab",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Curse of the Scarab\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Daudir",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/daudir/",
+     "kind": "music",
+     "attribution": "Daudir by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Echoes of Eternity",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/echoes-of-eternity/",
+     "kind": "music",
+     "attribution": "Echoes of Eternity by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Ethereal",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/ethereal/",
+     "kind": "music",
+     "attribution": "Ethereal by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Etherealism",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/etherealism/",
+     "kind": "music",
+     "attribution": "Etherealism by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Final Battle of the Dark Wizards",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Final Battle of the Dark Wizards\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Frozen Mountains",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/frozen-mountains/",
+     "kind": "music",
+     "attribution": "Frozen Mountains by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Into The Wilds",
+     "author": "Scott Buckley",
+     "licence": "CC BY 4.0",
+     "url": "https://www.scottbuckley.com.au/library/into-the-wilds/",
+     "kind": "music",
+     "attribution": "'Into The Wilds' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Kingsfall",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/kingsfall/",
+     "kind": "music",
+     "attribution": "Kingsfall by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Machinations",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Machinations\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Maleficus",
+     "author": "Scott Buckley",
+     "licence": "CC BY 4.0",
+     "url": "https://www.scottbuckley.com.au/library/maleficus/",
+     "kind": "music",
+     "attribution": "'Maleficus' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Mischief Maker",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Mischief Maker\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Myst on the Moor",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Myst on the Moor\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Mystic Force",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Mystic Force\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Near End Action",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/near-end-action/",
+     "kind": "music",
+     "attribution": "Near End Action by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Netherworld Shanty",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Netherworld Shanty\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Prepare for War",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/prepare-for-war/",
+     "kind": "music",
+     "attribution": "Prepare for War by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Rites",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Rites\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Roaming One",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/roaming-one/",
+     "kind": "music",
+     "attribution": "Roaming One by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Sanctuary",
+     "author": "Scott Buckley",
+     "licence": "CC BY 4.0",
+     "url": "https://www.scottbuckley.com.au/library/sanctuary/",
+     "kind": "music",
+     "attribution": "'Sanctuary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Scheming Weasel (slower version)",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Scheming Weasel (slower version)\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "SCP-x1x (Gateway to Hell)",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"SCP-x1x (Gateway to Hell)\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Shenyang",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Shenyang\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Skye Cuillin",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Skye Cuillin\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Sleep",
+     "author": "Scott Buckley",
+     "licence": "CC BY 4.0",
+     "url": "https://www.scottbuckley.com.au/library/sleep/",
+     "kind": "music",
+     "attribution": "'Sleep' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Tavern Loop One",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/tavern-loop-one/",
+     "kind": "music",
+     "attribution": "Tavern Loop One by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "The Complex",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"The Complex\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "The Enemy",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/the-enemy/",
+     "kind": "music",
+     "attribution": "The Enemy by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "The Hive",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"The Hive\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Tranquil Fields (Eastern - Loop Ready)",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/tranquil-fields-eastern-loop-ready/",
+     "kind": "music",
+     "attribution": "Tranquil Fields (Eastern - Loop Ready) by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Traversing the White Peaks",
+     "author": "Alexander Nakarada",
+     "licence": "CC BY 4.0",
+     "url": "https://creatorchords.com/music/traversing-the-white-peaks/",
+     "kind": "music",
+     "attribution": "Traversing the White Peaks by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Undaunted",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Undaunted\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "Waltz of the Carnies",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "url": "https://incompetech.com/music/royalty-free/music.html",
+     "kind": "music",
+     "attribution": "\"Waltz of the Carnies\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+     "changes": "cut to a loop, levelled, re-encoded"
+    },
+    {
+     "title": "200703101950PacificChorusFrogsDuet1.wav",
+     "author": "daveincamas",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/32512/",
+     "kind": "sound",
+     "attribution": "\"200703101950PacificChorusFrogsDuet1.wav\" by daveincamas (https://freesound.org/s/32512/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "23) Sword impact",
+     "author": "GET_Accel",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/427257/",
+     "kind": "sound",
+     "attribution": "\"23) Sword impact\" by GET_Accel (https://freesound.org/s/427257/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "AC-buzz 01",
+     "author": "unfa",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/222680/",
+     "kind": "sound",
+     "attribution": "\"AC-buzz 01\" by unfa (https://freesound.org/s/222680/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "air hiss.wav",
+     "author": "kgatto",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/240263/",
+     "kind": "sound",
+     "attribution": "\"air hiss.wav\" by kgatto (https://freesound.org/s/240263/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "ANGRY DOG BARK SNARL Flat.wav",
+     "author": "Jaylew1987",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/260776/",
+     "kind": "sound",
+     "attribution": "\"ANGRY DOG BARK SNARL Flat.wav\" by Jaylew1987 (https://freesound.org/s/260776/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "animals_cat_meow_001.wav",
+     "author": "soundscalpel.com",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/110388/",
+     "kind": "sound",
+     "attribution": "\"animals_cat_meow_001.wav\" by soundscalpel.com (https://freesound.org/s/110388/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "animals_dog_bark_springer_spaniel_001.wav",
+     "author": "soundscalpel.com",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/110389/",
+     "kind": "sound",
+     "attribution": "\"animals_dog_bark_springer_spaniel_001.wav\" by soundscalpel.com (https://freesound.org/s/110389/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Archers-shooting.wav",
+     "author": "copyc4t",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/222608/",
+     "kind": "sound",
+     "attribution": "\"Archers-shooting.wav\" by copyc4t (https://freesound.org/s/222608/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "ArrowHit02.mp3",
+     "author": "Yap_Audio_Production",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/218463/",
+     "kind": "sound",
+     "attribution": "\"ArrowHit02.mp3\" by Yap_Audio_Production (https://freesound.org/s/218463/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "ArrowHit03.mp3",
+     "author": "Yap_Audio_Production",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/218462/",
+     "kind": "sound",
+     "attribution": "\"ArrowHit03.mp3\" by Yap_Audio_Production (https://freesound.org/s/218462/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "AudioAugust",
+     "author": "Johannes \"Hanni\" Schneider for the Inexor project",
+     "licence": "CC BY 4.0",
+     "url": "https://github.com/inexorgame/audioaugust",
+     "kind": "sound",
+     "attribution": "\"AudioAugust\" by Johannes \"Hanni\" Schneider for the Inexor project (https://github.com/inexorgame/audioaugust), licensed under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+     "changes": "each clip trimmed, levelled and re-encoded; some also pitched, filtered, mixed with other sounds"
+    },
+    {
+     "title": "BEARGrowl_05.wav",
+     "author": "tberger2168",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/416862/",
+     "kind": "sound",
+     "attribution": "\"BEARGrowl_05.wav\" by tberger2168 (https://freesound.org/s/416862/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Beastie.wav",
+     "author": "digifishmusic",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/59452/",
+     "kind": "sound",
+     "attribution": "\"Beastie.wav\" by digifishmusic (https://freesound.org/s/59452/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Bee Swarm.wav",
+     "author": "Puniho",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/184197/",
+     "kind": "sound",
+     "attribution": "\"Bee Swarm.wav\" by Puniho (https://freesound.org/s/184197/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "bow01.wav",
+     "author": "Erdie",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/65733/",
+     "kind": "sound",
+     "attribution": "\"bow01.wav\" by Erdie (https://freesound.org/s/65733/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "bow02.wav",
+     "author": "Erdie",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/65734/",
+     "kind": "sound",
+     "attribution": "\"bow02.wav\" by Erdie (https://freesound.org/s/65734/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Branch Snap.aif",
+     "author": "JasonElrod",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/85433/",
+     "kind": "sound",
+     "attribution": "\"Branch Snap.aif\" by JasonElrod (https://freesound.org/s/85433/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Breaking Icicle.wav",
+     "author": "Percy Duke",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/420558/",
+     "kind": "sound",
+     "attribution": "\"Breaking Icicle.wav\" by Percy Duke (https://freesound.org/s/420558/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Burning Match into water.wav",
+     "author": "TRNGLE",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/368014/",
+     "kind": "sound",
+     "attribution": "\"Burning Match into water.wav\" by TRNGLE (https://freesound.org/s/368014/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "Cartoon Inhale",
+     "author": "gpenn76",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/267427/",
+     "kind": "sound",
+     "attribution": "\"Cartoon Inhale\" by gpenn76 (https://freesound.org/s/267427/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Cat Meow.wav",
+     "author": "kklab5050",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/120017/",
+     "kind": "sound",
+     "attribution": "\"Cat Meow.wav\" by kklab5050 (https://freesound.org/s/120017/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Chime 0012.wav",
+     "author": "radian",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/62987/",
+     "kind": "sound",
+     "attribution": "\"Chime 0012.wav\" by radian (https://freesound.org/s/62987/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Chime 0023.wav",
+     "author": "radian",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/63000/",
+     "kind": "sound",
+     "attribution": "\"Chime 0023.wav\" by radian (https://freesound.org/s/63000/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Chime Glissando",
+     "author": "bone666138",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/198850/",
+     "kind": "sound",
+     "attribution": "\"Chime Glissando\" by bone666138 (https://freesound.org/s/198850/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Chime_01.wav",
+     "author": "Andromadax24",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/186719/",
+     "kind": "sound",
+     "attribution": "\"Chime_01.wav\" by Andromadax24 (https://freesound.org/s/186719/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "chimes 3sec gliss up.wav",
+     "author": "Stickinthemud",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/44164/",
+     "kind": "sound",
+     "attribution": "\"chimes 3sec gliss up.wav\" by Stickinthemud (https://freesound.org/s/44164/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "China Cup Breaks",
+     "author": "TobiasLudwig",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/391327/",
+     "kind": "sound",
+     "attribution": "\"China Cup Breaks\" by TobiasLudwig (https://freesound.org/s/391327/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "coins.wav",
+     "author": "ACorcuera",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/185310/",
+     "kind": "sound",
+     "attribution": "\"coins.wav\" by ACorcuera (https://freesound.org/s/185310/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Coins_Single_47.wav",
+     "author": "LittleRobotSoundFactory",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/276104/",
+     "kind": "sound",
+     "attribution": "\"Coins_Single_47.wav\" by LittleRobotSoundFactory (https://freesound.org/s/276104/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "Creature10.wav",
+     "author": "jessepash",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/235373/",
+     "kind": "sound",
+     "attribution": "\"Creature10.wav\" by jessepash (https://freesound.org/s/235373/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "CREATURE_SMALL_HIGH_PITCH_ROAR.wav",
+     "author": "StephenSaldanha",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/121893/",
+     "kind": "sound",
+     "attribution": "\"CREATURE_SMALL_HIGH_PITCH_ROAR.wav\" by StephenSaldanha (https://freesound.org/s/121893/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Deep Growl",
+     "author": "Groadr",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/267149/",
+     "kind": "sound",
+     "attribution": "\"Deep Growl\" by Groadr (https://freesound.org/s/267149/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "DogGrowl1.wav",
+     "author": "TobiasKosmos",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/163279/",
+     "kind": "sound",
+     "attribution": "\"DogGrowl1.wav\" by TobiasKosmos (https://freesound.org/s/163279/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "DogGrowl2.wav",
+     "author": "TobiasKosmos",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/163278/",
+     "kind": "sound",
+     "attribution": "\"DogGrowl2.wav\" by TobiasKosmos (https://freesound.org/s/163278/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "DogGrowl3.wav",
+     "author": "TobiasKosmos",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/163277/",
+     "kind": "sound",
+     "attribution": "\"DogGrowl3.wav\" by TobiasKosmos (https://freesound.org/s/163277/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Dragon Growl 03 (Close)",
+     "author": "Slaking_97",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/334474/",
+     "kind": "sound",
+     "attribution": "\"Dragon Growl 03 (Close)\" by Slaking_97 (https://freesound.org/s/334474/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Dragon_Growl_00.wav",
+     "author": "LittleRobotSoundFactory",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/270386/",
+     "kind": "sound",
+     "attribution": "\"Dragon_Growl_00.wav\" by LittleRobotSoundFactory (https://freesound.org/s/270386/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "explosion_high_fuse_1.wav",
+     "author": "eardeer",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/402007/",
+     "kind": "sound",
+     "attribution": "\"explosion_high_fuse_1.wav\" by eardeer (https://freesound.org/s/402007/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "explosion_mid_fuse_1.wav",
+     "author": "eardeer",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/402011/",
+     "kind": "sound",
+     "attribution": "\"explosion_mid_fuse_1.wav\" by eardeer (https://freesound.org/s/402011/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Fire sound",
+     "author": "CTCollab",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/223610/",
+     "kind": "sound",
+     "attribution": "\"Fire sound\" by CTCollab (https://freesound.org/s/223610/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Fire Spell 01.wav",
+     "author": "DiscoveryME",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/275608/",
+     "kind": "sound",
+     "attribution": "\"Fire Spell 01.wav\" by DiscoveryME (https://freesound.org/s/275608/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Fire Torch_whoosh 1 (medium speed).wav",
+     "author": "kev_durr",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/426208/",
+     "kind": "sound",
+     "attribution": "\"Fire Torch_whoosh 1 (medium speed).wav\" by kev_durr (https://freesound.org/s/426208/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Flail Demon Laugh",
+     "author": "scorpion67890",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/341736/",
+     "kind": "sound",
+     "attribution": "\"Flail Demon Laugh\" by scorpion67890 (https://freesound.org/s/341736/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Flame Ignition",
+     "author": "hykenfreak",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/331621/",
+     "kind": "sound",
+     "attribution": "\"Flame Ignition\" by hykenfreak (https://freesound.org/s/331621/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "gas_fire_catch.wav",
+     "author": "themfish",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/45809/",
+     "kind": "sound",
+     "attribution": "\"gas_fire_catch.wav\" by themfish (https://freesound.org/s/45809/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "GEAR_MULTIPLE_BURSTS_001.wav",
+     "author": "JoelAudio",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/135846/",
+     "kind": "sound",
+     "attribution": "\"GEAR_MULTIPLE_BURSTS_001.wav\" by JoelAudio (https://freesound.org/s/135846/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "GEAR_SINGLE_BURST_001.wav",
+     "author": "JoelAudio",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/135851/",
+     "kind": "sound",
+     "attribution": "\"GEAR_SINGLE_BURST_001.wav\" by JoelAudio (https://freesound.org/s/135851/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "GEAR_SINGLE_BURST_002.wav",
+     "author": "JoelAudio",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/135850/",
+     "kind": "sound",
+     "attribution": "\"GEAR_SINGLE_BURST_002.wav\" by JoelAudio (https://freesound.org/s/135850/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "Gong - percussion 02",
+     "author": "Jagadamba",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/257189/",
+     "kind": "sound",
+     "attribution": "\"Gong - percussion 02\" by Jagadamba (https://freesound.org/s/257189/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "growl1.wav",
+     "author": "Amatvejuk721",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/173474/",
+     "kind": "sound",
+     "attribution": "\"growl1.wav\" by Amatvejuk721 (https://freesound.org/s/173474/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "growl2.wav",
+     "author": "Amatvejuk721",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/173473/",
+     "kind": "sound",
+     "attribution": "\"growl2.wav\" by Amatvejuk721 (https://freesound.org/s/173473/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "inhuman screech.wav",
+     "author": "Wolfsinger",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/25713/",
+     "kind": "sound",
+     "attribution": "\"inhuman screech.wav\" by Wolfsinger (https://freesound.org/s/25713/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "JacobsLadderSingle2.flac",
+     "author": "Halleck",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/19487/",
+     "kind": "sound",
+     "attribution": "\"JacobsLadderSingle2.flac\" by Halleck (https://freesound.org/s/19487/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Large Anvil & Steel Hammer .wav",
+     "author": "Benboncan",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/103628/",
+     "kind": "sound",
+     "attribution": "\"Large Anvil & Steel Hammer .wav\" by Benboncan (https://freesound.org/s/103628/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Large Anvil & Steel Hammer 2.wav",
+     "author": "Benboncan",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/103630/",
+     "kind": "sound",
+     "attribution": "\"Large Anvil & Steel Hammer 2.wav\" by Benboncan (https://freesound.org/s/103630/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Large Anvil & Steel Hammer 3.wav",
+     "author": "Benboncan",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/103631/",
+     "kind": "sound",
+     "attribution": "\"Large Anvil & Steel Hammer 3.wav\" by Benboncan (https://freesound.org/s/103631/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "led u casu.aif",
+     "author": "Tomlija",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/96833/",
+     "kind": "sound",
+     "attribution": "\"led u casu.aif\" by Tomlija (https://freesound.org/s/96833/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "lizardgargle.wav",
+     "author": "-sihiL",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/213842/",
+     "kind": "sound",
+     "attribution": "\"lizardgargle.wav\" by -sihiL (https://freesound.org/s/213842/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Male Inhale scream 2",
+     "author": "jorickhoofd",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/179332/",
+     "kind": "sound",
+     "attribution": "\"Male Inhale scream 2\" by jorickhoofd (https://freesound.org/s/179332/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Male Inhale scream 5",
+     "author": "jorickhoofd",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/180300/",
+     "kind": "sound",
+     "attribution": "\"Male Inhale scream 5\" by jorickhoofd (https://freesound.org/s/180300/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Match Light.wav",
+     "author": "Krisboruff",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/17748/",
+     "kind": "sound",
+     "attribution": "\"Match Light.wav\" by Krisboruff (https://freesound.org/s/17748/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Meow 8.wav",
+     "author": "TRNGLE",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/368011/",
+     "kind": "sound",
+     "attribution": "\"Meow 8.wav\" by TRNGLE (https://freesound.org/s/368011/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Monster - Dry.wav",
+     "author": "joshuaempyre",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/251279/",
+     "kind": "sound",
+     "attribution": "\"Monster - Dry.wav\" by joshuaempyre (https://freesound.org/s/251279/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Nearby explosion with debris.wav",
+     "author": "juskiddink",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/108641/",
+     "kind": "sound",
+     "attribution": "\"Nearby explosion with debris.wav\" by juskiddink (https://freesound.org/s/108641/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Oculus Audio Pack",
+     "author": "Meta",
+     "licence": "CC BY 4.0",
+     "url": "https://github.com/facebookincubator/Meta-open-sound",
+     "kind": "sound",
+     "attribution": "\"Oculus Audio Pack\" by Meta (https://github.com/facebookincubator/Meta-open-sound), licensed under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+     "changes": "each clip trimmed, levelled and re-encoded; some also pitched, filtered, mixed with other sounds"
+    },
+    {
+     "title": "Pencil Snap (S).wav",
+     "author": "Z_er0",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/413035/",
+     "kind": "sound",
+     "attribution": "\"Pencil Snap (S).wav\" by Z_er0 (https://freesound.org/s/413035/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "PERC-Thunder-kid.wav",
+     "author": "westernsynthetics",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/127121/",
+     "kind": "sound",
+     "attribution": "\"PERC-Thunder-kid.wav\" by westernsynthetics (https://freesound.org/s/127121/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "RBH Glass_Break 01.wav",
+     "author": "RHumphries",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/977/",
+     "kind": "sound",
+     "attribution": "\"RBH Glass_Break 01.wav\" by RHumphries (https://freesound.org/s/977/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "RBH Glass_Break 02.wav",
+     "author": "RHumphries",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/978/",
+     "kind": "sound",
+     "attribution": "\"RBH Glass_Break 02.wav\" by RHumphries (https://freesound.org/s/978/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "RBH Glass_Break 03.wav",
+     "author": "RHumphries",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/979/",
+     "kind": "sound",
+     "attribution": "\"RBH Glass_Break 03.wav\" by RHumphries (https://freesound.org/s/979/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "RBH Glass_Break 04.wav",
+     "author": "RHumphries",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/980/",
+     "kind": "sound",
+     "attribution": "\"RBH Glass_Break 04.wav\" by RHumphries (https://freesound.org/s/980/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "rockSplash16.wav",
+     "author": "nicStage",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/60918/",
+     "kind": "sound",
+     "attribution": "\"rockSplash16.wav\" by nicStage (https://freesound.org/s/60918/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "rockSplash7.wav",
+     "author": "nicStage",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/60909/",
+     "kind": "sound",
+     "attribution": "\"rockSplash7.wav\" by nicStage (https://freesound.org/s/60909/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "roubignolle_Insecte_Brui_remix.wav",
+     "author": "wisslgisse",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/54819/",
+     "kind": "sound",
+     "attribution": "\"roubignolle_Insecte_Brui_remix.wav\" by wisslgisse (https://freesound.org/s/54819/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "S_Death_Slith_03.wav",
+     "author": "Andromadax24",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/177426/",
+     "kind": "sound",
+     "attribution": "\"S_Death_Slith_03.wav\" by Andromadax24 (https://freesound.org/s/177426/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Serpent Hissing 1 (S).wav",
+     "author": "Z_er0",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/413046/",
+     "kind": "sound",
+     "attribution": "\"Serpent Hissing 1 (S).wav\" by Z_er0 (https://freesound.org/s/413046/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "SFX_MAGIC_FIREBALL_001.wav",
+     "author": "JoelAudio",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/77691/",
+     "kind": "sound",
+     "attribution": "\"SFX_MAGIC_FIREBALL_001.wav\" by JoelAudio (https://freesound.org/s/77691/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "SN-Thunder-1.wav",
+     "author": "westernsynthetics",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/127125/",
+     "kind": "sound",
+     "attribution": "\"SN-Thunder-1.wav\" by westernsynthetics (https://freesound.org/s/127125/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "SN-Thunder-2.wav",
+     "author": "westernsynthetics",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/127126/",
+     "kind": "sound",
+     "attribution": "\"SN-Thunder-2.wav\" by westernsynthetics (https://freesound.org/s/127126/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "SnakeAttackVerbPuls.wav",
+     "author": "Jamius",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/41531/",
+     "kind": "sound",
+     "attribution": "\"SnakeAttackVerbPuls.wav\" by Jamius (https://freesound.org/s/41531/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Sonido de perro gruñendo (Snoring dog sound).wav",
+     "author": "cdangels",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/403206/",
+     "kind": "sound",
+     "attribution": "\"Sonido de perro gruñendo (Snoring dog sound).wav\" by cdangels (https://freesound.org/s/403206/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Sonido de perro ladrando 2 (Sound of dog barking 2).wav",
+     "author": "cdangels",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/403207/",
+     "kind": "sound",
+     "attribution": "\"Sonido de perro ladrando 2 (Sound of dog barking 2).wav\" by cdangels (https://freesound.org/s/403207/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Splash.wav",
+     "author": "daveincamas",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/59104/",
+     "kind": "sound",
+     "attribution": "\"Splash.wav\" by daveincamas (https://freesound.org/s/59104/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "squashing a beer can with foot.aif",
+     "author": "Tomlija",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/105417/",
+     "kind": "sound",
+     "attribution": "\"squashing a beer can with foot.aif\" by Tomlija (https://freesound.org/s/105417/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "steam.wav",
+     "author": "bigmanjoe",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/426571/",
+     "kind": "sound",
+     "attribution": "\"steam.wav\" by bigmanjoe (https://freesound.org/s/426571/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Sword Slice",
+     "author": "TheBuilder15",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/344131/",
+     "kind": "sound",
+     "attribution": "\"Sword Slice\" by TheBuilder15 (https://freesound.org/s/344131/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Thud-dry.wav",
+     "author": "juskiddink",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/108617/",
+     "kind": "sound",
+     "attribution": "\"Thud-dry.wav\" by juskiddink (https://freesound.org/s/108617/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Thunder in Syracuse, New York",
+     "author": "ejgvibes",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/198466/",
+     "kind": "sound",
+     "attribution": "\"Thunder in Syracuse, New York\" by ejgvibes (https://freesound.org/s/198466/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Toad Thailand single CROAK",
+     "author": "rubekolo",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/393509/",
+     "kind": "sound",
+     "attribution": "\"Toad Thailand single CROAK\" by rubekolo (https://freesound.org/s/393509/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Toad Thailand single CROAK 2",
+     "author": "rubekolo",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/393510/",
+     "kind": "sound",
+     "attribution": "\"Toad Thailand single CROAK 2\" by rubekolo (https://freesound.org/s/393510/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Water Splash.wav",
+     "author": "ceberation",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/235525/",
+     "kind": "sound",
+     "attribution": "\"Water Splash.wav\" by ceberation (https://freesound.org/s/235525/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Water Swirl",
+     "author": "harrietniamh",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/400346/",
+     "kind": "sound",
+     "attribution": "\"Water Swirl\" by harrietniamh (https://freesound.org/s/400346/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "Water_Bottle_Purge.wav",
+     "author": "kMoon",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/90793/",
+     "kind": "sound",
+     "attribution": "\"Water_Bottle_Purge.wav\" by kMoon (https://freesound.org/s/90793/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "water_splash.wav",
+     "author": "soundscalpel.com",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/110393/",
+     "kind": "sound",
+     "attribution": "\"water_splash.wav\" by soundscalpel.com (https://freesound.org/s/110393/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "WeaponSwipe02.mp3",
+     "author": "Yap_Audio_Production",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/219004/",
+     "kind": "sound",
+     "attribution": "\"WeaponSwipe02.mp3\" by Yap_Audio_Production (https://freesound.org/s/219004/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, pitched, levelled, re-encoded"
+    },
+    {
+     "title": "Whisper1.wav",
+     "author": "griffy100",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/193675/",
+     "kind": "sound",
+     "attribution": "\"Whisper1.wav\" by griffy100 (https://freesound.org/s/193675/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "Wind Chime Solo Ring (EoS).wav",
+     "author": "Z_er0",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/413189/",
+     "kind": "sound",
+     "attribution": "\"Wind Chime Solo Ring (EoS).wav\" by Z_er0 (https://freesound.org/s/413189/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, filtered, levelled, re-encoded"
+    },
+    {
+     "title": "wine bottle break 2.wav",
+     "author": "Tomlija",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/98055/",
+     "kind": "sound",
+     "attribution": "\"wine bottle break 2.wav\" by Tomlija (https://freesound.org/s/98055/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "wooden stick breaking.wav",
+     "author": "Katiemullen",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/249489/",
+     "kind": "sound",
+     "attribution": "\"wooden stick breaking.wav\" by Katiemullen (https://freesound.org/s/249489/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, mixed with other sounds, levelled, re-encoded"
+    },
+    {
+     "title": "wumpus_roar.ogg",
+     "author": "smcameron",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/50802/",
+     "kind": "sound",
+     "attribution": "\"wumpus_roar.ogg\" by smcameron (https://freesound.org/s/50802/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Zombie 03",
+     "author": "missozzy",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/169844/",
+     "kind": "sound",
+     "attribution": "\"Zombie 03\" by missozzy (https://freesound.org/s/169844/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Zombie 05",
+     "author": "missozzy",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/169846/",
+     "kind": "sound",
+     "attribution": "\"Zombie 05\" by missozzy (https://freesound.org/s/169846/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "Zombie 09",
+     "author": "missozzy",
+     "licence": "CC BY 3.0",
+     "url": "https://freesound.org/s/169850/",
+     "kind": "sound",
+     "attribution": "\"Zombie 09\" by missozzy (https://freesound.org/s/169850/), licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+     "changes": "trimmed, levelled, re-encoded"
+    },
+    {
+     "title": "FSD50K: an Open Dataset of Human-Labeled Sound Events",
+     "author": "Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font, Xavier Serra (Music Technology Group, Universitat Pompeu Fabra)",
+     "licence": "CC BY 4.0",
+     "url": "https://zenodo.org/records/4060432",
+     "kind": "sound",
+     "attribution": "Sound clips selected from FSD50K by E. Fonseca, X. Favory, J. Pons, F. Font, X. Serra (MTG, Universitat Pompeu Fabra), https://zenodo.org/records/4060432, CC BY 4.0",
+     "changes": "a selection of clips; each was trimmed, levelled and re-encoded, some also pitched, filtered or mixed"
+    },
+    {
+     "title": "SFX Kit",
+     "author": "Wyzowl",
+     "licence": "CC0",
+     "url": "https://github.com/wyzowl/sfx-kit",
+     "kind": "sound",
+     "changes": "each clip trimmed, levelled and re-encoded; some also pitched, filtered, mixed with other sounds"
+    },
+    {
+     "title": "Sound effects released to the public domain on Freesound, via FSD50K",
+     "author": "000600, _stubb, Adam_N, alegemaate, Andreas.Mustola, Anthousai, AntumDeluge, AnusProductions, Archeos, athenspublic, Aurelon, avrahamy, baidonovan, bajko, batchku, Bird_man, Black Boe, BMacZero, C_Rogers, Caap, cazadordoblekatana, chromakei, cidchili, cinevid, cognito perceptu, DeezSoundzTho, dleigh, drewkelly, dsp9000, Duasun, eliasheuninck, FedeFrede, FlashTrauma, FrogPrince79, FullMetalJedi, Fyodore, GreatNate98, GrimGrum, gusgus26, Henlord, JohnBuhr, joseph.larralde, josepharaoh99, katzlbt, KenRT, kgeshev, Kinoton, klangfabrik, kleanthism, Kodack, konstantinusz, LamaMakesMusic, ldezem, LloydEvans09, lmbubec, lolamadeus, Mafon2, Markozz, martian, minian89, mlppeace, morganveilleux, Mrguff, NikoMyth, Nomadyag, ohnobones, pabloepc, PaulMorek, philsapphire, plasterbrain, PureAudioNinja, Quaker540, reasanka, Reitanna, rogueturtle, saturdaysoundguy, semccab, sforsman, shnur_, Sojan, soundguy528, Soundscape_Leuphana, Stereo Surgeon, stondi, stratcat322, SukritSen, SypherZent, syrvive, T David Pattison, tgfcoder, timgormly, toefur, vckhaze, Wakerone, waxsocks, wjl, Yin_Yang_Jake007, zxin",
+     "licence": "CC0",
+     "url": "https://zenodo.org/records/4060432",
+     "kind": "sound",
+     "changes": "each clip trimmed, levelled and re-encoded; some also pitched, filtered, mixed with other sounds"
+    }
+   ]
+  },
+  {
+   "area": "heroes",
+   "title": "Heroes and the folk of Hearthwood",
+   "note": "",
+   "entries": [
+    {
+     "title": "Universal Base Characters, Modular Character Outfits - Fantasy, Universal Animation Library 1 and 2",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com",
+     "changes": "recut, repainted, retimed; armour, robes and crests added",
+     "items": [
+      "the eight Aspects",
+      "town folk",
+      "The Founder"
+     ]
+    },
+    {
+     "title": "Characters - Fantasy Races Kit (Standard)",
+     "author": "Quaternius",
+     "licence": "Quaternius Asset License",
+     "url": "https://quaternius.itch.io/characters-fantasy-races",
+     "changes": "heads used, recoloured",
+     "items": [
+      "Astral",
+      "the enchanter",
+      "the jeweller",
+      "the bounty keeper"
+     ]
+    },
+    {
+     "title": "Mesh2Motion human animations",
+     "author": "Scott Petrovic and the Mesh2Motion contributors",
+     "licence": "CC0",
+     "url": "https://mesh2motion.org",
+     "changes": "retargeted, cut and retimed"
+    },
+    {
+     "title": "Metal, cloth and leather materials",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "recoloured"
+    }
+   ]
+  },
+  {
+   "area": "world",
+   "title": "World materials and light",
+   "note": "",
+   "entries": [
+    {
+     "title": "Materials: bark_brown_02, brown_mud_03, castle_wall_varriation, cobblestone_floor_08, cobblestone_square, coral_fort_wall_03, coral_ground_02, coral_mud_01, cracked_concrete, dark_wood, dark_wooden_planks, forrest_ground_01, ganges_river_pebbles, grass_path_2, grey_roof_tiles_02, hexagonal_concrete_paving, japanese_stone_wall, lacquered_cherry_wood, large_floor_tiles_02, large_pebbles, leafy_grass, medieval_blocks_03, medieval_blocks_05, metal_grate_rusty, metal_plate_02, moon_01, moon_flat_macro_01, mossy_rock, precast_stone_paving, quatrefoil_jacquard_fabric, river_small_rocks, rock_boulder_cracked, rock_wall_08, rock_wall_16, rough_block_wall, rusty_metal_grid, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, stone_pathway, stone_pathway_02, stone_wall_04, velour_velvet, volcanic_herringbone_01, weathered_planks, white_plaster_02, white_sandstone_blocks_02, wood_planks",
+     "author": "Poly Haven",
+     "licence": "CC0",
+     "url": "https://polyhaven.com",
+     "changes": "levelled, recoloured, 512 px"
+    },
+    {
+     "title": "Materials: Candy001, Carpet012, Carpet013, Fabric018, Fabric045, GlazedTerracotta001, Grass004, Ground080, Ice001, Ice003, Leather037, Marble009, Marble012, Marble016, Marble020, Metal007, Metal009, Metal046B, MetalPlates002, MetalPlates013, Moss002, Moss003, Onyx007, Onyx015, Paper003, PavingStones075, PavingStones081, PavingStones083, PavingStones115A, PavingStones133, Rock015, Rock023, Rock025, Rock026, Rock031, Rock045, Rock048, Rock060, Rocks023, Rope001, Snow002, Snow013, ThatchedRoof001A, Tiles012, Tiles020, Tiles045, Tiles079, Tiles108, Tiles130, Travertine009, WoodFloor008, WoodFloor034",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "levelled, recoloured, 512 px"
+    },
+    {
+     "title": "HDRIs for the light of the nineteen places",
+     "author": "Poly Haven",
+     "licence": "CC0",
+     "url": "https://polyhaven.com/hdris",
+     "changes": "reduced to 64 x 32 and tinted"
+    }
+   ]
+  },
+  {
+   "area": "monsters_x_animals",
+   "title": "Animal monsters of The Long Descent",
+   "note": "Cinderling, Bog Stalker, Glass Viper and Comb Warden were modelled, painted, rigged and animated for this game in code; no third-party files are used.",
+   "entries": []
+  },
+  {
+   "area": "monsters_animals",
+   "title": "Animals and beast bosses",
+   "note": "The wolf, the hound, Sakura, Kageoni, Fuhqall, Vyrion, Aerion and Hoshin.",
+   "entries": [
+    {
+     "title": "Ichoris Asset Pack (body of Hoshin)",
+     "author": "NfntyExpanson",
+     "licence": "CC BY 4.0",
+     "url": "https://github.com/NfntyExpanson/Ichoris-Asset-Pack",
+     "changes": "reshaped, repainted, re-rigged and newly animated, with added fins, barbels, lanterns and moon"
+    },
+    {
+     "title": "Planar Covariation of Hindlimb and Forelimb Elevation Angles during Terrestrial and Aquatic Locomotion of Dogs (S1 Dataset, PLOS ONE 2015): dog strides",
+     "author": "Giovanna Catavitello, Yuri P. Ivanenko, Francesco Lacquaniti",
+     "licence": "CC BY 4.0",
+     "url": "https://doi.org/10.1371/journal.pone.0133936",
+     "changes": "averaged and resampled by animaJS, then fitted to our animals"
+    },
+    {
+     "title": "animaJS wildlife (bodies of the wolf, fox, wildcat, Persian cat, elk and eagle owl; stride tables)",
+     "author": "Copyright (c) 2026 maxliebscher",
+     "licence": "MIT",
+     "url": "https://github.com/maxliebscher/animaJS"
+    }
+   ]
+  },
+  {
+   "area": "monsters_x_critters",
+   "title": "Creatures of the last six places (critters)",
+   "note": "Sporeling, Amber Drone and Null Seer are our own models, pictures and motion; no outside sources.",
+   "entries": []
+  },
+  {
+   "area": "monsters_critters",
+   "title": "Creatures, clockwork and two bosses",
+   "note": "",
+   "entries": [
+    {
+     "title": "Slime Enemy",
+     "author": "Charlie",
+     "licence": "CC BY 3.0",
+     "url": "https://poly.pizza/m/6O6XUMssAW",
+     "changes": "repainted, joints merged, clips cut and re-timed, one added",
+     "items": [
+      "Brine Jelly"
+     ]
+    },
+    {
+     "title": "Godot TPS Demo assets (red robot)",
+     "author": "Juan Linietsky, Fernando Miguel Calabró",
+     "licence": "CC BY 3.0",
+     "url": "https://github.com/godotengine/tps-demo",
+     "changes": "reduced, repainted in brass, clock, gears and crystals added, most motion new",
+     "items": [
+      "Hour Engine"
+     ],
+     "line": "Godot TPS Demo assets (c) 2018 Juan Linietsky, Fernando Miguel Calabró, CC-BY 3.0. Modified: reduced, repainted in brass, clock, gears and crystals added, most motion new"
+    },
+    {
+     "title": "Ichoris Asset Pack (CordonSunWidow)",
+     "author": "NfntyExpanson",
+     "licence": "CC BY 4.0",
+     "url": "https://github.com/NfntyExpanson/Ichoris-Asset-Pack",
+     "changes": "reshaped, repainted in brass, clock, gears and crystals added, all motion new",
+     "items": [
+      "Vespera"
+     ],
+     "line": "\"Ichoris Asset Pack\" by NfntyExpanson, licensed CC BY 4.0, https://github.com/NfntyExpanson/Ichoris-Asset-Pack. Modified: reshaped, repainted in brass, clock, gears and crystals added, all motion new"
+    },
+    {
+     "title": "PolyAnimal",
+     "author": "Henry Luo",
+     "licence": "MIT",
+     "url": "https://github.com/henry-luo/polyanimal",
+     "changes": "reduced, reshaped, repainted, all motion new",
+     "items": [
+      "Tideclaw",
+      "Silk Lurker",
+      "Blister Beetle",
+      "Gloom Glasswing",
+      "Thalora"
+     ],
+     "line": "PolyAnimal (c) 2026 Henry Luo, MIT License. Modified: reduced, reshaped, repainted, all motion new"
+    },
+    {
+     "title": "Unity Open Project #1 (Chop Chop), characters",
+     "author": "Unity Technologies and contributors",
+     "licence": "Apache License 2.0",
+     "url": "https://github.com/UnityTechnologies/open-project-1",
+     "changes": "Rock Critter: arms, crystals and motion added, repainted. Plant Critter: thorns added, repainted, clips re-timed",
+     "items": [
+      "Stone Hulk",
+      "Thornbud"
+     ],
+     "line": "Characters from Unity Open Project #1, (c) Unity Technologies and contributors, Apache License 2.0. Modified: Rock Critter: arms, crystals and motion added, repainted. Plant Critter: thorns added, repainted, clips re-timed"
+    },
+    {
+     "title": "Stylized Nature MegaKit",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com",
+     "changes": "dead trees and shelf fungus turned into coral",
+     "items": [
+      "Thalora"
+     ]
+    }
+   ]
+  },
+  {
+   "area": "props_b",
+   "title": "Dungeon props: clockwork, crypt, frost, cradle, dream, theorem",
+   "note": "Shapes modelled for this game.",
+   "entries": [
+    {
+     "title": "Prop materials",
+     "author": "Poly Haven",
+     "licence": "CC0",
+     "url": "https://polyhaven.com",
+     "items": [
+      "bark_brown_02",
+      "dark_wood",
+      "leafy_grass",
+      "moon_01",
+      "velour_velvet"
+     ]
+    },
+    {
+     "title": "Prop materials",
+     "author": "ambientCG",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "items": [
+      "Carpet013",
+      "Fabric045",
+      "GlazedTerracotta001",
+      "Ice001",
+      "Leather037",
+      "Marble012",
+      "Marble016",
+      "Metal007",
+      "Metal009",
+      "Metal046B",
+      "Paper003",
+      "Rock025",
+      "Rock048",
+      "Rope001",
+      "Snow002"
+     ]
+    },
+    {
+     "title": "Body of the frozen statue (hero outfit parts and a library pose)",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com"
+    }
+   ]
+  },
+  {
+   "area": "fx",
+   "title": "Effects",
+   "note": "",
+   "entries": [
+    {
+     "title": "Particle textures from Babylon.js Assets",
+     "author": "Babylon.js team and contributors",
+     "licence": "CC BY 4.0",
+     "url": "https://github.com/BabylonJS/Assets",
+     "changes": "resized, made greyscale and packed into sheets"
+    },
+    {
+     "title": "VFX image sequences (explosions, flames, smoke)",
+     "author": "Unity Labs",
+     "licence": "CC0",
+     "url": "https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks"
+    },
+    {
+     "title": "Effekseer sample textures",
+     "author": "Effekseer and its contributors",
+     "licence": "CC0",
+     "url": "https://github.com/effekseer/Effekseer"
+    },
+    {
+     "title": "Godot particle and VFX textures",
+     "author": "RPicster",
+     "licence": "CC0",
+     "url": "https://github.com/RPicster/Godot-particle-and-vfx-textures"
+    }
+   ]
+  },
+  {
+   "area": "bosses_x1",
+   "title": "Korvash, Old Mossmaw and Sekhara",
+   "note": "",
+   "entries": [
+    {
+     "title": "Characters - Fantasy Races Kit (Standard)",
+     "author": "Quaternius",
+     "licence": "Quaternius Asset License",
+     "url": "https://quaternius.itch.io/characters-fantasy-races",
+     "changes": "body reproportioned and repainted; helm, plate, furnace, chimneys and hammer added",
+     "items": [
+      "Korvash"
+     ]
+    },
+    {
+     "title": "Universal Base Characters, Universal Animation Library 1 and 2",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com",
+     "changes": "cut at the waist, repainted, retimed; serpent tail, hood, crown, sun disc, staff and jewellery added",
+     "items": [
+      "Sekhara",
+      "Korvash"
+     ]
+    },
+    {
+     "title": "Mesh2Motion human animations",
+     "author": "Scott Petrovic and the Mesh2Motion contributors",
+     "licence": "CC0",
+     "url": "https://mesh2motion.org",
+     "changes": "retargeted, cut and retimed"
+    },
+    {
+     "title": "Metal, leather, bark, moss, lava, marble, ivory and cloth materials",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "recoloured"
+    }
+   ]
+  },
+  {
+   "area": "bosses_x2",
+   "title": "Melisse, Valdric and Vhaal",
+   "note": "",
+   "entries": [
+    {
+     "title": "Modular Character Outfits - Fantasy, Universal Base Characters, Universal Animation Library 1 and 2",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com",
+     "changes": "recut, reproportioned, repainted, retimed; plate, crown, banners, cloak and greatsword added",
+     "items": [
+      "Valdric"
+     ]
+    },
+    {
+     "title": "Mesh2Motion human animations",
+     "author": "Scott Petrovic and the Mesh2Motion contributors",
+     "licence": "CC0",
+     "url": "https://mesh2motion.org",
+     "changes": "retargeted, cut and retimed",
+     "items": [
+      "Valdric"
+     ]
+    },
+    {
+     "title": "Metal, cloth, carpet and leather materials",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "recoloured",
+     "items": [
+      "Valdric",
+      "Melisse",
+      "Vhaal"
+     ]
+    }
+   ]
+  },
+  {
+   "area": "models",
+   "title": "Models, animation and materials",
+   "note": "Given freely by their authors. Thank you.",
+   "entries": [
+    {
+     "title": "Heroes, town folk, clothes and animation library",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com"
+    },
+    {
+     "title": "Dungeon monsters, elves and orcs",
+     "author": "Quaternius",
+     "licence": "Quaternius Asset License",
+     "url": "https://quaternius.com"
+    },
+    {
+     "title": "Fantasy Weapons Bits, Adventurers, Skeletons, Dungeon, Halloween Bits",
+     "author": "Kay Lousberg (KayKit)",
+     "licence": "CC0",
+     "url": "https://kaylousberg.com"
+    },
+    {
+     "title": "Bow animation",
+     "author": "Scott Petrovic and the Mesh2Motion contributors",
+     "licence": "CC0",
+     "url": "https://mesh2motion.org"
+    },
+    {
+     "title": "Ground, wall and sky materials",
+     "author": "Poly Haven",
+     "licence": "CC0",
+     "url": "https://polyhaven.com"
+    }
+   ]
+  },
+  {
+   "area": "props",
+   "title": "Props",
+   "note": "",
+   "entries": []
+  },
+  {
+   "area": "props_town",
+   "title": "Props_town",
+   "note": "",
+   "entries": []
+  },
+  {
+   "area": "props_x1",
+   "title": "Props_x1",
+   "note": "",
+   "entries": []
+  },
+  {
+   "area": "props_x2",
+   "title": "Props_x2",
+   "note": "",
+   "entries": []
+  },
+  {
+   "area": "monsters_x_humanoid",
+   "title": "Slag Brute, Sunbound Husk, the Oathless and the Riftspawn",
+   "note": "",
+   "entries": [
+    {
+     "title": "Universal Base Characters, Modular Character Outfits - Fantasy, Universal Animation Library 1 and 2",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com",
+     "changes": "recut, reproportioned, repainted, retimed; armour, cloth, bone, weapons and props added",
+     "items": [
+      "Sunbound Husk",
+      "Oathless Knight",
+      "Oathless Arbalest",
+      "Riftspawn"
+     ]
+    },
+    {
+     "title": "Characters - Fantasy Races Kit (Standard)",
+     "author": "Quaternius",
+     "licence": "Quaternius Asset License",
+     "url": "https://quaternius.itch.io/characters-fantasy-races",
+     "changes": "body reproportioned and repainted; lava plates and furnace added",
+     "items": [
+      "Slag Brute"
+     ]
+    },
+    {
+     "title": "Mesh2Motion human animations",
+     "author": "Scott Petrovic and the Mesh2Motion contributors",
+     "licence": "CC0",
+     "url": "https://mesh2motion.org",
+     "changes": "retargeted, cut and retimed"
+    },
+    {
+     "title": "Metal, cloth, leather, rock, ivory, marble and lava materials",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "recoloured"
+    }
+   ]
+  },
+  {
+   "area": "monsters_humanoid",
+   "title": "The Hollow, the brood and the humanoid bosses",
+   "note": "",
+   "entries": [
+    {
+     "title": "Ichoris Asset Pack",
+     "author": "NfntyExpanson",
+     "licence": "CC BY 4.0",
+     "url": "https://github.com/NfntyExpanson/Ichoris-Asset-Pack",
+     "changes": "repainted, reduced, clips retimed; eye, rings, crystals and crown solid added",
+     "items": [
+      "Aethryx"
+     ]
+    },
+    {
+     "title": "Universal Base Characters, Modular Character Outfits - Fantasy, Universal Animation Library 1 and 2",
+     "author": "Quaternius",
+     "licence": "CC0",
+     "url": "https://quaternius.com",
+     "changes": "recut, reproportioned, repainted, retimed; bones, armour, cloth and props added",
+     "items": [
+      "Hollow Thrall",
+      "Hollow Sentinel",
+      "Hollow Cutthroat",
+      "Hollow Chanter",
+      "Hollow Shade",
+      "Morvane",
+      "Dread",
+      "Reverie",
+      "The Founder",
+      "Grinning Ringmaster"
+     ]
+    },
+    {
+     "title": "Bestiary - Dungeon Monsters Kit (Standard)",
+     "author": "Quaternius",
+     "licence": "Quaternius Asset License",
+     "url": "https://quaternius.itch.io/bestiary-dungeon-monsters-kit",
+     "changes": "reproportioned, repainted; ice, props and clips added",
+     "items": [
+      "Cinder Imp",
+      "Rime Whelp",
+      "Skeldris"
+     ]
+    },
+    {
+     "title": "Characters - Fantasy Races Kit (Standard)",
+     "author": "Quaternius",
+     "licence": "Quaternius Asset License",
+     "url": "https://quaternius.itch.io/characters-fantasy-races",
+     "changes": "heads used, repainted",
+     "items": [
+      "Reverie",
+      "Grinning Ringmaster"
+     ]
+    },
+    {
+     "title": "Mesh2Motion human animations",
+     "author": "Scott Petrovic and the Mesh2Motion contributors",
+     "licence": "CC0",
+     "url": "https://mesh2motion.org",
+     "changes": "retargeted, cut and retimed"
+    },
+    {
+     "title": "Metal, cloth, leather, bark, ice, onyx and lava materials",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "recoloured"
+    }
+   ]
+  },
+  {
+   "area": "gear",
+   "title": "Weapons and armoury",
+   "note": "",
+   "entries": [
+    {
+     "title": "Metal, wood, leather, fabric, marble, rust and painted metal surfaces",
+     "author": "ambientCG (Lennart Demes)",
+     "licence": "CC0",
+     "url": "https://ambientcg.com",
+     "changes": "greyscale detail under our own painted trim sheets"
+    }
+   ]
+  },
+  {
+   "area": "icons",
+   "title": "Icons",
+   "note": "",
+   "entries": [
+    {
+     "title": "295 icon shapes",
+     "author": "Lorc",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "acorn",
+      "angel-wings",
+      "anvil",
+      "anvil-impact",
+      "arcing-bolt",
+      "armor-vest",
+      "arrow-cluster",
+      "arrowhead",
+      "barbed-spear",
+      "barbed-star",
+      "bat-wing",
+      "bell-shield",
+      "bestial-fangs",
+      "big-wave",
+      "black-hole-bolas",
+      "bleeding-eye",
+      "bleeding-heart",
+      "bleeding-wound",
+      "bloody-stash",
+      "bloody-sword",
+      "bolt-eye",
+      "bolt-shield",
+      "bone-gnawer",
+      "bone-knife",
+      "book-cover",
+      "bookmarklet",
+      "bordered-shield",
+      "breastplate",
+      "broadhead-arrow",
+      "broadsword",
+      "broken-bone",
+      "broken-shield",
+      "bubbles",
+      "bubbling-flask",
+      "bud",
+      "burning-embers",
+      "burning-meteor",
+      "butterfly",
+      "campfire",
+      "candle-holder",
+      "candle-light",
+      "candle-skull",
+      "carnivore-mouth",
+      "cat",
+      "chained-heart",
+      "chalice-drops",
+      "checkered-diamond",
+      "circle-sparks",
+      "claw-slashes",
+      "cloak-dagger",
+      "clover",
+      "coffin",
+      "cowled",
+      "cracked-glass",
+      "crescent-blade",
+      "crested-helmet",
+      "crossed-sabres",
+      "crossed-slashes",
+      "crosshair-arrow",
+      "crown",
+      "crown-of-thorns",
+      "crowned-skull",
+      "crystal-ball",
+      "crystal-cluster",
+      "crystal-wand",
+      "curly-wing",
+      "cursed-star",
+      "curvy-knife",
+      "cut-diamond",
+      "cut-palm",
+      "daggers",
+      "death-note",
+      "dervish-swords",
+      "dew",
+      "direwolf",
+      "dodging",
+      "double-ringed-orb",
+      "dragon-breath",
+      "dragon-head",
+      "dragon-spiral",
+      "dragonfly",
+      "dripping-goo",
+      "droplet-splash",
+      "dust-cloud",
+      "earth-crack",
+      "eclipse",
+      "eclipse-flare",
+      "eclipse-saw",
+      "edged-shield",
+      "emerald",
+      "empty-hourglass",
+      "enlightenment",
+      "evil-book",
+      "explosion-rays",
+      "fairy-wand",
+      "fangs-circle",
+      "feathered-wing",
+      "fire-bowl",
+      "fire-dash",
+      "fire-ring",
+      "fire-silhouette",
+      "fist",
+      "flaming-arrow",
+      "flaming-claw",
+      "floating-crystal",
+      "flower-twirl",
+      "fluffy-wing",
+      "flying-flag",
+      "focused-lightning",
+      "footprint",
+      "fragmented-meteor",
+      "frozen-arrow",
+      "frozen-orb",
+      "fruiting",
+      "gem-necklace",
+      "gem-pendant",
+      "ground-sprout",
+      "guarded-tower",
+      "guillotine",
+      "halberd",
+      "halberd-shuriken",
+      "heart-drop",
+      "heart-organ",
+      "heartburn",
+      "heat-haze",
+      "heavy-helm",
+      "heavy-lightning",
+      "heavy-rain",
+      "heavy-thorny-triskelion",
+      "high-shot",
+      "holy-grail",
+      "honeycomb",
+      "hood",
+      "horned-helm",
+      "hourglass",
+      "ice-cube",
+      "ice-spear",
+      "icebergs",
+      "interleaved-claws",
+      "iron-mask",
+      "justice-star",
+      "key",
+      "knapsack",
+      "lantern-flame",
+      "laser-precision",
+      "leather-boot",
+      "leather-vest",
+      "lightning-arc",
+      "lightning-bow",
+      "lightning-dissipation",
+      "lightning-frequency",
+      "lightning-helix",
+      "lightning-saber",
+      "lightning-shield",
+      "lightning-storm",
+      "lightning-trio",
+      "lotus",
+      "lotus-flower",
+      "magic-palm",
+      "magic-shield",
+      "magic-swirl",
+      "mailed-fist",
+      "manacles",
+      "mantrap",
+      "metal-hand",
+      "mine-explosion",
+      "missile-swarm",
+      "moon",
+      "nested-eclipses",
+      "night-sky",
+      "oak",
+      "orbital",
+      "paw-heart",
+      "peaks",
+      "piercing-sword",
+      "plain-dagger",
+      "pocket-bow",
+      "pointy-hat",
+      "poison-bottle",
+      "pollen-dust",
+      "portal",
+      "potion-ball",
+      "power-lightning",
+      "rally-the-troops",
+      "relic-blade",
+      "resonance",
+      "ribcage",
+      "ringed-beam",
+      "ringed-planet",
+      "ringing-bell",
+      "robe",
+      "rolling-energy",
+      "root-tip",
+      "rosa-shield",
+      "saphir",
+      "scales",
+      "sea-dragon",
+      "semi-closed-eye",
+      "shadow-follower",
+      "shadow-grasp",
+      "shatter",
+      "shattered-sword",
+      "shield-bounces",
+      "shining-sword",
+      "shouting",
+      "skeleton-key",
+      "skull-crossed-bones",
+      "skull-shield",
+      "skull-signet",
+      "slicing-arrow",
+      "small-fire",
+      "snail",
+      "snowflake-2",
+      "spark-spirit",
+      "sparkling-sabre",
+      "spear-hook",
+      "spectre",
+      "spider-web",
+      "spiked-armor",
+      "spiky-eclipse",
+      "spine-arrow",
+      "spinning-blades",
+      "spinning-sword",
+      "spoted-flower",
+      "sprint",
+      "sprout",
+      "star-cycle",
+      "star-prominences",
+      "star-satellites",
+      "star-swirl",
+      "static",
+      "static-guard",
+      "stitched-wound",
+      "stomp-tornado",
+      "stone-block",
+      "stone-throne",
+      "stone-tower",
+      "striking-arrows",
+      "sun",
+      "sunbeams",
+      "sundial",
+      "sunken-eye",
+      "sunrise",
+      "surrounded-shield",
+      "sword-clash",
+      "sword-spin",
+      "swords-emblem",
+      "target-arrows",
+      "tattered-banner",
+      "tear-tracks",
+      "teleport",
+      "terror",
+      "tesla-coil",
+      "thorned-arrow",
+      "thorny-tentacle",
+      "thorny-vine",
+      "thrown-daggers",
+      "thrown-knife",
+      "thunder-struck",
+      "tied-scroll",
+      "time-trap",
+      "tombstone",
+      "tornado",
+      "transfuse",
+      "trident",
+      "triple-skulls",
+      "twirly-flower",
+      "two-feathers",
+      "two-shadows",
+      "unstable-orb",
+      "vibrating-ball",
+      "vine-leaf",
+      "visored-helm",
+      "volcano",
+      "vortex",
+      "walking-boot",
+      "wave-crest",
+      "wave-strike",
+      "waves",
+      "whip",
+      "whirlwind",
+      "wide-arrow-dunk",
+      "wildfires",
+      "wind-slap",
+      "windy-stripes",
+      "wing-cloak",
+      "winged-emblem",
+      "winged-sword",
+      "wingfoot",
+      "wizard-staff",
+      "wolf-head",
+      "wolf-howl",
+      "wolf-trap",
+      "wolverine-claws",
+      "wyvern"
+     ]
+    },
+    {
+     "title": "134 icon shapes",
+     "author": "Delapouite",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "abdominal-armor",
+      "angry-eyes",
+      "arrow-wings",
+      "backward-time",
+      "biceps",
+      "bird-scepter",
+      "black-knight-helm",
+      "boomerang",
+      "bracer",
+      "cape",
+      "cape-armor",
+      "carnivorous-plant",
+      "carrot",
+      "centurion-helmet",
+      "charging-bull",
+      "chest",
+      "chest-armor",
+      "church",
+      "coins",
+      "confrontation",
+      "coral",
+      "crescent-staff",
+      "crook-flail",
+      "crypt-entrance",
+      "diamond-ring",
+      "dragon-shield",
+      "dream-catcher",
+      "eagle-head",
+      "egyptian-pyramids",
+      "enrage",
+      "executioner-hood",
+      "extra-time",
+      "eye-target",
+      "fairy-wings",
+      "falling-star",
+      "flanged-mace",
+      "flower-emblem",
+      "forest",
+      "fur-boot",
+      "furnace",
+      "gauntlet",
+      "glaive",
+      "globe-ring",
+      "gloves",
+      "greaves",
+      "hand-bandage",
+      "hand-of-god",
+      "health-potion",
+      "heart-armor",
+      "heart-necklace",
+      "heart-shield",
+      "heart-wings",
+      "herbs-bundle",
+      "human-target",
+      "hummingbird",
+      "jerusalem-cross",
+      "key-lock",
+      "knight-banner",
+      "knocked-out-stars",
+      "leather-armor",
+      "leg-armor",
+      "liberty-wing",
+      "light-helm",
+      "log",
+      "lunar-wand",
+      "lungs",
+      "magic-trident",
+      "medical-thermometer",
+      "metal-boot",
+      "metronome",
+      "mighty-force",
+      "moon-bats",
+      "moon-orbit",
+      "mushrooms-cluster",
+      "night-sleep",
+      "night-vision",
+      "ninja-armor",
+      "pearl-necklace",
+      "pirate-coat",
+      "plant-roots",
+      "plant-seed",
+      "polar-star",
+      "power-ring",
+      "primitive-necklace",
+      "prism",
+      "quiver",
+      "saber-toothed-cat-head",
+      "sandal",
+      "secret-book",
+      "sextant",
+      "shark-fin",
+      "sharp-halberd",
+      "shield-bash",
+      "shinto-shrine",
+      "sickle",
+      "skeletal-hand",
+      "skull-staff",
+      "sleeveless-jacket",
+      "slippers",
+      "solar-system",
+      "soul",
+      "sparkles",
+      "spartan-helmet",
+      "spear-feather",
+      "spell-book",
+      "spiked-dragon-head",
+      "spiked-shield",
+      "spiked-shoulder-armor",
+      "spiky-wing",
+      "split-arrows",
+      "stakes-fence",
+      "star-formation",
+      "star-gate",
+      "stars-stack",
+      "steam",
+      "steam-blast",
+      "stone-wheel",
+      "templar-shield",
+      "thermometer-hot",
+      "thor-hammer",
+      "tiara",
+      "time-synchronization",
+      "tower-flag",
+      "tree-roots",
+      "two-coins",
+      "upgrade",
+      "vampire-cape",
+      "vines",
+      "walk",
+      "warlock-hood",
+      "watering-can",
+      "weight-lifting-up",
+      "windsock",
+      "winged-scepter"
+     ]
+    },
+    {
+     "title": "12 icon shapes",
+     "author": "Skoll",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "box-trap",
+      "bracers",
+      "bullseye",
+      "hasty-grave",
+      "hearts",
+      "orbit",
+      "pocket-watch",
+      "raise-skeleton",
+      "raise-zombie",
+      "rank-3",
+      "skeleton",
+      "topaz"
+     ]
+    },
+    {
+     "title": "4 icon shapes",
+     "author": "Sbed",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "electric",
+      "evil-wings",
+      "flamer",
+      "hot-surface"
+     ]
+    },
+    {
+     "title": "3 icon shapes",
+     "author": "Carl Olsen",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "brutal-helm",
+      "crossbow",
+      "flame"
+     ]
+    },
+    {
+     "title": "3 icon shapes",
+     "author": "Caro Asercion",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "clock-tower",
+      "venus-flytrap",
+      "warlord-helmet"
+     ]
+    },
+    {
+     "title": "2 icon shapes",
+     "author": "Willdabeast",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "orb-wand",
+      "round-shield"
+     ]
+    },
+    {
+     "title": "2 icon shapes",
+     "author": "DarkZaitzev",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "hooded-figure",
+      "tabi-boot"
+     ]
+    },
+    {
+     "title": "1 icon shapes",
+     "author": "Aussiesim",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "card-ace-spades"
+     ]
+    },
+    {
+     "title": "1 icon shapes",
+     "author": "GeneralAce135",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "shepherds-crook"
+     ]
+    },
+    {
+     "title": "1 icon shapes",
+     "author": "Kier Heyl",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "elf-helmet"
+     ]
+    },
+    {
+     "title": "1 icon shapes",
+     "author": "Lucas",
+     "licence": "CC BY 3.0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "cloak"
+     ]
+    },
+    {
+     "title": "1 icon shapes",
+     "author": "Zeromancer",
+     "licence": "CC0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "heart-plus"
+     ]
+    },
+    {
+     "title": "1 icon shapes",
+     "author": "Viscious Speed",
+     "licence": "CC0",
+     "url": "https://game-icons.net",
+     "changes": "recoloured, shaded and set on painted tiles",
+     "items": [
+      "abstract-047"
+     ]
+    }
+   ]
+  },
+  {
+   "area": "ui",
+   "title": "Interface ornaments",
+   "note": "",
+   "entries": [
+    {
+     "title": "Corner, flourish and crest ornaments",
+     "author": "rebeccaread and other contributors, openclipart.org",
+     "licence": "CC0",
+     "url": "https://openclipart.org"
+    }
+   ]
+  },
+  {
+   "area": "fonts",
+   "title": "Fonts",
+   "note": "",
+   "entries": [
+    {
+     "title": "Cinzel Decorative",
+     "author": "Copyright © 2012 Natanael Gama (info@ndiscovered.com), with Reserved Font Name 'Cinzel'",
+     "licence": "SIL Open Font License 1.1",
+     "url": "https://openfontlicense.org",
+     "changes": "cut down to the letters used and renamed"
+    },
+    {
+     "title": "Cinzel",
+     "author": "Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)",
+     "licence": "SIL Open Font License 1.1",
+     "url": "https://openfontlicense.org",
+     "changes": "cut down to the letters used and renamed"
+    },
+    {
+     "title": "Alegreya",
+     "author": "Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)",
+     "licence": "SIL Open Font License 1.1",
+     "url": "https://openfontlicense.org",
+     "changes": "cut down to the letters used and renamed"
+    },
+    {
+     "title": "Source Sans 3 ExtraLight",
+     "author": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+     "licence": "SIL Open Font License 1.1",
+     "url": "https://openfontlicense.org",
+     "changes": "cut down to the letters used and renamed"
+    },
+    {
+     "title": "Barlow Condensed",
+     "author": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+     "licence": "SIL Open Font License 1.1",
+     "url": "https://openfontlicense.org",
+     "changes": "cut down to the letters used and renamed"
+    }
+   ]
+  },
+  {
+   "area": "code",
+   "title": "Engine",
+   "note": "",
+   "entries": [
+    {
+     "title": "Three.js r170",
+     "author": "Copyright © 2010-2024 three.js authors",
+     "licence": "MIT",
+     "url": "https://threejs.org"
+    }
+   ]
+  }
+ ],
+ "licences": [
+  {
+   "id": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "id": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "CC0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "MIT",
+   "url": "https://opensource.org/license/mit"
+  },
+  {
+   "id": "Apache License 2.0",
+   "url": "https://www.apache.org/licenses/LICENSE-2.0"
+  },
+  {
+   "id": "SIL Open Font License 1.1",
+   "url": "https://openfontlicense.org"
+  }
+ ],
+ "notices": [
+  {
+   "title": "The MIT licence",
+   "text": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+  },
+  {
+   "title": "The Apache License, Version 2.0",
+   "text": "The works listed above under this licence were changed for this game; what was changed is said beside each. The project they come from has no NOTICE file.\n\nApache License Version 2.0, January 2004 http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"\n\n\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.\n\n2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.\n\n3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.\n\n4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:\n\n(a) You must give any other recipients of the Work or Derivative Works a copy of this License; and\n\n(b) You must cause any modified files to carry prominent notices stating that You changed the files; and\n\n(c) You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and\n\n(d) If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.\n\nYou may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.\n\n5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.\n\n6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.\n\n7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.\n\n8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.\n\n9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.\n\nEND OF TERMS AND CONDITIONS\n\nAPPENDIX: How to apply the Apache License to your work.\n\nTo apply the Apache License to your work, attach the following boilerplate notice, with the fields enclosed by brackets \"[]\" replaced with your own identifying information. (Don't include the brackets!) The text should be enclosed in the appropriate comment syntax for the file format. We also recommend that a file or class name and description of purpose be included on the same \"printed page\" as the copyright notice for easier identification within third-party archives.\n\nCopyright [yyyy] [name of copyright owner]\n\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+  },
+  {
+   "title": "The SIL Open Font License, Version 1.1",
+   "text": "SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 -----------------------------------------------------------\n\nPREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.\n\nDEFINITIONS \"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.\n\n5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.\n\nTERMINATION This license becomes null and void if any of the above conditions are not met.\n\nDISCLAIMER THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE."
+  }
+ ],
+ "attributions": 167
+}
